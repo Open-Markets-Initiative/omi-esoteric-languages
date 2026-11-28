@@ -21,12 +21,12 @@ A program is compiled first, and then takes **two arguments**: the frame to read
 So the working directory is load-bearing here in a way it is not for a language that reads a pipe. Most programs also have a frame published beside them, as hexadecimal in a `.frame` file, with what the program should write for it in a `.wrote` file — hexadecimal because a frame holds any byte a protocol can carry, so it is turned back into bytes to be given to a program and the output is held to the same. All of that is one block, pasteable from the root of this repository, because a block that only compiles and a block that only runs would each be wrong about where it was standing:
 
 ```
-cd emojicode/protocols/iex/iexequities/basicmatchingengine
+cd emojicode
 ln -s /path/to/Emojicode-1.0-beta.2-Linux-x86_64/packages packages
-emojicodec IexEquities.BasicMatchingEngine.v2026.emojic
-xxd -r -p < frames/basicmatchingengine.v2026/Sample.trademessage.frame > frame.bin
-./IexEquities.BasicMatchingEngine.v2026 frame.bin wrote.bin
-xxd -r -p < frames/basicmatchingengine.v2026/Sample.trademessage.wrote > want.bin
+emojicodec program.emojic
+xxd -r -p < frames/program/frame-name.frame > frame.bin
+./program frame.bin wrote.bin
+xxd -r -p < frames/program/frame-name.wrote > want.bin
 cmp want.bin wrote.bin
 ```
 A silent `cmp` is the whole of the result: what the compiled program wrote is what this repository published for that frame. Six files are left in that directory and none of them is published here — the link, the program and its `.o`, and the three `.bin` files — so they are safe to delete.
@@ -100,58 +100,10 @@ The runs cover an order crossing one level and resting the remainder, **an order
 
 ## What the programs are made of
 
-Every emoji of the 37 programs here, 216,465 of them and 48 different, counted off the files as they are published, most used first. Where the generator writes one under a name of its own, the name is given; the rest are written only as part of something longer, or only in the header a program opens with.
+Every emoji of the 0 programs here, 0 of them and 0 different, counted off the files as they are published, most used first. Where the generator writes one under a name of its own, the name is given; the rest are written only as part of something longer, or only in the header a program opens with.
 
 | Emoji | The generator's name for it | Count | Share |
 | --- | --- | ---: | ---: |
-| ➡️ | Into | 54,384 | 25.1% |
-| 🖍 | Over | 54,103 | 25.0% |
-| ➕ | Joins | 30,364 | 14.0% |
-| ❗️ | Call | 20,100 | 9.3% |
-| 🔤 | Quote | 13,204 | 6.1% |
-| 🔪 | Slice | 8,980 | 4.1% |
-| 💭 | Note | 8,154 | 3.8% |
-| 📇 | Data, Reads | 6,661 | 3.1% |
-| ⭕ | And | 5,351 | 2.5% |
-| 👉 | Shifted | 2,295 | 1.1% |
-| 🐽 | At | 1,721 | 0.8% |
-| 🔢 | Integer | 1,510 | 0.7% |
-| ✖ | Scales | 1,495 | 0.7% |
-| 🍇 | Opens | 1,146 | 0.5% |
-| 🍉 | Closes | 1,146 | 0.5% |
-| 🐻 | Adds | 1,066 | 0.5% |
-| ↪️ | If | 915 | 0.4% |
-| 🆕 | Creates | 906 | 0.4% |
-| 🙌 | Same | 821 | 0.4% |
-| 🙅 | Else | 553 | 0.3% |
-| ➖ | Takes | 208 | 0.1% |
-| ▶️ | Above | 204 | 0.1% |
-| 🐇 | OfType | 111 | 0.1% |
-| 🔁 | Repeat | 88 | 0.0% |
-| 🍺 | Unwrap | 74 | 0.0% |
-| 📄 | File | 74 | 0.0% |
-| ❓ | Ask | 69 | 0.0% |
-| 📏 | Length | 69 | 0.0% |
-| 🍆 | Closing | 52 | 0.0% |
-| 🐚 | Opening | 52 | 0.0% |
-| ⏩ | Upto | 44 | 0.0% |
-| 💧 | Byte | 44 | 0.0% |
-| 🔂 | Counting | 44 | 0.0% |
-| ◀️ | Under | 43 | 0.0% |
-| 🎞 | Arguments | 37 | 0.0% |
-| 🏁 | Start | 37 | 0.0% |
-| 🏠 | Namespace | 37 | 0.0% |
-| 💻 | System | 37 | 0.0% |
-| 📦 | Import | 37 | 0.0% |
-| 📻 | Writes | 37 | 0.0% |
-| 🔚 |  | 37 | 0.0% |
-| 🔜 |  | 37 | 0.0% |
-| 🍨 | List | 30 | 0.0% |
-| ❌ | Escape | 23 | 0.0% |
-| ☣️ | Unsafe | 22 | 0.0% |
-| 🧠 | Memory | 22 | 0.0% |
-| 🤝 | Both | 14 | 0.0% |
-| 🚮 | Remainder | 7 | 0.0% |
 
 ## Testing
 
@@ -181,17 +133,11 @@ Updates are greatly appreciated; however, this entire repository is source gener
 
 | Kind | Programs | Runs |
 | --- | ---: | ---: |
-| decoder | 23 | 280 |
-| session | 2 | 10 |
-| gateway | 2 | 13 |
-| market | 3 | 26 |
-| responder | 2 | 11 |
-| feed | 5 | 36 |
-| All | 37 | 376 |
+| All | 0 | 0 |
 
 | Protocol decoders | Characters in them | Reading every field the model states | Frames | Recorded from the wire |
 | --- | --- | --- | --- | --- |
-| 23 | 1,744,266 | 23 of 23 | 280 | 50 |
+| 0 | 0 | 0 of 0 | 0 | 0 |
 
 ## Open Markets Initiative
 
