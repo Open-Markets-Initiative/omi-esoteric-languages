@@ -1,0 +1,1242 @@
+{
+  "venue": "NseFo",
+  "protocol": "Nse.NseFo.OrderEntry.Nnf.v9.50",
+  "writes": "Nse.NseFo.BasicMatchingEngine.Ipc.v2026.Basic",
+  "frame": {
+    "length": {
+      "named": "messagelength",
+      "width": 2,
+      "endian": "big",
+      "signed": true,
+      "at": 38
+    },
+    "type": {
+      "named": "transactioncode",
+      "width": 2,
+      "endian": "big",
+      "signed": true,
+      "values": {
+        "Broadcast Journal Vct Message": 6532,
+        "Security Open Price Message": 6013,
+        "Security Master Change Message": 7340,
+        "Security Status Change Message": 7210,
+        "Market By Order And Market By Price Message": 7200,
+        "Only Market By Price Message": 7208,
+        "Enhanced Only Market By Price Message": 17208,
+        "Ticker And Market Index Message": 7202,
+        "Enhanced Ticker And Market Index Message": 17202,
+        "Market Watch Round Robin Message": 7201,
+        "Enhanced Market Watch Round Robin Message": 17201,
+        "Indices Message": 7207,
+        "Industry Index Update Message": 7203,
+        "Spread Market By Price Delta Message": 7211,
+        "Enhanced Spread Market By Price Delta Message": 17211,
+        "Asset Open Interest Message": 7130,
+        "Enhanced Asset Open Interest Message": 17130,
+        "Limit Price Protection Range Message": 7220,
+        "Turnover Exceeded Message": 9011,
+        "Market Status Message": 6522,
+        "Circuit Check Message": 6541,
+        "Spread Combination Master Change Message": 7341,
+        "System Information Broadcast Message": 7206,
+        "Sign On Request In Message": 5584,
+        "Sign On Request Out Message": 5585,
+        "Sign Off Request Out Message": 2321,
+        "Sign Off Request In Message": 2320,
+        "Order Entry Request Message": 2000,
+        "Order Modification Request Message": 2040,
+        "Order Cancellation Request Message": 2070,
+        "Order Confirmation Message": 2073,
+        "Order Modification Confirmation Message": 2074,
+        "Spread Order Response Message": 9004,
+        "Trade Confirmation Message": 2288,
+        "Heartbeat Message": 23506,
+        "Order Cancellation Confirmation Message": 2075,
+        "Exchange Portfolio Request Message": 1775,
+        "Exchange Portfolio Response Message": 1776,
+        "Error Response Message": 2302,
+        "Branch Order Value Limit Update Response Message": 5717,
+        "Reset User Password Response Message": 5741,
+        "Invalid Message Length Response Message": 2322
+      },
+      "at": 0
+    },
+    "opening": 40,
+    "addend": 0
+  },
+  "packets": [
+    {
+      "named": "Sign On Request In Message",
+      "codes": [
+        2300,
+        5584
+      ]
+    },
+    {
+      "named": "Sign Off Request In Message",
+      "codes": [
+        2320
+      ]
+    },
+    {
+      "named": "Order Entry Request Message",
+      "codes": [
+        2000
+      ]
+    },
+    {
+      "named": "Order Modification Request Message",
+      "codes": [
+        2040
+      ]
+    },
+    {
+      "named": "Order Cancellation Request Message",
+      "codes": [
+        2070
+      ]
+    },
+    {
+      "named": "Heartbeat Message",
+      "codes": [
+        23506
+      ]
+    },
+    {
+      "named": "Exchange Portfolio Request Message",
+      "codes": [
+        1775
+      ]
+    }
+  ],
+  "requests": [
+    {
+      "named": "Order Entry Request Message",
+      "transform": "nnf_order_entry",
+      "becomes": "New Order Message",
+      "admits": true,
+      "tests": [
+        {
+          "named": "transactioncode",
+          "width": 2,
+          "endian": "big",
+          "signed": true,
+          "values": {
+            "Broadcast Journal Vct Message": 6532,
+            "Security Open Price Message": 6013,
+            "Security Master Change Message": 7340,
+            "Security Status Change Message": 7210,
+            "Market By Order And Market By Price Message": 7200,
+            "Only Market By Price Message": 7208,
+            "Enhanced Only Market By Price Message": 17208,
+            "Ticker And Market Index Message": 7202,
+            "Enhanced Ticker And Market Index Message": 17202,
+            "Market Watch Round Robin Message": 7201,
+            "Enhanced Market Watch Round Robin Message": 17201,
+            "Indices Message": 7207,
+            "Industry Index Update Message": 7203,
+            "Spread Market By Price Delta Message": 7211,
+            "Enhanced Spread Market By Price Delta Message": 17211,
+            "Asset Open Interest Message": 7130,
+            "Enhanced Asset Open Interest Message": 17130,
+            "Limit Price Protection Range Message": 7220,
+            "Turnover Exceeded Message": 9011,
+            "Market Status Message": 6522,
+            "Circuit Check Message": 6541,
+            "Spread Combination Master Change Message": 7341,
+            "System Information Broadcast Message": 7206,
+            "Sign On Request In Message": 5584,
+            "Sign On Request Out Message": 5585,
+            "Sign Off Request Out Message": 2321,
+            "Sign Off Request In Message": 2320,
+            "Order Entry Request Message": 2000,
+            "Order Modification Request Message": 2040,
+            "Order Cancellation Request Message": 2070,
+            "Order Confirmation Message": 2073,
+            "Order Modification Confirmation Message": 2074,
+            "Spread Order Response Message": 9004,
+            "Trade Confirmation Message": 2288,
+            "Heartbeat Message": 23506,
+            "Order Cancellation Confirmation Message": 2075,
+            "Exchange Portfolio Request Message": 1775,
+            "Exchange Portfolio Response Message": 1776,
+            "Error Response Message": 2302,
+            "Branch Order Value Limit Update Response Message": 5717,
+            "Reset User Password Response Message": 5741,
+            "Invalid Message Length Response Message": 2322
+          },
+          "at": 0,
+          "codes": [
+            2000
+          ],
+          "holds": true
+        }
+      ],
+      "fields": [
+        {
+          "named": "participanttype",
+          "width": 1,
+          "endian": "little",
+          "text": true,
+          "values": {
+            "Initiator": 73,
+            "Competitor": 67,
+            "Solicitor": 83,
+            "No Value": 32
+          },
+          "title": "Participant Type",
+          "at": 40
+        },
+        {
+          "named": "reserved1",
+          "width": 1,
+          "endian": "little",
+          "title": "Reserved 1",
+          "at": 41
+        },
+        {
+          "named": "competitorperiod",
+          "width": 2,
+          "endian": "big",
+          "signed": true,
+          "title": "Competitor Period",
+          "at": 42
+        },
+        {
+          "named": "solicitorperiod",
+          "width": 2,
+          "endian": "big",
+          "signed": true,
+          "title": "Solicitor Period",
+          "at": 44
+        },
+        {
+          "named": "modifiedcancelledby",
+          "width": 1,
+          "endian": "little",
+          "text": true,
+          "values": {
+            "Trader": 84,
+            "Branch Manager": 66,
+            "Corporate Manager": 77,
+            "Exchange": 67,
+            "No Value": 32
+          },
+          "title": "Modified Cancelled By",
+          "at": 46
+        },
+        {
+          "named": "secondreserved1",
+          "width": 1,
+          "endian": "little",
+          "title": "Second Reserved 1",
+          "at": 47
+        },
+        {
+          "named": "reasoncode",
+          "width": 2,
+          "endian": "big",
+          "signed": true,
+          "values": {
+            "Exercise": 2,
+            "Position Liquidation": 3,
+            "Security": 5,
+            "Broker": 6,
+            "Branch": 7,
+            "User": 8,
+            "Participant": 9,
+            "Counter Party": 10,
+            "Order Number": 11,
+            "Market Status": 12,
+            "Auction Number": 15,
+            "Order Type": 16,
+            "Price Freeze": 17,
+            "Quantity Freeze": 18,
+            "Contract": 20,
+            "Exercise Mode Mismatch": 30,
+            "No Value": 0
+          },
+          "title": "Reason Code",
+          "at": 48
+        },
+        {
+          "named": "reserved4",
+          "width": 4,
+          "endian": "little",
+          "title": "Reserved 4",
+          "at": 50
+        },
+        {
+          "named": "tokenno",
+          "width": 4,
+          "endian": "big",
+          "signed": true,
+          "title": "Token No",
+          "role": "Instrument",
+          "at": 54
+        },
+        {
+          "named": "instrumentname",
+          "width": 6,
+          "endian": "little",
+          "text": true,
+          "title": "Instrument Name",
+          "at": 58
+        },
+        {
+          "named": "symbol",
+          "width": 10,
+          "endian": "little",
+          "text": true,
+          "title": "Symbol",
+          "at": 64
+        },
+        {
+          "named": "expirydate",
+          "width": 4,
+          "endian": "big",
+          "signed": true,
+          "title": "Expiry Date",
+          "at": 74
+        },
+        {
+          "named": "strikeprice",
+          "width": 4,
+          "endian": "big",
+          "signed": true,
+          "scale": "-2",
+          "title": "Strike Price",
+          "at": 78
+        },
+        {
+          "named": "optiontype",
+          "width": 2,
+          "endian": "little",
+          "text": true,
+          "values": {
+            "Call Option": 17221,
+            "Put Option": 20549,
+            "Futures Contract": 22616,
+            "No Value": 8224
+          },
+          "title": "Option Type",
+          "at": 82
+        },
+        {
+          "named": "calevel",
+          "width": 2,
+          "endian": "big",
+          "signed": true,
+          "title": "Ca Level",
+          "at": 84
+        },
+        {
+          "named": "counterpartybrokerid",
+          "width": 5,
+          "endian": "little",
+          "text": true,
+          "title": "Counter Party Broker Id",
+          "at": 86
+        },
+        {
+          "named": "thirdreserved1",
+          "width": 1,
+          "endian": "little",
+          "title": "Third Reserved 1",
+          "at": 91
+        },
+        {
+          "named": "reserved2",
+          "width": 2,
+          "endian": "little",
+          "title": "Reserved 2",
+          "at": 92
+        },
+        {
+          "named": "closeoutflag",
+          "width": 1,
+          "endian": "little",
+          "text": true,
+          "title": "Closeout Flag",
+          "at": 94
+        },
+        {
+          "named": "fourthreserved1",
+          "width": 1,
+          "endian": "little",
+          "title": "Fourth Reserved 1",
+          "at": 95
+        },
+        {
+          "named": "ordertype",
+          "width": 2,
+          "endian": "big",
+          "signed": true,
+          "title": "Order Type",
+          "at": 96
+        },
+        {
+          "named": "ordernumber",
+          "width": 8,
+          "endian": "big",
+          "float": true,
+          "title": "Order Number",
+          "role": "Order",
+          "at": 98
+        },
+        {
+          "named": "accountnumber",
+          "width": 10,
+          "endian": "little",
+          "text": true,
+          "title": "Account Number",
+          "at": 106
+        },
+        {
+          "named": "booktype",
+          "width": 2,
+          "endian": "big",
+          "signed": true,
+          "values": {
+            "Regular Lot Order": 1,
+            "Special Terms Order": 2,
+            "Stop Loss Mit Order": 3,
+            "Negotiated Order": 4,
+            "Odd Lot Order": 5,
+            "Spot Order": 6,
+            "Auction Order": 7
+          },
+          "title": "Book Type",
+          "at": 116
+        },
+        {
+          "named": "buysellindicator",
+          "width": 2,
+          "endian": "big",
+          "signed": true,
+          "values": {
+            "Buy Order": 1,
+            "Sell Order": 2
+          },
+          "title": "Buy Sell Indicator",
+          "role": "Side",
+          "at": 118
+        },
+        {
+          "named": "disclosedvolume",
+          "width": 4,
+          "endian": "big",
+          "signed": true,
+          "title": "Disclosed Volume",
+          "at": 120
+        },
+        {
+          "named": "disclosedvolumeremaining",
+          "width": 4,
+          "endian": "big",
+          "signed": true,
+          "title": "Disclosed Volume Remaining",
+          "at": 124
+        },
+        {
+          "named": "totalvolumeremaining",
+          "width": 4,
+          "endian": "big",
+          "signed": true,
+          "title": "Total Volume Remaining",
+          "at": 128
+        },
+        {
+          "named": "volume",
+          "width": 4,
+          "endian": "big",
+          "signed": true,
+          "title": "Volume",
+          "role": "Quantity",
+          "at": 132
+        },
+        {
+          "named": "volumefilledtoday",
+          "width": 4,
+          "endian": "big",
+          "signed": true,
+          "title": "Volume Filled Today",
+          "at": 136
+        },
+        {
+          "named": "price",
+          "width": 4,
+          "endian": "big",
+          "signed": true,
+          "scale": "-2",
+          "title": "Price",
+          "role": "Price",
+          "at": 140
+        },
+        {
+          "named": "triggerprice",
+          "width": 4,
+          "endian": "big",
+          "signed": true,
+          "scale": "-2",
+          "title": "Trigger Price",
+          "at": 144
+        },
+        {
+          "named": "goodtilldate",
+          "width": 4,
+          "endian": "big",
+          "signed": true,
+          "title": "Good Till Date",
+          "at": 148
+        },
+        {
+          "named": "entrydatetime",
+          "width": 4,
+          "endian": "big",
+          "signed": true,
+          "title": "Entry Date Time",
+          "at": 152
+        },
+        {
+          "named": "minimumfillaonvolume",
+          "width": 4,
+          "endian": "big",
+          "signed": true,
+          "title": "Minimum Fill Aon Volume",
+          "at": 156
+        },
+        {
+          "named": "lastmodified",
+          "width": 4,
+          "endian": "big",
+          "signed": true,
+          "title": "Last Modified",
+          "at": 160
+        },
+        {
+          "named": "storderflags",
+          "width": 2,
+          "endian": "big",
+          "title": "St Order Flags",
+          "at": 164
+        },
+        {
+          "named": "branchid",
+          "width": 2,
+          "endian": "big",
+          "signed": true,
+          "title": "Branch Id",
+          "at": 166
+        },
+        {
+          "named": "traderid",
+          "width": 4,
+          "endian": "big",
+          "signed": true,
+          "title": "Trader Id",
+          "at": 168
+        },
+        {
+          "named": "brokerid",
+          "width": 5,
+          "endian": "little",
+          "text": true,
+          "title": "Broker Id",
+          "at": 172
+        },
+        {
+          "named": "cordfiller",
+          "width": 24,
+          "endian": "little",
+          "text": true,
+          "title": "C Ord Filler",
+          "at": 177
+        },
+        {
+          "named": "openclose",
+          "width": 1,
+          "endian": "little",
+          "text": true,
+          "title": "Open Close",
+          "at": 201
+        },
+        {
+          "named": "settlor",
+          "width": 12,
+          "endian": "little",
+          "text": true,
+          "title": "Settlor",
+          "at": 202
+        },
+        {
+          "named": "proclientindicator",
+          "width": 2,
+          "endian": "big",
+          "signed": true,
+          "title": "Pro Client Indicator",
+          "at": 214
+        },
+        {
+          "named": "settlementperiod",
+          "width": 2,
+          "endian": "big",
+          "signed": true,
+          "title": "Settlement Period",
+          "at": 216
+        },
+        {
+          "named": "additionalorderflags",
+          "width": 1,
+          "endian": "little",
+          "title": "Additional Order Flags",
+          "at": 218
+        },
+        {
+          "named": "fifthreserved1",
+          "width": 1,
+          "endian": "little",
+          "title": "Fifth Reserved 1",
+          "at": 219
+        },
+        {
+          "named": "filler116",
+          "width": 2,
+          "endian": "little",
+          "title": "Filler 116",
+          "at": 220
+        },
+        {
+          "named": "filler17",
+          "width": 1,
+          "endian": "little",
+          "title": "Filler 17",
+          "at": 222
+        },
+        {
+          "named": "filler18",
+          "width": 1,
+          "endian": "little",
+          "title": "Filler 18",
+          "at": 223
+        },
+        {
+          "named": "nnffield",
+          "width": 8,
+          "endian": "big",
+          "float": true,
+          "title": "Nnf Field",
+          "at": 224
+        },
+        {
+          "named": "mktreplay",
+          "width": 8,
+          "endian": "big",
+          "signed": true,
+          "title": "Mkt Replay",
+          "at": 232
+        },
+        {
+          "named": "pan",
+          "width": 10,
+          "endian": "little",
+          "text": true,
+          "title": "Pan",
+          "at": 240
+        },
+        {
+          "named": "algoid",
+          "width": 4,
+          "endian": "big",
+          "signed": true,
+          "title": "Algo Id",
+          "at": 250
+        },
+        {
+          "named": "secondreserved2",
+          "width": 2,
+          "endian": "little",
+          "title": "Second Reserved 2",
+          "at": 254
+        },
+        {
+          "named": "lastactivityreference",
+          "width": 8,
+          "endian": "big",
+          "signed": true,
+          "title": "Last Activity Reference",
+          "at": 256
+        },
+        {
+          "named": "reserved52",
+          "width": 52,
+          "endian": "little",
+          "title": "Reserved 52",
+          "at": 264
+        }
+      ]
+    },
+    {
+      "named": "Order Cancellation Request Message",
+      "transform": "nnf_order_cancel",
+      "becomes": "Cancel Order Message",
+      "admits": false,
+      "tests": [
+        {
+          "named": "transactioncode",
+          "width": 2,
+          "endian": "big",
+          "signed": true,
+          "values": {
+            "Broadcast Journal Vct Message": 6532,
+            "Security Open Price Message": 6013,
+            "Security Master Change Message": 7340,
+            "Security Status Change Message": 7210,
+            "Market By Order And Market By Price Message": 7200,
+            "Only Market By Price Message": 7208,
+            "Enhanced Only Market By Price Message": 17208,
+            "Ticker And Market Index Message": 7202,
+            "Enhanced Ticker And Market Index Message": 17202,
+            "Market Watch Round Robin Message": 7201,
+            "Enhanced Market Watch Round Robin Message": 17201,
+            "Indices Message": 7207,
+            "Industry Index Update Message": 7203,
+            "Spread Market By Price Delta Message": 7211,
+            "Enhanced Spread Market By Price Delta Message": 17211,
+            "Asset Open Interest Message": 7130,
+            "Enhanced Asset Open Interest Message": 17130,
+            "Limit Price Protection Range Message": 7220,
+            "Turnover Exceeded Message": 9011,
+            "Market Status Message": 6522,
+            "Circuit Check Message": 6541,
+            "Spread Combination Master Change Message": 7341,
+            "System Information Broadcast Message": 7206,
+            "Sign On Request In Message": 5584,
+            "Sign On Request Out Message": 5585,
+            "Sign Off Request Out Message": 2321,
+            "Sign Off Request In Message": 2320,
+            "Order Entry Request Message": 2000,
+            "Order Modification Request Message": 2040,
+            "Order Cancellation Request Message": 2070,
+            "Order Confirmation Message": 2073,
+            "Order Modification Confirmation Message": 2074,
+            "Spread Order Response Message": 9004,
+            "Trade Confirmation Message": 2288,
+            "Heartbeat Message": 23506,
+            "Order Cancellation Confirmation Message": 2075,
+            "Exchange Portfolio Request Message": 1775,
+            "Exchange Portfolio Response Message": 1776,
+            "Error Response Message": 2302,
+            "Branch Order Value Limit Update Response Message": 5717,
+            "Reset User Password Response Message": 5741,
+            "Invalid Message Length Response Message": 2322
+          },
+          "at": 0,
+          "codes": [
+            2070
+          ],
+          "holds": true
+        }
+      ],
+      "fields": [
+        {
+          "named": "participanttype",
+          "width": 1,
+          "endian": "little",
+          "text": true,
+          "values": {
+            "Initiator": 73,
+            "Competitor": 67,
+            "Solicitor": 83,
+            "No Value": 32
+          },
+          "title": "Participant Type",
+          "at": 40
+        },
+        {
+          "named": "reserved1",
+          "width": 1,
+          "endian": "little",
+          "title": "Reserved 1",
+          "at": 41
+        },
+        {
+          "named": "competitorperiod",
+          "width": 2,
+          "endian": "big",
+          "signed": true,
+          "title": "Competitor Period",
+          "at": 42
+        },
+        {
+          "named": "solicitorperiod",
+          "width": 2,
+          "endian": "big",
+          "signed": true,
+          "title": "Solicitor Period",
+          "at": 44
+        },
+        {
+          "named": "modifiedcancelledby",
+          "width": 1,
+          "endian": "little",
+          "text": true,
+          "values": {
+            "Trader": 84,
+            "Branch Manager": 66,
+            "Corporate Manager": 77,
+            "Exchange": 67,
+            "No Value": 32
+          },
+          "title": "Modified Cancelled By",
+          "at": 46
+        },
+        {
+          "named": "secondreserved1",
+          "width": 1,
+          "endian": "little",
+          "title": "Second Reserved 1",
+          "at": 47
+        },
+        {
+          "named": "reasoncode",
+          "width": 2,
+          "endian": "big",
+          "signed": true,
+          "values": {
+            "Exercise": 2,
+            "Position Liquidation": 3,
+            "Security": 5,
+            "Broker": 6,
+            "Branch": 7,
+            "User": 8,
+            "Participant": 9,
+            "Counter Party": 10,
+            "Order Number": 11,
+            "Market Status": 12,
+            "Auction Number": 15,
+            "Order Type": 16,
+            "Price Freeze": 17,
+            "Quantity Freeze": 18,
+            "Contract": 20,
+            "Exercise Mode Mismatch": 30,
+            "No Value": 0
+          },
+          "title": "Reason Code",
+          "at": 48
+        },
+        {
+          "named": "reserved4",
+          "width": 4,
+          "endian": "little",
+          "title": "Reserved 4",
+          "at": 50
+        },
+        {
+          "named": "tokenno",
+          "width": 4,
+          "endian": "big",
+          "signed": true,
+          "title": "Token No",
+          "at": 54
+        },
+        {
+          "named": "instrumentname",
+          "width": 6,
+          "endian": "little",
+          "text": true,
+          "title": "Instrument Name",
+          "at": 58
+        },
+        {
+          "named": "symbol",
+          "width": 10,
+          "endian": "little",
+          "text": true,
+          "title": "Symbol",
+          "at": 64
+        },
+        {
+          "named": "expirydate",
+          "width": 4,
+          "endian": "big",
+          "signed": true,
+          "title": "Expiry Date",
+          "at": 74
+        },
+        {
+          "named": "strikeprice",
+          "width": 4,
+          "endian": "big",
+          "signed": true,
+          "scale": "-2",
+          "title": "Strike Price",
+          "at": 78
+        },
+        {
+          "named": "optiontype",
+          "width": 2,
+          "endian": "little",
+          "text": true,
+          "values": {
+            "Call Option": 17221,
+            "Put Option": 20549,
+            "Futures Contract": 22616,
+            "No Value": 8224
+          },
+          "title": "Option Type",
+          "at": 82
+        },
+        {
+          "named": "calevel",
+          "width": 2,
+          "endian": "big",
+          "signed": true,
+          "title": "Ca Level",
+          "at": 84
+        },
+        {
+          "named": "counterpartybrokerid",
+          "width": 5,
+          "endian": "little",
+          "text": true,
+          "title": "Counter Party Broker Id",
+          "at": 86
+        },
+        {
+          "named": "thirdreserved1",
+          "width": 1,
+          "endian": "little",
+          "title": "Third Reserved 1",
+          "at": 91
+        },
+        {
+          "named": "reserved2",
+          "width": 2,
+          "endian": "little",
+          "title": "Reserved 2",
+          "at": 92
+        },
+        {
+          "named": "closeoutflag",
+          "width": 1,
+          "endian": "little",
+          "text": true,
+          "title": "Closeout Flag",
+          "at": 94
+        },
+        {
+          "named": "fourthreserved1",
+          "width": 1,
+          "endian": "little",
+          "title": "Fourth Reserved 1",
+          "at": 95
+        },
+        {
+          "named": "ordertype",
+          "width": 2,
+          "endian": "big",
+          "signed": true,
+          "title": "Order Type",
+          "at": 96
+        },
+        {
+          "named": "ordernumber",
+          "width": 8,
+          "endian": "big",
+          "float": true,
+          "title": "Order Number",
+          "role": "Order",
+          "at": 98
+        },
+        {
+          "named": "accountnumber",
+          "width": 10,
+          "endian": "little",
+          "text": true,
+          "title": "Account Number",
+          "at": 106
+        },
+        {
+          "named": "booktype",
+          "width": 2,
+          "endian": "big",
+          "signed": true,
+          "values": {
+            "Regular Lot Order": 1,
+            "Special Terms Order": 2,
+            "Stop Loss Mit Order": 3,
+            "Negotiated Order": 4,
+            "Odd Lot Order": 5,
+            "Spot Order": 6,
+            "Auction Order": 7
+          },
+          "title": "Book Type",
+          "at": 116
+        },
+        {
+          "named": "buysellindicator",
+          "width": 2,
+          "endian": "big",
+          "signed": true,
+          "values": {
+            "Buy Order": 1,
+            "Sell Order": 2
+          },
+          "title": "Buy Sell Indicator",
+          "at": 118
+        },
+        {
+          "named": "disclosedvolume",
+          "width": 4,
+          "endian": "big",
+          "signed": true,
+          "title": "Disclosed Volume",
+          "at": 120
+        },
+        {
+          "named": "disclosedvolumeremaining",
+          "width": 4,
+          "endian": "big",
+          "signed": true,
+          "title": "Disclosed Volume Remaining",
+          "at": 124
+        },
+        {
+          "named": "totalvolumeremaining",
+          "width": 4,
+          "endian": "big",
+          "signed": true,
+          "title": "Total Volume Remaining",
+          "at": 128
+        },
+        {
+          "named": "volume",
+          "width": 4,
+          "endian": "big",
+          "signed": true,
+          "title": "Volume",
+          "at": 132
+        },
+        {
+          "named": "volumefilledtoday",
+          "width": 4,
+          "endian": "big",
+          "signed": true,
+          "title": "Volume Filled Today",
+          "at": 136
+        },
+        {
+          "named": "price",
+          "width": 4,
+          "endian": "big",
+          "signed": true,
+          "scale": "-2",
+          "title": "Price",
+          "at": 140
+        },
+        {
+          "named": "triggerprice",
+          "width": 4,
+          "endian": "big",
+          "signed": true,
+          "scale": "-2",
+          "title": "Trigger Price",
+          "at": 144
+        },
+        {
+          "named": "goodtilldate",
+          "width": 4,
+          "endian": "big",
+          "signed": true,
+          "title": "Good Till Date",
+          "at": 148
+        },
+        {
+          "named": "entrydatetime",
+          "width": 4,
+          "endian": "big",
+          "signed": true,
+          "title": "Entry Date Time",
+          "at": 152
+        },
+        {
+          "named": "minimumfillaonvolume",
+          "width": 4,
+          "endian": "big",
+          "signed": true,
+          "title": "Minimum Fill Aon Volume",
+          "at": 156
+        },
+        {
+          "named": "lastmodified",
+          "width": 4,
+          "endian": "big",
+          "signed": true,
+          "title": "Last Modified",
+          "at": 160
+        },
+        {
+          "named": "storderflags",
+          "width": 2,
+          "endian": "big",
+          "title": "St Order Flags",
+          "at": 164
+        },
+        {
+          "named": "branchid",
+          "width": 2,
+          "endian": "big",
+          "signed": true,
+          "title": "Branch Id",
+          "at": 166
+        },
+        {
+          "named": "traderid",
+          "width": 4,
+          "endian": "big",
+          "signed": true,
+          "title": "Trader Id",
+          "at": 168
+        },
+        {
+          "named": "brokerid",
+          "width": 5,
+          "endian": "little",
+          "text": true,
+          "title": "Broker Id",
+          "at": 172
+        },
+        {
+          "named": "cordfiller",
+          "width": 24,
+          "endian": "little",
+          "text": true,
+          "title": "C Ord Filler",
+          "at": 177
+        },
+        {
+          "named": "openclose",
+          "width": 1,
+          "endian": "little",
+          "text": true,
+          "title": "Open Close",
+          "at": 201
+        },
+        {
+          "named": "settlor",
+          "width": 12,
+          "endian": "little",
+          "text": true,
+          "title": "Settlor",
+          "at": 202
+        },
+        {
+          "named": "proclientindicator",
+          "width": 2,
+          "endian": "big",
+          "signed": true,
+          "title": "Pro Client Indicator",
+          "at": 214
+        },
+        {
+          "named": "settlementperiod",
+          "width": 2,
+          "endian": "big",
+          "signed": true,
+          "title": "Settlement Period",
+          "at": 216
+        },
+        {
+          "named": "additionalorderflags",
+          "width": 1,
+          "endian": "little",
+          "title": "Additional Order Flags",
+          "at": 218
+        },
+        {
+          "named": "fifthreserved1",
+          "width": 1,
+          "endian": "little",
+          "title": "Fifth Reserved 1",
+          "at": 219
+        },
+        {
+          "named": "filler116",
+          "width": 2,
+          "endian": "little",
+          "title": "Filler 116",
+          "at": 220
+        },
+        {
+          "named": "filler17",
+          "width": 1,
+          "endian": "little",
+          "title": "Filler 17",
+          "at": 222
+        },
+        {
+          "named": "filler18",
+          "width": 1,
+          "endian": "little",
+          "title": "Filler 18",
+          "at": 223
+        },
+        {
+          "named": "nnffield",
+          "width": 8,
+          "endian": "big",
+          "float": true,
+          "title": "Nnf Field",
+          "at": 224
+        },
+        {
+          "named": "mktreplay",
+          "width": 8,
+          "endian": "big",
+          "signed": true,
+          "title": "Mkt Replay",
+          "at": 232
+        },
+        {
+          "named": "pan",
+          "width": 10,
+          "endian": "little",
+          "text": true,
+          "title": "Pan",
+          "at": 240
+        },
+        {
+          "named": "algoid",
+          "width": 4,
+          "endian": "big",
+          "signed": true,
+          "title": "Algo Id",
+          "at": 250
+        },
+        {
+          "named": "secondreserved2",
+          "width": 2,
+          "endian": "little",
+          "title": "Second Reserved 2",
+          "at": 254
+        },
+        {
+          "named": "lastactivityreference",
+          "width": 8,
+          "endian": "big",
+          "signed": true,
+          "title": "Last Activity Reference",
+          "at": 256
+        },
+        {
+          "named": "reserved52",
+          "width": 52,
+          "endian": "little",
+          "title": "Reserved 52",
+          "at": 264
+        }
+      ]
+    }
+  ]
+}

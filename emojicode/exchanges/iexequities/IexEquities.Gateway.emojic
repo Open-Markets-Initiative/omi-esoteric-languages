@@ -1,0 +1,958 @@
+💭🔜
+  Exchange: IexEquities
+  Gateway: order entry
+  Reads: Iex.IexEquities.OrderEntry.Fix.v2.91
+  Writes: Iex.IexEquities.BasicMatchingEngine.Ipc.v2026
+  Generated. It reads a client's packets and writes each request the venue's transforms name as one of the venue's own messages, which is what the market beside it reads. It numbers the orders it admits from one and finds an order again by the reference its client named it by. It answers nobody: a response goes back to a client this program is not connected to. The packets to read are this program's first argument and the file to write is its second, because Emojicode has no standard input.
+🔚💭
+
+📦 files 🏠
+
+🏁 🍇
+  💭 one stream of FIX messages of Iex.IexEquities.OrderEntry.Fix.v2.91, a message at a time, and packet of Iex.IexEquities.BasicMatchingEngine.Ipc.v2026 back out
+
+  🎞 🐇💻❗️ ➡️ arguments
+  🐽 arguments 1❗️ ➡️ framePath
+  🐽 arguments 2❗️ ➡️ wrotePath
+
+  🍺 📇 🐇📄 framePath ❗️ ➡️ frame
+
+  💭 written over as the stream is read
+  0 ➡️ 🖍🆕 position
+  📇 🔤🔤❗️ ➡️ 🖍🆕 wrote
+  💭 every byte there is, built once. A field packed into a set of bits holds
+  💭 no bytes of its own, and nothing here makes a byte out of a number
+  📇 🔤🔤❗️ ➡️ 🖍🆕 table
+  0 ➡️ 🖍🆕 filled
+  ☣️ 🍇
+    🆕🧠 256❗️ ➡️ cells
+    🔂 at 🆕⏩ 0 256❗️ 🍇
+      at ➡️ 🖍 filled
+      💭 a byte here is signed, so the upper half goes in as what it is
+      ↪️ at ▶️ 127 🍇
+        at ➖ 256 ➡️ 🖍 filled
+      🍉
+      💧 filled❗️ ➡️ 🐽🐚💧🍆 cells at❗️
+    🍉
+    🆕📇 cells 256❗️ ➡️ 🖍 table
+  🍉
+
+  0 ➡️ 🖍🆕 cursor
+  0 ➡️ 🖍🆕 raw
+  0 ➡️ 🖍🆕 taken
+  0 ➡️ 🖍🆕 code
+  0 ➡️ 🖍🆕 fixtag
+  0 ➡️ 🖍🆕 fixintag
+  0 ➡️ 🖍🆕 fixinvalue
+  0 ➡️ 🖍🆕 fixcharacter
+  0 ➡️ 🖍🆕 fixfrom
+  0 ➡️ 🖍🆕 fixsize
+  0 ➡️ 🖍🆕 fixkind
+  0 ➡️ 🖍🆕 fixopen
+  0 ➡️ 🖍🆕 fixnext
+  0 ➡️ 🖍🆕 fixorder
+  0 ➡️ 🖍🆕 fixpacked
+  0 ➡️ 🖍🆕 fixheld
+  0 ➡️ 🖍🆕 carried
+  0 ➡️ 🖍🆕 restated
+  0 ➡️ 🖍🆕 tagplaces
+  0 ➡️ 🖍🆕 tagpointed
+  0 ➡️ 🖍🆕 tagcharacter
+  0 ➡️ 🖍🆕 fixpart0
+  0 ➡️ 🖍🆕 fixpart1
+  0 ➡️ 🖍🆕 fixpart2
+
+  💭 each order admitted: its ClOrdID, eight characters to a number, and the number it was given
+  🆕🍨🐚🔢🍆❗️ ➡️ 🖍🆕 fixreferences0
+  🆕🍨🐚🔢🍆❗️ ➡️ 🖍🆕 fixreferences1
+  🆕🍨🐚🔢🍆❗️ ➡️ 🖍🆕 fixreferences2
+  🆕🍨🐚🔢🍆❗️ ➡️ 🖍🆕 fixnumbers
+  💭 the last number given, and the place of the next message sent to the engine
+  0 ➡️ 🖍🆕 fixadmitted
+  1 ➡️ 🖍🆕 fixsent
+  💭 where the connection rests, as Fix states it: 0 is NotLoggedOn, 1 is InStep, 2 is Disconnected
+  0 ➡️ 🖍🆕 fixstate
+  💭 where each tag a transform reads begins in the message being read, and how long its value is
+  -1 ➡️ 🖍🆕 fixat11
+  0 ➡️ 🖍🆕 fixsize11
+  -1 ➡️ 🖍🆕 fixat35
+  0 ➡️ 🖍🆕 fixsize35
+  -1 ➡️ 🖍🆕 fixat38
+  0 ➡️ 🖍🆕 fixsize38
+  -1 ➡️ 🖍🆕 fixat40
+  0 ➡️ 🖍🆕 fixsize40
+  -1 ➡️ 🖍🆕 fixat41
+  0 ➡️ 🖍🆕 fixsize41
+  -1 ➡️ 🖍🆕 fixat44
+  0 ➡️ 🖍🆕 fixsize44
+  -1 ➡️ 🖍🆕 fixat54
+  0 ➡️ 🖍🆕 fixsize54
+  -1 ➡️ 🖍🆕 fixat55
+  0 ➡️ 🖍🆕 fixsize55
+  -1 ➡️ 🖍🆕 fixat59
+  0 ➡️ 🖍🆕 fixsize59
+  📏 frame❓ ➡️ fixlength
+  1 ➡️ 🖍🆕 fixscanning
+
+  🔁 fixscanning 🙌 1 🍇
+    0 ➡️ 🖍 fixtag
+    1 ➡️ 🖍 fixintag
+    🔁 fixintag 🙌 1 🍇
+      ↪️ position ▶️🙌 fixlength 🍇
+        0 ➡️ 🖍 fixintag
+        0 ➡️ 🖍 fixscanning
+      🍉
+      🙅 🍇
+        position ➡️ 🖍 cursor
+        🔢 🐽 frame cursor❗️❗️ ➡️ 🖍 raw
+        raw ⭕ 255 ➡️ 🖍 fixcharacter
+        position ➕ 1 ➡️ 🖍 position
+        ↪️ fixcharacter 🙌 61 🍇
+          0 ➡️ 🖍 fixintag
+        🍉
+        🙅 🍇
+          fixtag ✖ 10 ➕ fixcharacter ➖ 48 ➡️ 🖍 fixtag
+        🍉
+      🍉
+    🍉
+    ↪️ fixscanning 🙌 1 🍇
+      position ➡️ 🖍 fixfrom
+      1 ➡️ 🖍 fixinvalue
+      🔁 fixinvalue 🙌 1 🍇
+        ↪️ position ▶️🙌 fixlength 🍇
+          0 ➡️ 🖍 fixinvalue
+        🍉
+        🙅 🍇
+          position ➡️ 🖍 cursor
+          🔢 🐽 frame cursor❗️❗️ ➡️ 🖍 raw
+          raw ⭕ 255 ➡️ 🖍 fixcharacter
+          ↪️ fixcharacter 🙌 1 🍇
+            0 ➡️ 🖍 fixinvalue
+          🍉
+          🙅 🍇
+            position ➕ 1 ➡️ 🖍 position
+          🍉
+        🍉
+      🍉
+      position ➖ fixfrom ➡️ 🖍 fixsize
+      position ➕ 1 ➡️ 🖍 position
+      ↪️ fixtag 🙌 11 🍇
+        fixfrom ➡️ 🖍 fixat11
+        fixsize ➡️ 🖍 fixsize11
+      🍉
+      ↪️ fixtag 🙌 35 🍇
+        fixfrom ➡️ 🖍 fixat35
+        fixsize ➡️ 🖍 fixsize35
+      🍉
+      ↪️ fixtag 🙌 38 🍇
+        fixfrom ➡️ 🖍 fixat38
+        fixsize ➡️ 🖍 fixsize38
+      🍉
+      ↪️ fixtag 🙌 40 🍇
+        fixfrom ➡️ 🖍 fixat40
+        fixsize ➡️ 🖍 fixsize40
+      🍉
+      ↪️ fixtag 🙌 41 🍇
+        fixfrom ➡️ 🖍 fixat41
+        fixsize ➡️ 🖍 fixsize41
+      🍉
+      ↪️ fixtag 🙌 44 🍇
+        fixfrom ➡️ 🖍 fixat44
+        fixsize ➡️ 🖍 fixsize44
+      🍉
+      ↪️ fixtag 🙌 54 🍇
+        fixfrom ➡️ 🖍 fixat54
+        fixsize ➡️ 🖍 fixsize54
+      🍉
+      ↪️ fixtag 🙌 55 🍇
+        fixfrom ➡️ 🖍 fixat55
+        fixsize ➡️ 🖍 fixsize55
+      🍉
+      ↪️ fixtag 🙌 59 🍇
+        fixfrom ➡️ 🖍 fixat59
+        fixsize ➡️ 🖍 fixsize59
+      🍉
+      ↪️ fixtag 🙌 10 🍇
+        💭 a whole message: its MsgType's first character says which it is
+        0 ➡️ 🖍 fixkind
+        ↪️ fixat35 ▶️ -1 🍇
+          ↪️ fixsize35 ▶️ 0 🍇
+            fixat35 ➡️ 🖍 cursor
+            🔢 🐽 frame cursor❗️❗️ ➡️ 🖍 raw
+            raw ⭕ 255 ➡️ 🖍 fixkind
+          🍉
+        🍉
+        0 ➡️ 🖍 fixopen
+        ↪️ fixstate 🙌 1 🍇
+          1 ➡️ 🖍 fixopen
+        🍉
+        ↪️ fixkind 🙌 68 🍇
+          ↪️ fixopen 🙌 1 🍇
+            💭 fix_new_order: newordermessage, the order named by tag 11
+            0 ➡️ 🖍 fixpart0
+            0 ➡️ 🖍 fixpart1
+            0 ➡️ 🖍 fixpart2
+            0 ➡️ 🖍 fixheld
+            ↪️ 0 ◀️ fixsize11 🍇
+              ↪️ fixat11 ▶️ -1 🍇
+                fixat11 ➕ 0 ➡️ 🖍 cursor
+                🔢 🐽 frame cursor❗️❗️ ➡️ 🖍 raw
+                raw ⭕ 255 ➡️ 🖍 fixheld
+              🍉
+            🍉
+            fixpart0 ✖ 256 ➕ fixheld ➡️ 🖍 fixpart0
+            0 ➡️ 🖍 fixheld
+            ↪️ 1 ◀️ fixsize11 🍇
+              ↪️ fixat11 ▶️ -1 🍇
+                fixat11 ➕ 1 ➡️ 🖍 cursor
+                🔢 🐽 frame cursor❗️❗️ ➡️ 🖍 raw
+                raw ⭕ 255 ➡️ 🖍 fixheld
+              🍉
+            🍉
+            fixpart0 ✖ 256 ➕ fixheld ➡️ 🖍 fixpart0
+            0 ➡️ 🖍 fixheld
+            ↪️ 2 ◀️ fixsize11 🍇
+              ↪️ fixat11 ▶️ -1 🍇
+                fixat11 ➕ 2 ➡️ 🖍 cursor
+                🔢 🐽 frame cursor❗️❗️ ➡️ 🖍 raw
+                raw ⭕ 255 ➡️ 🖍 fixheld
+              🍉
+            🍉
+            fixpart0 ✖ 256 ➕ fixheld ➡️ 🖍 fixpart0
+            0 ➡️ 🖍 fixheld
+            ↪️ 3 ◀️ fixsize11 🍇
+              ↪️ fixat11 ▶️ -1 🍇
+                fixat11 ➕ 3 ➡️ 🖍 cursor
+                🔢 🐽 frame cursor❗️❗️ ➡️ 🖍 raw
+                raw ⭕ 255 ➡️ 🖍 fixheld
+              🍉
+            🍉
+            fixpart0 ✖ 256 ➕ fixheld ➡️ 🖍 fixpart0
+            0 ➡️ 🖍 fixheld
+            ↪️ 4 ◀️ fixsize11 🍇
+              ↪️ fixat11 ▶️ -1 🍇
+                fixat11 ➕ 4 ➡️ 🖍 cursor
+                🔢 🐽 frame cursor❗️❗️ ➡️ 🖍 raw
+                raw ⭕ 255 ➡️ 🖍 fixheld
+              🍉
+            🍉
+            fixpart0 ✖ 256 ➕ fixheld ➡️ 🖍 fixpart0
+            0 ➡️ 🖍 fixheld
+            ↪️ 5 ◀️ fixsize11 🍇
+              ↪️ fixat11 ▶️ -1 🍇
+                fixat11 ➕ 5 ➡️ 🖍 cursor
+                🔢 🐽 frame cursor❗️❗️ ➡️ 🖍 raw
+                raw ⭕ 255 ➡️ 🖍 fixheld
+              🍉
+            🍉
+            fixpart0 ✖ 256 ➕ fixheld ➡️ 🖍 fixpart0
+            0 ➡️ 🖍 fixheld
+            ↪️ 6 ◀️ fixsize11 🍇
+              ↪️ fixat11 ▶️ -1 🍇
+                fixat11 ➕ 6 ➡️ 🖍 cursor
+                🔢 🐽 frame cursor❗️❗️ ➡️ 🖍 raw
+                raw ⭕ 255 ➡️ 🖍 fixheld
+              🍉
+            🍉
+            fixpart0 ✖ 256 ➕ fixheld ➡️ 🖍 fixpart0
+            0 ➡️ 🖍 fixheld
+            ↪️ 7 ◀️ fixsize11 🍇
+              ↪️ fixat11 ▶️ -1 🍇
+                fixat11 ➕ 7 ➡️ 🖍 cursor
+                🔢 🐽 frame cursor❗️❗️ ➡️ 🖍 raw
+                raw ⭕ 255 ➡️ 🖍 fixheld
+              🍉
+            🍉
+            fixpart0 ✖ 256 ➕ fixheld ➡️ 🖍 fixpart0
+            0 ➡️ 🖍 fixheld
+            ↪️ 8 ◀️ fixsize11 🍇
+              ↪️ fixat11 ▶️ -1 🍇
+                fixat11 ➕ 8 ➡️ 🖍 cursor
+                🔢 🐽 frame cursor❗️❗️ ➡️ 🖍 raw
+                raw ⭕ 255 ➡️ 🖍 fixheld
+              🍉
+            🍉
+            fixpart1 ✖ 256 ➕ fixheld ➡️ 🖍 fixpart1
+            0 ➡️ 🖍 fixheld
+            ↪️ 9 ◀️ fixsize11 🍇
+              ↪️ fixat11 ▶️ -1 🍇
+                fixat11 ➕ 9 ➡️ 🖍 cursor
+                🔢 🐽 frame cursor❗️❗️ ➡️ 🖍 raw
+                raw ⭕ 255 ➡️ 🖍 fixheld
+              🍉
+            🍉
+            fixpart1 ✖ 256 ➕ fixheld ➡️ 🖍 fixpart1
+            0 ➡️ 🖍 fixheld
+            ↪️ 10 ◀️ fixsize11 🍇
+              ↪️ fixat11 ▶️ -1 🍇
+                fixat11 ➕ 10 ➡️ 🖍 cursor
+                🔢 🐽 frame cursor❗️❗️ ➡️ 🖍 raw
+                raw ⭕ 255 ➡️ 🖍 fixheld
+              🍉
+            🍉
+            fixpart1 ✖ 256 ➕ fixheld ➡️ 🖍 fixpart1
+            0 ➡️ 🖍 fixheld
+            ↪️ 11 ◀️ fixsize11 🍇
+              ↪️ fixat11 ▶️ -1 🍇
+                fixat11 ➕ 11 ➡️ 🖍 cursor
+                🔢 🐽 frame cursor❗️❗️ ➡️ 🖍 raw
+                raw ⭕ 255 ➡️ 🖍 fixheld
+              🍉
+            🍉
+            fixpart1 ✖ 256 ➕ fixheld ➡️ 🖍 fixpart1
+            0 ➡️ 🖍 fixheld
+            ↪️ 12 ◀️ fixsize11 🍇
+              ↪️ fixat11 ▶️ -1 🍇
+                fixat11 ➕ 12 ➡️ 🖍 cursor
+                🔢 🐽 frame cursor❗️❗️ ➡️ 🖍 raw
+                raw ⭕ 255 ➡️ 🖍 fixheld
+              🍉
+            🍉
+            fixpart1 ✖ 256 ➕ fixheld ➡️ 🖍 fixpart1
+            0 ➡️ 🖍 fixheld
+            ↪️ 13 ◀️ fixsize11 🍇
+              ↪️ fixat11 ▶️ -1 🍇
+                fixat11 ➕ 13 ➡️ 🖍 cursor
+                🔢 🐽 frame cursor❗️❗️ ➡️ 🖍 raw
+                raw ⭕ 255 ➡️ 🖍 fixheld
+              🍉
+            🍉
+            fixpart1 ✖ 256 ➕ fixheld ➡️ 🖍 fixpart1
+            0 ➡️ 🖍 fixheld
+            ↪️ 14 ◀️ fixsize11 🍇
+              ↪️ fixat11 ▶️ -1 🍇
+                fixat11 ➕ 14 ➡️ 🖍 cursor
+                🔢 🐽 frame cursor❗️❗️ ➡️ 🖍 raw
+                raw ⭕ 255 ➡️ 🖍 fixheld
+              🍉
+            🍉
+            fixpart1 ✖ 256 ➕ fixheld ➡️ 🖍 fixpart1
+            0 ➡️ 🖍 fixheld
+            ↪️ 15 ◀️ fixsize11 🍇
+              ↪️ fixat11 ▶️ -1 🍇
+                fixat11 ➕ 15 ➡️ 🖍 cursor
+                🔢 🐽 frame cursor❗️❗️ ➡️ 🖍 raw
+                raw ⭕ 255 ➡️ 🖍 fixheld
+              🍉
+            🍉
+            fixpart1 ✖ 256 ➕ fixheld ➡️ 🖍 fixpart1
+            0 ➡️ 🖍 fixheld
+            ↪️ 16 ◀️ fixsize11 🍇
+              ↪️ fixat11 ▶️ -1 🍇
+                fixat11 ➕ 16 ➡️ 🖍 cursor
+                🔢 🐽 frame cursor❗️❗️ ➡️ 🖍 raw
+                raw ⭕ 255 ➡️ 🖍 fixheld
+              🍉
+            🍉
+            fixpart2 ✖ 256 ➕ fixheld ➡️ 🖍 fixpart2
+            0 ➡️ 🖍 fixheld
+            ↪️ 17 ◀️ fixsize11 🍇
+              ↪️ fixat11 ▶️ -1 🍇
+                fixat11 ➕ 17 ➡️ 🖍 cursor
+                🔢 🐽 frame cursor❗️❗️ ➡️ 🖍 raw
+                raw ⭕ 255 ➡️ 🖍 fixheld
+              🍉
+            🍉
+            fixpart2 ✖ 256 ➕ fixheld ➡️ 🖍 fixpart2
+            0 ➡️ 🖍 fixheld
+            ↪️ 18 ◀️ fixsize11 🍇
+              ↪️ fixat11 ▶️ -1 🍇
+                fixat11 ➕ 18 ➡️ 🖍 cursor
+                🔢 🐽 frame cursor❗️❗️ ➡️ 🖍 raw
+                raw ⭕ 255 ➡️ 🖍 fixheld
+              🍉
+            🍉
+            fixpart2 ✖ 256 ➕ fixheld ➡️ 🖍 fixpart2
+            0 ➡️ 🖍 fixheld
+            ↪️ 19 ◀️ fixsize11 🍇
+              ↪️ fixat11 ▶️ -1 🍇
+                fixat11 ➕ 19 ➡️ 🖍 cursor
+                🔢 🐽 frame cursor❗️❗️ ➡️ 🖍 raw
+                raw ⭕ 255 ➡️ 🖍 fixheld
+              🍉
+            🍉
+            fixpart2 ✖ 256 ➕ fixheld ➡️ 🖍 fixpart2
+            fixadmitted ➕ 1 ➡️ 🖍 fixadmitted
+            fixadmitted ➡️ 🖍 fixorder
+            🐻 fixreferences0 fixpart0❗️
+            🐻 fixreferences1 fixpart1❗️
+            🐻 fixreferences2 fixpart2❗️
+            🐻 fixnumbers fixorder❗️
+            ↪️ fixorder ▶️ 0 🍇
+              wrote ➕ 📇 🔤🔤❗️ ➕ 🔪 table 48 1❗️ ➕ 🔪 table 0 1❗️ ➡️ 🖍 wrote
+              wrote ➕ 📇 🔤N🔤❗️ ➡️ 🖍 wrote
+              wrote ➕ 📇 🔤🔤❗️ ➕ 🔪 table 0 1❗️ ➕ 🔪 table 16 1❗️ ➕ 🔪 table 190 1❗️ ➕ 🔪 table 65 1❗️ ➕ 🔪 table 96 1❗️ ➕ 🔪 table 240 1❗️ ➕ 🔪 table 134 1❗️ ➕ 🔪 table 24 1❗️ ➡️ 🖍 wrote
+              fixsent ➡️ 🖍 taken
+              taken ➡️ 🖍 code
+              code ⭕ 255 ➡️ 🖍 code
+              wrote ➕ 🔪 table code 1❗️ ➡️ 🖍 wrote
+              taken 👉 8 ➡️ 🖍 code
+              code ⭕ 255 ➡️ 🖍 code
+              wrote ➕ 🔪 table code 1❗️ ➡️ 🖍 wrote
+              taken 👉 16 ➡️ 🖍 code
+              code ⭕ 255 ➡️ 🖍 code
+              wrote ➕ 🔪 table code 1❗️ ➡️ 🖍 wrote
+              taken 👉 24 ➡️ 🖍 code
+              code ⭕ 255 ➡️ 🖍 code
+              wrote ➕ 🔪 table code 1❗️ ➡️ 🖍 wrote
+              taken 👉 32 ➡️ 🖍 code
+              code ⭕ 255 ➡️ 🖍 code
+              wrote ➕ 🔪 table code 1❗️ ➡️ 🖍 wrote
+              taken 👉 40 ➡️ 🖍 code
+              code ⭕ 255 ➡️ 🖍 code
+              wrote ➕ 🔪 table code 1❗️ ➡️ 🖍 wrote
+              taken 👉 48 ➡️ 🖍 code
+              code ⭕ 255 ➡️ 🖍 code
+              wrote ➕ 🔪 table code 1❗️ ➡️ 🖍 wrote
+              taken 👉 56 ➡️ 🖍 code
+              code ⭕ 255 ➡️ 🖍 code
+              wrote ➕ 🔪 table code 1❗️ ➡️ 🖍 wrote
+              fixorder ➡️ 🖍 taken
+              taken ➡️ 🖍 code
+              code ⭕ 255 ➡️ 🖍 code
+              wrote ➕ 🔪 table code 1❗️ ➡️ 🖍 wrote
+              taken 👉 8 ➡️ 🖍 code
+              code ⭕ 255 ➡️ 🖍 code
+              wrote ➕ 🔪 table code 1❗️ ➡️ 🖍 wrote
+              taken 👉 16 ➡️ 🖍 code
+              code ⭕ 255 ➡️ 🖍 code
+              wrote ➕ 🔪 table code 1❗️ ➡️ 🖍 wrote
+              taken 👉 24 ➡️ 🖍 code
+              code ⭕ 255 ➡️ 🖍 code
+              wrote ➕ 🔪 table code 1❗️ ➡️ 🖍 wrote
+              taken 👉 32 ➡️ 🖍 code
+              code ⭕ 255 ➡️ 🖍 code
+              wrote ➕ 🔪 table code 1❗️ ➡️ 🖍 wrote
+              taken 👉 40 ➡️ 🖍 code
+              code ⭕ 255 ➡️ 🖍 code
+              wrote ➕ 🔪 table code 1❗️ ➡️ 🖍 wrote
+              taken 👉 48 ➡️ 🖍 code
+              code ⭕ 255 ➡️ 🖍 code
+              wrote ➕ 🔪 table code 1❗️ ➡️ 🖍 wrote
+              taken 👉 56 ➡️ 🖍 code
+              code ⭕ 255 ➡️ 🖍 code
+              wrote ➕ 🔪 table code 1❗️ ➡️ 🖍 wrote
+              💭 symbol, from tag 55
+              ↪️ fixat55 ▶️ -1 🍇
+                ↪️ 0 ◀️ fixsize55 🍇
+                  wrote ➕ 🔪 frame fixat55 ➕ 0 1❗️ ➡️ 🖍 wrote
+                🍉
+                🙅 🍇
+                  wrote ➕ 📇 🔤 🔤❗️ ➡️ 🖍 wrote
+                🍉
+                ↪️ 1 ◀️ fixsize55 🍇
+                  wrote ➕ 🔪 frame fixat55 ➕ 1 1❗️ ➡️ 🖍 wrote
+                🍉
+                🙅 🍇
+                  wrote ➕ 📇 🔤 🔤❗️ ➡️ 🖍 wrote
+                🍉
+                ↪️ 2 ◀️ fixsize55 🍇
+                  wrote ➕ 🔪 frame fixat55 ➕ 2 1❗️ ➡️ 🖍 wrote
+                🍉
+                🙅 🍇
+                  wrote ➕ 📇 🔤 🔤❗️ ➡️ 🖍 wrote
+                🍉
+                ↪️ 3 ◀️ fixsize55 🍇
+                  wrote ➕ 🔪 frame fixat55 ➕ 3 1❗️ ➡️ 🖍 wrote
+                🍉
+                🙅 🍇
+                  wrote ➕ 📇 🔤 🔤❗️ ➡️ 🖍 wrote
+                🍉
+                ↪️ 4 ◀️ fixsize55 🍇
+                  wrote ➕ 🔪 frame fixat55 ➕ 4 1❗️ ➡️ 🖍 wrote
+                🍉
+                🙅 🍇
+                  wrote ➕ 📇 🔤 🔤❗️ ➡️ 🖍 wrote
+                🍉
+                ↪️ 5 ◀️ fixsize55 🍇
+                  wrote ➕ 🔪 frame fixat55 ➕ 5 1❗️ ➡️ 🖍 wrote
+                🍉
+                🙅 🍇
+                  wrote ➕ 📇 🔤 🔤❗️ ➡️ 🖍 wrote
+                🍉
+                ↪️ 6 ◀️ fixsize55 🍇
+                  wrote ➕ 🔪 frame fixat55 ➕ 6 1❗️ ➡️ 🖍 wrote
+                🍉
+                🙅 🍇
+                  wrote ➕ 📇 🔤 🔤❗️ ➡️ 🖍 wrote
+                🍉
+                ↪️ 7 ◀️ fixsize55 🍇
+                  wrote ➕ 🔪 frame fixat55 ➕ 7 1❗️ ➡️ 🖍 wrote
+                🍉
+                🙅 🍇
+                  wrote ➕ 📇 🔤 🔤❗️ ➡️ 🖍 wrote
+                🍉
+              🍉
+              🙅 🍇
+                wrote ➕ 📇 🔤        🔤❗️ ➡️ 🖍 wrote
+              🍉
+              💭 side, from tag 54
+              ↪️ fixat54 ▶️ -1 🍇
+                0 ➡️ 🖍 restated
+                ↪️ fixsize54 ▶️ 0 🍇
+                  fixat54 ➡️ 🖍 cursor
+                  🔢 🐽 frame cursor❗️❗️ ➡️ 🖍 raw
+                  raw ⭕ 255 ➡️ 🖍 carried
+                  carried ➡️ 🖍 restated
+                  ↪️ carried 🙌 49 🍇
+                    66 ➡️ 🖍 restated
+                  🍉
+                  ↪️ carried 🙌 50 🍇
+                    83 ➡️ 🖍 restated
+                  🍉
+                  ↪️ carried 🙌 53 🍇
+                    83 ➡️ 🖍 restated
+                  🍉
+                  ↪️ carried 🙌 54 🍇
+                    83 ➡️ 🖍 restated
+                  🍉
+                🍉
+                restated ➡️ 🖍 taken
+                taken ➡️ 🖍 code
+                code ⭕ 255 ➡️ 🖍 code
+                wrote ➕ 🔪 table code 1❗️ ➡️ 🖍 wrote
+              🍉
+              🙅 🍇
+                wrote ➕ 📇 🔤 🔤❗️ ➡️ 🖍 wrote
+              🍉
+              💭 price, from tag 44
+              ↪️ fixat44 ▶️ -1 🍇
+                0 ➡️ 🖍 carried
+                4 ➡️ 🖍 tagplaces
+                0 ➡️ 🖍 tagpointed
+                🔂 tagplace 🆕⏩ 0 fixsize44❗️ 🍇
+                  fixat44 ➕ tagplace ➡️ 🖍 cursor
+                  🔢 🐽 frame cursor❗️❗️ ➡️ 🖍 raw
+                  raw ⭕ 255 ➡️ 🖍 tagcharacter
+                  ↪️ tagcharacter 🙌 46 🍇
+                    1 ➡️ 🖍 tagpointed
+                  🍉
+                  🙅 🍇
+                    ↪️ tagpointed 🙌 0 🍇
+                      carried ✖ 10 ➕ tagcharacter ➖ 48 ➡️ 🖍 carried
+                    🍉
+                    🙅 🍇
+                      ↪️ tagplaces ▶️ 0 🍇
+                        carried ✖ 10 ➕ tagcharacter ➖ 48 ➡️ 🖍 carried
+                        tagplaces ➖ 1 ➡️ 🖍 tagplaces
+                      🍉
+                    🍉
+                  🍉
+                🍉
+                🔁 tagplaces ▶️ 0 🍇
+                  carried ✖ 10 ➡️ 🖍 carried
+                  tagplaces ➖ 1 ➡️ 🖍 tagplaces
+                🍉
+                💭 of its digits, the last 18
+                carried 🚮 1000000000000000000 ➡️ 🖍 carried
+                carried ➡️ 🖍 taken
+                taken ➡️ 🖍 code
+                code ⭕ 255 ➡️ 🖍 code
+                wrote ➕ 🔪 table code 1❗️ ➡️ 🖍 wrote
+                taken 👉 8 ➡️ 🖍 code
+                code ⭕ 255 ➡️ 🖍 code
+                wrote ➕ 🔪 table code 1❗️ ➡️ 🖍 wrote
+                taken 👉 16 ➡️ 🖍 code
+                code ⭕ 255 ➡️ 🖍 code
+                wrote ➕ 🔪 table code 1❗️ ➡️ 🖍 wrote
+                taken 👉 24 ➡️ 🖍 code
+                code ⭕ 255 ➡️ 🖍 code
+                wrote ➕ 🔪 table code 1❗️ ➡️ 🖍 wrote
+                taken 👉 32 ➡️ 🖍 code
+                code ⭕ 255 ➡️ 🖍 code
+                wrote ➕ 🔪 table code 1❗️ ➡️ 🖍 wrote
+                taken 👉 40 ➡️ 🖍 code
+                code ⭕ 255 ➡️ 🖍 code
+                wrote ➕ 🔪 table code 1❗️ ➡️ 🖍 wrote
+                taken 👉 48 ➡️ 🖍 code
+                code ⭕ 255 ➡️ 🖍 code
+                wrote ➕ 🔪 table code 1❗️ ➡️ 🖍 wrote
+                taken 👉 56 ➡️ 🖍 code
+                code ⭕ 255 ➡️ 🖍 code
+                wrote ➕ 🔪 table code 1❗️ ➡️ 🖍 wrote
+              🍉
+              🙅 🍇
+                wrote ➕ 📇 🔤🔤❗️ ➕ 🔪 table 0 1❗️ ➕ 🔪 table 0 1❗️ ➕ 🔪 table 0 1❗️ ➕ 🔪 table 0 1❗️ ➕ 🔪 table 0 1❗️ ➕ 🔪 table 0 1❗️ ➕ 🔪 table 0 1❗️ ➕ 🔪 table 0 1❗️ ➡️ 🖍 wrote
+              🍉
+              💭 quantity, from tag 38
+              ↪️ fixat38 ▶️ -1 🍇
+                0 ➡️ 🖍 carried
+                0 ➡️ 🖍 tagplaces
+                0 ➡️ 🖍 tagpointed
+                🔂 tagplace 🆕⏩ 0 fixsize38❗️ 🍇
+                  fixat38 ➕ tagplace ➡️ 🖍 cursor
+                  🔢 🐽 frame cursor❗️❗️ ➡️ 🖍 raw
+                  raw ⭕ 255 ➡️ 🖍 tagcharacter
+                  ↪️ tagcharacter 🙌 46 🍇
+                    1 ➡️ 🖍 tagpointed
+                  🍉
+                  🙅 🍇
+                    ↪️ tagpointed 🙌 0 🍇
+                      carried ✖ 10 ➕ tagcharacter ➖ 48 ➡️ 🖍 carried
+                    🍉
+                    🙅 🍇
+                      ↪️ tagplaces ▶️ 0 🍇
+                        carried ✖ 10 ➕ tagcharacter ➖ 48 ➡️ 🖍 carried
+                        tagplaces ➖ 1 ➡️ 🖍 tagplaces
+                      🍉
+                    🍉
+                  🍉
+                🍉
+                🔁 tagplaces ▶️ 0 🍇
+                  carried ✖ 10 ➡️ 🖍 carried
+                  tagplaces ➖ 1 ➡️ 🖍 tagplaces
+                🍉
+                💭 of its digits, the last 9
+                carried 🚮 1000000000 ➡️ 🖍 carried
+                carried ➡️ 🖍 taken
+                taken ➡️ 🖍 code
+                code ⭕ 255 ➡️ 🖍 code
+                wrote ➕ 🔪 table code 1❗️ ➡️ 🖍 wrote
+                taken 👉 8 ➡️ 🖍 code
+                code ⭕ 255 ➡️ 🖍 code
+                wrote ➕ 🔪 table code 1❗️ ➡️ 🖍 wrote
+                taken 👉 16 ➡️ 🖍 code
+                code ⭕ 255 ➡️ 🖍 code
+                wrote ➕ 🔪 table code 1❗️ ➡️ 🖍 wrote
+                taken 👉 24 ➡️ 🖍 code
+                code ⭕ 255 ➡️ 🖍 code
+                wrote ➕ 🔪 table code 1❗️ ➡️ 🖍 wrote
+              🍉
+              🙅 🍇
+                wrote ➕ 📇 🔤🔤❗️ ➕ 🔪 table 0 1❗️ ➕ 🔪 table 0 1❗️ ➕ 🔪 table 0 1❗️ ➕ 🔪 table 0 1❗️ ➡️ 🖍 wrote
+              🍉
+              💭 ordertype, from tag 40
+              ↪️ fixat40 ▶️ -1 🍇
+                0 ➡️ 🖍 restated
+                ↪️ fixsize40 ▶️ 0 🍇
+                  fixat40 ➡️ 🖍 cursor
+                  🔢 🐽 frame cursor❗️❗️ ➡️ 🖍 raw
+                  raw ⭕ 255 ➡️ 🖍 carried
+                  carried ➡️ 🖍 restated
+                🍉
+                restated ➡️ 🖍 taken
+                taken ➡️ 🖍 code
+                code ⭕ 255 ➡️ 🖍 code
+                wrote ➕ 🔪 table code 1❗️ ➡️ 🖍 wrote
+              🍉
+              🙅 🍇
+                wrote ➕ 📇 🔤 🔤❗️ ➡️ 🖍 wrote
+              🍉
+              💭 timeinforce, from tag 59
+              ↪️ fixat59 ▶️ -1 🍇
+                0 ➡️ 🖍 restated
+                ↪️ fixsize59 ▶️ 0 🍇
+                  fixat59 ➡️ 🖍 cursor
+                  🔢 🐽 frame cursor❗️❗️ ➡️ 🖍 raw
+                  raw ⭕ 255 ➡️ 🖍 carried
+                  carried ➡️ 🖍 restated
+                🍉
+                restated ➡️ 🖍 taken
+                taken ➡️ 🖍 code
+                code ⭕ 255 ➡️ 🖍 code
+                wrote ➕ 🔪 table code 1❗️ ➡️ 🖍 wrote
+              🍉
+              🙅 🍇
+                wrote ➕ 📇 🔤0🔤❗️ ➡️ 🖍 wrote
+              🍉
+              fixsent ➕ 1 ➡️ 🖍 fixsent
+            🍉
+          🍉
+        🍉
+        ↪️ fixkind 🙌 70 🍇
+          ↪️ fixopen 🙌 1 🍇
+            💭 fix_cancel_order: cancelordermessage, the order named by tag 41
+            0 ➡️ 🖍 fixpart0
+            0 ➡️ 🖍 fixpart1
+            0 ➡️ 🖍 fixpart2
+            0 ➡️ 🖍 fixheld
+            ↪️ 0 ◀️ fixsize41 🍇
+              ↪️ fixat41 ▶️ -1 🍇
+                fixat41 ➕ 0 ➡️ 🖍 cursor
+                🔢 🐽 frame cursor❗️❗️ ➡️ 🖍 raw
+                raw ⭕ 255 ➡️ 🖍 fixheld
+              🍉
+            🍉
+            fixpart0 ✖ 256 ➕ fixheld ➡️ 🖍 fixpart0
+            0 ➡️ 🖍 fixheld
+            ↪️ 1 ◀️ fixsize41 🍇
+              ↪️ fixat41 ▶️ -1 🍇
+                fixat41 ➕ 1 ➡️ 🖍 cursor
+                🔢 🐽 frame cursor❗️❗️ ➡️ 🖍 raw
+                raw ⭕ 255 ➡️ 🖍 fixheld
+              🍉
+            🍉
+            fixpart0 ✖ 256 ➕ fixheld ➡️ 🖍 fixpart0
+            0 ➡️ 🖍 fixheld
+            ↪️ 2 ◀️ fixsize41 🍇
+              ↪️ fixat41 ▶️ -1 🍇
+                fixat41 ➕ 2 ➡️ 🖍 cursor
+                🔢 🐽 frame cursor❗️❗️ ➡️ 🖍 raw
+                raw ⭕ 255 ➡️ 🖍 fixheld
+              🍉
+            🍉
+            fixpart0 ✖ 256 ➕ fixheld ➡️ 🖍 fixpart0
+            0 ➡️ 🖍 fixheld
+            ↪️ 3 ◀️ fixsize41 🍇
+              ↪️ fixat41 ▶️ -1 🍇
+                fixat41 ➕ 3 ➡️ 🖍 cursor
+                🔢 🐽 frame cursor❗️❗️ ➡️ 🖍 raw
+                raw ⭕ 255 ➡️ 🖍 fixheld
+              🍉
+            🍉
+            fixpart0 ✖ 256 ➕ fixheld ➡️ 🖍 fixpart0
+            0 ➡️ 🖍 fixheld
+            ↪️ 4 ◀️ fixsize41 🍇
+              ↪️ fixat41 ▶️ -1 🍇
+                fixat41 ➕ 4 ➡️ 🖍 cursor
+                🔢 🐽 frame cursor❗️❗️ ➡️ 🖍 raw
+                raw ⭕ 255 ➡️ 🖍 fixheld
+              🍉
+            🍉
+            fixpart0 ✖ 256 ➕ fixheld ➡️ 🖍 fixpart0
+            0 ➡️ 🖍 fixheld
+            ↪️ 5 ◀️ fixsize41 🍇
+              ↪️ fixat41 ▶️ -1 🍇
+                fixat41 ➕ 5 ➡️ 🖍 cursor
+                🔢 🐽 frame cursor❗️❗️ ➡️ 🖍 raw
+                raw ⭕ 255 ➡️ 🖍 fixheld
+              🍉
+            🍉
+            fixpart0 ✖ 256 ➕ fixheld ➡️ 🖍 fixpart0
+            0 ➡️ 🖍 fixheld
+            ↪️ 6 ◀️ fixsize41 🍇
+              ↪️ fixat41 ▶️ -1 🍇
+                fixat41 ➕ 6 ➡️ 🖍 cursor
+                🔢 🐽 frame cursor❗️❗️ ➡️ 🖍 raw
+                raw ⭕ 255 ➡️ 🖍 fixheld
+              🍉
+            🍉
+            fixpart0 ✖ 256 ➕ fixheld ➡️ 🖍 fixpart0
+            0 ➡️ 🖍 fixheld
+            ↪️ 7 ◀️ fixsize41 🍇
+              ↪️ fixat41 ▶️ -1 🍇
+                fixat41 ➕ 7 ➡️ 🖍 cursor
+                🔢 🐽 frame cursor❗️❗️ ➡️ 🖍 raw
+                raw ⭕ 255 ➡️ 🖍 fixheld
+              🍉
+            🍉
+            fixpart0 ✖ 256 ➕ fixheld ➡️ 🖍 fixpart0
+            0 ➡️ 🖍 fixheld
+            ↪️ 8 ◀️ fixsize41 🍇
+              ↪️ fixat41 ▶️ -1 🍇
+                fixat41 ➕ 8 ➡️ 🖍 cursor
+                🔢 🐽 frame cursor❗️❗️ ➡️ 🖍 raw
+                raw ⭕ 255 ➡️ 🖍 fixheld
+              🍉
+            🍉
+            fixpart1 ✖ 256 ➕ fixheld ➡️ 🖍 fixpart1
+            0 ➡️ 🖍 fixheld
+            ↪️ 9 ◀️ fixsize41 🍇
+              ↪️ fixat41 ▶️ -1 🍇
+                fixat41 ➕ 9 ➡️ 🖍 cursor
+                🔢 🐽 frame cursor❗️❗️ ➡️ 🖍 raw
+                raw ⭕ 255 ➡️ 🖍 fixheld
+              🍉
+            🍉
+            fixpart1 ✖ 256 ➕ fixheld ➡️ 🖍 fixpart1
+            0 ➡️ 🖍 fixheld
+            ↪️ 10 ◀️ fixsize41 🍇
+              ↪️ fixat41 ▶️ -1 🍇
+                fixat41 ➕ 10 ➡️ 🖍 cursor
+                🔢 🐽 frame cursor❗️❗️ ➡️ 🖍 raw
+                raw ⭕ 255 ➡️ 🖍 fixheld
+              🍉
+            🍉
+            fixpart1 ✖ 256 ➕ fixheld ➡️ 🖍 fixpart1
+            0 ➡️ 🖍 fixheld
+            ↪️ 11 ◀️ fixsize41 🍇
+              ↪️ fixat41 ▶️ -1 🍇
+                fixat41 ➕ 11 ➡️ 🖍 cursor
+                🔢 🐽 frame cursor❗️❗️ ➡️ 🖍 raw
+                raw ⭕ 255 ➡️ 🖍 fixheld
+              🍉
+            🍉
+            fixpart1 ✖ 256 ➕ fixheld ➡️ 🖍 fixpart1
+            0 ➡️ 🖍 fixheld
+            ↪️ 12 ◀️ fixsize41 🍇
+              ↪️ fixat41 ▶️ -1 🍇
+                fixat41 ➕ 12 ➡️ 🖍 cursor
+                🔢 🐽 frame cursor❗️❗️ ➡️ 🖍 raw
+                raw ⭕ 255 ➡️ 🖍 fixheld
+              🍉
+            🍉
+            fixpart1 ✖ 256 ➕ fixheld ➡️ 🖍 fixpart1
+            0 ➡️ 🖍 fixheld
+            ↪️ 13 ◀️ fixsize41 🍇
+              ↪️ fixat41 ▶️ -1 🍇
+                fixat41 ➕ 13 ➡️ 🖍 cursor
+                🔢 🐽 frame cursor❗️❗️ ➡️ 🖍 raw
+                raw ⭕ 255 ➡️ 🖍 fixheld
+              🍉
+            🍉
+            fixpart1 ✖ 256 ➕ fixheld ➡️ 🖍 fixpart1
+            0 ➡️ 🖍 fixheld
+            ↪️ 14 ◀️ fixsize41 🍇
+              ↪️ fixat41 ▶️ -1 🍇
+                fixat41 ➕ 14 ➡️ 🖍 cursor
+                🔢 🐽 frame cursor❗️❗️ ➡️ 🖍 raw
+                raw ⭕ 255 ➡️ 🖍 fixheld
+              🍉
+            🍉
+            fixpart1 ✖ 256 ➕ fixheld ➡️ 🖍 fixpart1
+            0 ➡️ 🖍 fixheld
+            ↪️ 15 ◀️ fixsize41 🍇
+              ↪️ fixat41 ▶️ -1 🍇
+                fixat41 ➕ 15 ➡️ 🖍 cursor
+                🔢 🐽 frame cursor❗️❗️ ➡️ 🖍 raw
+                raw ⭕ 255 ➡️ 🖍 fixheld
+              🍉
+            🍉
+            fixpart1 ✖ 256 ➕ fixheld ➡️ 🖍 fixpart1
+            0 ➡️ 🖍 fixheld
+            ↪️ 16 ◀️ fixsize41 🍇
+              ↪️ fixat41 ▶️ -1 🍇
+                fixat41 ➕ 16 ➡️ 🖍 cursor
+                🔢 🐽 frame cursor❗️❗️ ➡️ 🖍 raw
+                raw ⭕ 255 ➡️ 🖍 fixheld
+              🍉
+            🍉
+            fixpart2 ✖ 256 ➕ fixheld ➡️ 🖍 fixpart2
+            0 ➡️ 🖍 fixheld
+            ↪️ 17 ◀️ fixsize41 🍇
+              ↪️ fixat41 ▶️ -1 🍇
+                fixat41 ➕ 17 ➡️ 🖍 cursor
+                🔢 🐽 frame cursor❗️❗️ ➡️ 🖍 raw
+                raw ⭕ 255 ➡️ 🖍 fixheld
+              🍉
+            🍉
+            fixpart2 ✖ 256 ➕ fixheld ➡️ 🖍 fixpart2
+            0 ➡️ 🖍 fixheld
+            ↪️ 18 ◀️ fixsize41 🍇
+              ↪️ fixat41 ▶️ -1 🍇
+                fixat41 ➕ 18 ➡️ 🖍 cursor
+                🔢 🐽 frame cursor❗️❗️ ➡️ 🖍 raw
+                raw ⭕ 255 ➡️ 🖍 fixheld
+              🍉
+            🍉
+            fixpart2 ✖ 256 ➕ fixheld ➡️ 🖍 fixpart2
+            0 ➡️ 🖍 fixheld
+            ↪️ 19 ◀️ fixsize41 🍇
+              ↪️ fixat41 ▶️ -1 🍇
+                fixat41 ➕ 19 ➡️ 🖍 cursor
+                🔢 🐽 frame cursor❗️❗️ ➡️ 🖍 raw
+                raw ⭕ 255 ➡️ 🖍 fixheld
+              🍉
+            🍉
+            fixpart2 ✖ 256 ➕ fixheld ➡️ 🖍 fixpart2
+            0 ➡️ 🖍 fixorder
+            ↪️ fixat41 ▶️ -1 🍇
+              🔂 fixslot 🆕⏩ 0 📏 fixnumbers❓❗️ 🍇
+                1 ➡️ 🖍 fixpacked
+                ↪️ 🐽 fixreferences0 fixslot❗️ 🙌 fixpart0 🍇
+                🍉
+                🙅 🍇
+                  0 ➡️ 🖍 fixpacked
+                🍉
+                ↪️ 🐽 fixreferences1 fixslot❗️ 🙌 fixpart1 🍇
+                🍉
+                🙅 🍇
+                  0 ➡️ 🖍 fixpacked
+                🍉
+                ↪️ 🐽 fixreferences2 fixslot❗️ 🙌 fixpart2 🍇
+                🍉
+                🙅 🍇
+                  0 ➡️ 🖍 fixpacked
+                🍉
+                ↪️ fixpacked 🙌 1 🍇
+                  🐽 fixnumbers fixslot❗️ ➡️ 🖍 fixorder
+                🍉
+              🍉
+            🍉
+            ↪️ fixorder ▶️ 0 🍇
+              wrote ➕ 📇 🔤🔤❗️ ➕ 🔪 table 25 1❗️ ➕ 🔪 table 0 1❗️ ➡️ 🖍 wrote
+              wrote ➕ 📇 🔤C🔤❗️ ➡️ 🖍 wrote
+              wrote ➕ 📇 🔤🔤❗️ ➕ 🔪 table 0 1❗️ ➕ 🔪 table 16 1❗️ ➕ 🔪 table 190 1❗️ ➕ 🔪 table 65 1❗️ ➕ 🔪 table 96 1❗️ ➕ 🔪 table 240 1❗️ ➕ 🔪 table 134 1❗️ ➕ 🔪 table 24 1❗️ ➡️ 🖍 wrote
+              fixsent ➡️ 🖍 taken
+              taken ➡️ 🖍 code
+              code ⭕ 255 ➡️ 🖍 code
+              wrote ➕ 🔪 table code 1❗️ ➡️ 🖍 wrote
+              taken 👉 8 ➡️ 🖍 code
+              code ⭕ 255 ➡️ 🖍 code
+              wrote ➕ 🔪 table code 1❗️ ➡️ 🖍 wrote
+              taken 👉 16 ➡️ 🖍 code
+              code ⭕ 255 ➡️ 🖍 code
+              wrote ➕ 🔪 table code 1❗️ ➡️ 🖍 wrote
+              taken 👉 24 ➡️ 🖍 code
+              code ⭕ 255 ➡️ 🖍 code
+              wrote ➕ 🔪 table code 1❗️ ➡️ 🖍 wrote
+              taken 👉 32 ➡️ 🖍 code
+              code ⭕ 255 ➡️ 🖍 code
+              wrote ➕ 🔪 table code 1❗️ ➡️ 🖍 wrote
+              taken 👉 40 ➡️ 🖍 code
+              code ⭕ 255 ➡️ 🖍 code
+              wrote ➕ 🔪 table code 1❗️ ➡️ 🖍 wrote
+              taken 👉 48 ➡️ 🖍 code
+              code ⭕ 255 ➡️ 🖍 code
+              wrote ➕ 🔪 table code 1❗️ ➡️ 🖍 wrote
+              taken 👉 56 ➡️ 🖍 code
+              code ⭕ 255 ➡️ 🖍 code
+              wrote ➕ 🔪 table code 1❗️ ➡️ 🖍 wrote
+              fixorder ➡️ 🖍 taken
+              taken ➡️ 🖍 code
+              code ⭕ 255 ➡️ 🖍 code
+              wrote ➕ 🔪 table code 1❗️ ➡️ 🖍 wrote
+              taken 👉 8 ➡️ 🖍 code
+              code ⭕ 255 ➡️ 🖍 code
+              wrote ➕ 🔪 table code 1❗️ ➡️ 🖍 wrote
+              taken 👉 16 ➡️ 🖍 code
+              code ⭕ 255 ➡️ 🖍 code
+              wrote ➕ 🔪 table code 1❗️ ➡️ 🖍 wrote
+              taken 👉 24 ➡️ 🖍 code
+              code ⭕ 255 ➡️ 🖍 code
+              wrote ➕ 🔪 table code 1❗️ ➡️ 🖍 wrote
+              taken 👉 32 ➡️ 🖍 code
+              code ⭕ 255 ➡️ 🖍 code
+              wrote ➕ 🔪 table code 1❗️ ➡️ 🖍 wrote
+              taken 👉 40 ➡️ 🖍 code
+              code ⭕ 255 ➡️ 🖍 code
+              wrote ➕ 🔪 table code 1❗️ ➡️ 🖍 wrote
+              taken 👉 48 ➡️ 🖍 code
+              code ⭕ 255 ➡️ 🖍 code
+              wrote ➕ 🔪 table code 1❗️ ➡️ 🖍 wrote
+              taken 👉 56 ➡️ 🖍 code
+              code ⭕ 255 ➡️ 🖍 code
+              wrote ➕ 🔪 table code 1❗️ ➡️ 🖍 wrote
+              fixsent ➕ 1 ➡️ 🖍 fixsent
+            🍉
+          🍉
+        🍉
+        💭 where the message leaves the connection, as the chart says
+        fixstate ➡️ 🖍 fixnext
+        ↪️ fixstate 🙌 0 🍇
+          ↪️ fixkind 🙌 65 🍇
+            1 ➡️ 🖍 fixnext
+          🍉
+        🍉
+        ↪️ fixstate 🙌 1 🍇
+          ↪️ fixkind 🙌 53 🍇
+            2 ➡️ 🖍 fixnext
+          🍉
+        🍉
+        fixnext ➡️ 🖍 fixstate
+        -1 ➡️ 🖍 fixat11
+        -1 ➡️ 🖍 fixat35
+        -1 ➡️ 🖍 fixat38
+        -1 ➡️ 🖍 fixat40
+        -1 ➡️ 🖍 fixat41
+        -1 ➡️ 🖍 fixat44
+        -1 ➡️ 🖍 fixat54
+        -1 ➡️ 🖍 fixat55
+        -1 ➡️ 🖍 fixat59
+      🍉
+    🍉
+  🍉
+
+  🍺 📻 🐇📄 wrotePath wrote ❗️
+🍉
+

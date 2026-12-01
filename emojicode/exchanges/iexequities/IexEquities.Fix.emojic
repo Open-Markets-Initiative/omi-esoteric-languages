@@ -1,0 +1,1866 @@
+💭🔜
+  Exchange: IexEquities
+  Session: Fix
+  Protocol: Iex.IexEquities.OrderEntry.Fix.v2.91
+  Generated. It reads the other end's FIX messages and writes the venue's own FIX answers back out. The messages to read are this program's first argument and the file to write is its second, because Emojicode has no standard input. It accepts every logon: there is nobody for a program like this to ask, so that answer was decided when it was written, which makes it a demonstration of a session and never an authenticator.
+🔚💭
+
+📦 files 🏠
+
+🏁 🍇
+  💭 one connection of FIX messages of Iex.IexEquities.OrderEntry.Fix.v2.91: the handshake over it, and FIX messages as IEXG back out
+
+  🎞 🐇💻❗️ ➡️ arguments
+  🐽 arguments 1❗️ ➡️ framePath
+  🐽 arguments 2❗️ ➡️ wrotePath
+
+  🍺 📇 🐇📄 framePath ❗️ ➡️ frame
+
+  💭 written over as the connection runs
+  0 ➡️ 🖍🆕 position
+  📇 🔤🔤❗️ ➡️ 🖍🆕 wrote
+  💭 every byte there is, built once. A field packed into a set of bits holds
+  💭 no bytes of its own, and nothing here makes a byte out of a number
+  📇 🔤🔤❗️ ➡️ 🖍🆕 table
+  0 ➡️ 🖍🆕 filled
+  ☣️ 🍇
+    🆕🧠 256❗️ ➡️ cells
+    🔂 at 🆕⏩ 0 256❗️ 🍇
+      at ➡️ 🖍 filled
+      💭 a byte here is signed, so the upper half goes in as what it is
+      ↪️ at ▶️ 127 🍇
+        at ➖ 256 ➡️ 🖍 filled
+      🍉
+      💧 filled❗️ ➡️ 🐽🐚💧🍆 cells at❗️
+    🍉
+    🆕📇 cells 256❗️ ➡️ 🖍 table
+  🍉
+
+  0 ➡️ 🖍🆕 began
+  0 ➡️ 🖍🆕 cursor
+  0 ➡️ 🖍🆕 raw
+  0 ➡️ 🖍🆕 digit
+  0 ➡️ 🖍🆕 code
+  0 ➡️ 🖍🆕 room
+  0 ➡️ 🖍🆕 hosttag
+  0 ➡️ 🖍🆕 hostintag
+  0 ➡️ 🖍🆕 hostinvalue
+  0 ➡️ 🖍🆕 hostcharacter
+  0 ➡️ 🖍🆕 hostfrom
+  0 ➡️ 🖍🆕 hostsize
+  0 ➡️ 🖍🆕 hostkind
+  0 ➡️ 🖍🆕 hostnext
+  0 ➡️ 🖍🆕 hostholds
+  0 ➡️ 🖍🆕 hostflag
+  0 ➡️ 🖍🆕 hostleft
+  0 ➡️ 🖍🆕 hostright
+  0 ➡️ 🖍🆕 hostcounted
+  0 ➡️ 🖍🆕 hostsum
+  0 ➡️ 🖍🆕 hostlow
+  0 ➡️ 🖍🆕 hosthigh
+  0 ➡️ 🖍🆕 hostlast
+  0 ➡️ 🖍🆕 hostpending0
+  0 ➡️ 🖍🆕 hostpending1
+  0 ➡️ 🖍🆕 hostvalue7
+  0 ➡️ 🖍🆕 hostvalue16
+  0 ➡️ 🖍🆕 hostvalue34
+  0 ➡️ 🖍🆕 hostvalue36
+  0 ➡️ 🖍🆕 hostvalue43
+  0 ➡️ 🖍🆕 hostvalue108
+  0 ➡️ 🖍🆕 hostvalue123
+
+  💭 Sent keeps what this side sends when a service asks it to send something, and nothing asks: so it is always empty, and a resend is answered with one gap fill for the whole run asked for, as the chart says a number it did not keep is
+  💭 CompId, who this side is, is 'IEXG': the comp id the venue declares its order entry under
+  💭 every message this side sends says it was sent at the venue's open on the day its runs are said to happen, since a program reading one stream and writing one has no clock
+  💭 no timer the chart starts ever fires: a program reading one stream and writing one has no clock, so it sends no heartbeat after a silence, tests no quiet client and waits for no answer
+  💭 Authenticating: Ask.Login is answered as a handler accepting it, since a program has nobody to ask, so every login is accepted: which of the chart's accepting answers is taken is still weighed by its guards, as it arrives
+  💭 where the connection rests: 0 is NotLoggedOn, 1 is Authenticating, 2 is InStep, 3 is Behind, 4 is LoggingOut, 5 is Disconnected
+  0 ➡️ 🖍🆕 hoststate
+  💭 the numbers the session keeps
+  1 ➡️ 🖍🆕 hostkeptnextsequence
+  1 ➡️ 🖍🆕 hostkeptexpectedsequence
+  30 ➡️ 🖍🆕 hostkeptheartbeatinterval
+  💭 who the other end is - the first sender heard from - and the message being written
+  📇 🔤🔤❗️ ➡️ 🖍🆕 hostcounterparty
+  📇 🔤🔤❗️ ➡️ 🖍🆕 hostbody
+  📇 🔤🔤❗️ ➡️ 🖍🆕 hostfull
+  📇 🔤🔤❗️ ➡️ 🖍🆕 hostdigits
+  💭 where each tag the chart reads begins in the message being read, and how long its value is
+  -1 ➡️ 🖍🆕 hostat7
+  0 ➡️ 🖍🆕 hostlong7
+  -1 ➡️ 🖍🆕 hostat16
+  0 ➡️ 🖍🆕 hostlong16
+  -1 ➡️ 🖍🆕 hostat34
+  0 ➡️ 🖍🆕 hostlong34
+  -1 ➡️ 🖍🆕 hostat35
+  0 ➡️ 🖍🆕 hostlong35
+  -1 ➡️ 🖍🆕 hostat36
+  0 ➡️ 🖍🆕 hostlong36
+  -1 ➡️ 🖍🆕 hostat43
+  0 ➡️ 🖍🆕 hostlong43
+  -1 ➡️ 🖍🆕 hostat49
+  0 ➡️ 🖍🆕 hostlong49
+  -1 ➡️ 🖍🆕 hostat56
+  0 ➡️ 🖍🆕 hostlong56
+  -1 ➡️ 🖍🆕 hostat108
+  0 ➡️ 🖍🆕 hostlong108
+  -1 ➡️ 🖍🆕 hostat112
+  0 ➡️ 🖍🆕 hostlong112
+  -1 ➡️ 🖍🆕 hostat123
+  0 ➡️ 🖍🆕 hostlong123
+
+  💭 opens in NotLoggedOn
+  hoststate ➡️ 🖍 hostnext
+  💭 rests in NotLoggedOn
+  0 ➡️ 🖍 hostnext
+  hostnext ➡️ 🖍 hoststate
+
+  📏 frame❓ ➡️ hostlength
+  1 ➡️ 🖍🆕 hostscanning
+  🔁 hostscanning 🙌 1 🍇
+    0 ➡️ 🖍 hosttag
+    1 ➡️ 🖍 hostintag
+    🔁 hostintag 🙌 1 🍇
+      ↪️ position ▶️🙌 hostlength 🍇
+        0 ➡️ 🖍 hostintag
+        0 ➡️ 🖍 hostscanning
+      🍉
+      🙅 🍇
+        position ➡️ 🖍 cursor
+        🔢 🐽 frame cursor❗️❗️ ➡️ 🖍 raw
+        raw ⭕ 255 ➡️ 🖍 hostcharacter
+        position ➕ 1 ➡️ 🖍 position
+        ↪️ hostcharacter 🙌 61 🍇
+          0 ➡️ 🖍 hostintag
+        🍉
+        🙅 🍇
+          hosttag ✖ 10 ➕ hostcharacter ➖ 48 ➡️ 🖍 hosttag
+        🍉
+      🍉
+    🍉
+    ↪️ hostscanning 🙌 1 🍇
+      position ➡️ 🖍 hostfrom
+      1 ➡️ 🖍 hostinvalue
+      🔁 hostinvalue 🙌 1 🍇
+        ↪️ position ▶️🙌 hostlength 🍇
+          0 ➡️ 🖍 hostinvalue
+        🍉
+        🙅 🍇
+          position ➡️ 🖍 cursor
+          🔢 🐽 frame cursor❗️❗️ ➡️ 🖍 raw
+          raw ⭕ 255 ➡️ 🖍 hostcharacter
+          ↪️ hostcharacter 🙌 1 🍇
+            0 ➡️ 🖍 hostinvalue
+          🍉
+          🙅 🍇
+            position ➕ 1 ➡️ 🖍 position
+          🍉
+        🍉
+      🍉
+      position ➖ hostfrom ➡️ 🖍 hostsize
+      position ➕ 1 ➡️ 🖍 position
+      ↪️ hosttag 🙌 7 🍇
+        hostfrom ➡️ 🖍 hostat7
+        hostsize ➡️ 🖍 hostlong7
+      🍉
+      ↪️ hosttag 🙌 16 🍇
+        hostfrom ➡️ 🖍 hostat16
+        hostsize ➡️ 🖍 hostlong16
+      🍉
+      ↪️ hosttag 🙌 34 🍇
+        hostfrom ➡️ 🖍 hostat34
+        hostsize ➡️ 🖍 hostlong34
+      🍉
+      ↪️ hosttag 🙌 35 🍇
+        hostfrom ➡️ 🖍 hostat35
+        hostsize ➡️ 🖍 hostlong35
+      🍉
+      ↪️ hosttag 🙌 36 🍇
+        hostfrom ➡️ 🖍 hostat36
+        hostsize ➡️ 🖍 hostlong36
+      🍉
+      ↪️ hosttag 🙌 43 🍇
+        hostfrom ➡️ 🖍 hostat43
+        hostsize ➡️ 🖍 hostlong43
+      🍉
+      ↪️ hosttag 🙌 49 🍇
+        hostfrom ➡️ 🖍 hostat49
+        hostsize ➡️ 🖍 hostlong49
+      🍉
+      ↪️ hosttag 🙌 56 🍇
+        hostfrom ➡️ 🖍 hostat56
+        hostsize ➡️ 🖍 hostlong56
+      🍉
+      ↪️ hosttag 🙌 108 🍇
+        hostfrom ➡️ 🖍 hostat108
+        hostsize ➡️ 🖍 hostlong108
+      🍉
+      ↪️ hosttag 🙌 112 🍇
+        hostfrom ➡️ 🖍 hostat112
+        hostsize ➡️ 🖍 hostlong112
+      🍉
+      ↪️ hosttag 🙌 123 🍇
+        hostfrom ➡️ 🖍 hostat123
+        hostsize ➡️ 🖍 hostlong123
+      🍉
+      ↪️ hosttag 🙌 10 🍇
+        💭 a whole message: whoever logs on is answered under the comp id they log on with, the first sender heard
+        ↪️ 📏 hostcounterparty❓ 🙌 0 🍇
+          ↪️ hostat49 ▶️ -1 🍇
+            🔪 frame hostat49 hostlong49❗️ ➡️ 🖍 hostcounterparty
+          🍉
+        🍉
+        💭 its MsgType's first character says which it is
+        0 ➡️ 🖍 hostkind
+        ↪️ hostat35 ▶️ -1 🍇
+          ↪️ hostlong35 ▶️ 0 🍇
+            hostat35 ➡️ 🖍 cursor
+            🔢 🐽 frame cursor❗️❗️ ➡️ 🖍 raw
+            raw ⭕ 255 ➡️ 🖍 hostkind
+          🍉
+        🍉
+        💭 tag 7, RequestedSequenceNumber, as a number
+        0 ➡️ 🖍 hostvalue7
+        ↪️ hostat7 ▶️ -1 🍇
+          🔂 hoststep 🆕⏩ hostat7 hostat7 ➕ hostlong7❗️ 🍇
+            hoststep ➡️ 🖍 cursor
+            🔢 🐽 frame cursor❗️❗️ ➡️ 🖍 raw
+            raw ⭕ 255 ➡️ 🖍 hostcharacter
+            hostvalue7 ✖ 10 ➕ hostcharacter ➖ 48 ➡️ 🖍 hostvalue7
+          🍉
+        🍉
+        💭 tag 16, EndSequenceNumber, as a number
+        0 ➡️ 🖍 hostvalue16
+        ↪️ hostat16 ▶️ -1 🍇
+          🔂 hoststep 🆕⏩ hostat16 hostat16 ➕ hostlong16❗️ 🍇
+            hoststep ➡️ 🖍 cursor
+            🔢 🐽 frame cursor❗️❗️ ➡️ 🖍 raw
+            raw ⭕ 255 ➡️ 🖍 hostcharacter
+            hostvalue16 ✖ 10 ➕ hostcharacter ➖ 48 ➡️ 🖍 hostvalue16
+          🍉
+        🍉
+        💭 tag 34, SequenceNumber, as a number
+        0 ➡️ 🖍 hostvalue34
+        ↪️ hostat34 ▶️ -1 🍇
+          🔂 hoststep 🆕⏩ hostat34 hostat34 ➕ hostlong34❗️ 🍇
+            hoststep ➡️ 🖍 cursor
+            🔢 🐽 frame cursor❗️❗️ ➡️ 🖍 raw
+            raw ⭕ 255 ➡️ 🖍 hostcharacter
+            hostvalue34 ✖ 10 ➕ hostcharacter ➖ 48 ➡️ 🖍 hostvalue34
+          🍉
+        🍉
+        💭 tag 36, NewSequenceNumber, as a number
+        0 ➡️ 🖍 hostvalue36
+        ↪️ hostat36 ▶️ -1 🍇
+          🔂 hoststep 🆕⏩ hostat36 hostat36 ➕ hostlong36❗️ 🍇
+            hoststep ➡️ 🖍 cursor
+            🔢 🐽 frame cursor❗️❗️ ➡️ 🖍 raw
+            raw ⭕ 255 ➡️ 🖍 hostcharacter
+            hostvalue36 ✖ 10 ➕ hostcharacter ➖ 48 ➡️ 🖍 hostvalue36
+          🍉
+        🍉
+        💭 tag 43, PossibleDuplicate, as whether it says Y
+        0 ➡️ 🖍 hostvalue43
+        ↪️ hostat43 ▶️ -1 🍇
+          ↪️ hostlong43 ▶️ 0 🍇
+            hostat43 ➡️ 🖍 cursor
+            🔢 🐽 frame cursor❗️❗️ ➡️ 🖍 raw
+            raw ⭕ 255 ➡️ 🖍 hostcharacter
+            ↪️ hostcharacter 🙌 89 🍇
+              1 ➡️ 🖍 hostvalue43
+            🍉
+          🍉
+        🍉
+        💭 tag 108, HeartbeatInterval, as a number
+        0 ➡️ 🖍 hostvalue108
+        ↪️ hostat108 ▶️ -1 🍇
+          🔂 hoststep 🆕⏩ hostat108 hostat108 ➕ hostlong108❗️ 🍇
+            hoststep ➡️ 🖍 cursor
+            🔢 🐽 frame cursor❗️❗️ ➡️ 🖍 raw
+            raw ⭕ 255 ➡️ 🖍 hostcharacter
+            hostvalue108 ✖ 10 ➕ hostcharacter ➖ 48 ➡️ 🖍 hostvalue108
+          🍉
+        🍉
+        💭 tag 123, GapFill, as whether it says Y
+        0 ➡️ 🖍 hostvalue123
+        ↪️ hostat123 ▶️ -1 🍇
+          ↪️ hostlong123 ▶️ 0 🍇
+            hostat123 ➡️ 🖍 cursor
+            🔢 🐽 frame cursor❗️❗️ ➡️ 🖍 raw
+            raw ⭕ 255 ➡️ 🖍 hostcharacter
+            ↪️ hostcharacter 🙌 89 🍇
+              1 ➡️ 🖍 hostvalue123
+            🍉
+          🍉
+        🍉
+        hoststate ➡️ 🖍 hostnext
+        ↪️ hostkind ▶️ 0 🍇
+          ↪️ hoststate 🙌 0 🍇
+            💭 in NotLoggedOn
+            1 ➡️ 🖍 hostpending0
+            💭 Receive.Login.Request [Field:Target != State:CompId] -> Disconnected
+            ↪️ hostpending0 🙌 1 🍇
+              0 ➡️ 🖍 hostholds
+              ↪️ hostkind 🙌 65 🍇
+                1 ➡️ 🖍 hostholds
+              🍉
+              ↪️ hostholds 🙌 1 🍇
+                💭 Arrived { Field = Heard { Marking = Target, Tag = 56, How = Text } } NotEqual Worded { Text = IEXG }
+                0 ➡️ 🖍 hostflag
+                ↪️ hostat56 ▶️ -1 🍇
+                  ↪️ hostlong56 🙌 4 🍇
+                    📇 🔤IEXG🔤❗️ ➡️ 🖍 hostdigits
+                    0 ➡️ 🖍 room
+                    hostat56 ➡️ 🖍 began
+                    🔂 step 🆕⏩ 0 4❗️ 🍇
+                      began ➕ step ➡️ 🖍 cursor
+                      🔢 🐽 frame cursor❗️❗️ ⭕ 255 ➡️ 🖍 raw
+                      🔢 🐽 hostdigits step❗️❗️ ⭕ 255 ➡️ 🖍 digit
+                      ↪️ raw 🙌 digit 🍇
+                        room ➕ 1 ➡️ 🖍 room
+                      🍉
+                    🍉
+                    0 ➡️ 🖍 hostflag
+                    ↪️ room 🙌 4 🍇
+                      1 ➡️ 🖍 hostflag
+                    🍉
+                  🍉
+                🍉
+                ↪️ hostflag 🙌 1 🍇
+                  0 ➡️ 🖍 hostholds
+                🍉
+              🍉
+              ↪️ hostholds 🙌 1 🍇
+                0 ➡️ 🖍 hostpending0
+                💭 writes Logout
+                📇 🔤🔤❗️ ➕ 🔪 table 51 1❗️ ➕ 🔪 table 53 1❗️ ➕ 🔪 table 61 1❗️ ➕ 🔪 table 53 1❗️ ➕ 🔪 table 1 1❗️ ➡️ 🖍 hostbody
+                hostbody ➕ 📇 🔤🔤❗️ ➕ 🔪 table 52 1❗️ ➕ 🔪 table 57 1❗️ ➕ 🔪 table 61 1❗️ ➕ 🔪 table 73 1❗️ ➕ 🔪 table 69 1❗️ ➕ 🔪 table 88 1❗️ ➕ 🔪 table 71 1❗️ ➕ 🔪 table 1 1❗️ ➡️ 🖍 hostbody
+                hostbody ➕ 📇 🔤56=🔤❗️ ➕ hostcounterparty ➕ 📇 🔤🔤❗️ ➕ 🔪 table 1 1❗️ ➡️ 🖍 hostbody
+                hostkeptnextsequence ➡️ 🖍 hostcounted
+                📇 🔤🔤❗️ ➡️ 🖍 hostdigits
+                ↪️ hostcounted 🙌 0 🍇
+                  📇 🔤0🔤❗️ ➡️ 🖍 hostdigits
+                🍉
+                🔁 hostcounted ▶️ 0 🍇
+                  hostcounted 🚮 10 ➕ 48 ➡️ 🖍 code
+                  🔪 table code 1❗️ ➕ hostdigits ➡️ 🖍 hostdigits
+                  hostcounted ➗ 10 ➡️ 🖍 hostcounted
+                🍉
+                hostbody ➕ 📇 🔤34=🔤❗️ ➕ hostdigits ➕ 📇 🔤🔤❗️ ➕ 🔪 table 1 1❗️ ➡️ 🖍 hostbody
+                hostbody ➕ 📇 🔤🔤❗️ ➕ 🔪 table 53 1❗️ ➕ 🔪 table 50 1❗️ ➕ 🔪 table 61 1❗️ ➕ 🔪 table 50 1❗️ ➕ 🔪 table 48 1❗️ ➕ 🔪 table 50 1❗️ ➕ 🔪 table 54 1❗️ ➕ 🔪 table 48 1❗️ ➕ 🔪 table 49 1❗️ ➕ 🔪 table 48 1❗️ ➕ 🔪 table 50 1❗️ ➕ 🔪 table 45 1❗️ ➕ 🔪 table 49 1❗️ ➕ 🔪 table 52 1❗️ ➕ 🔪 table 58 1❗️ ➕ 🔪 table 51 1❗️ ➕ 🔪 table 48 1❗️ ➕ 🔪 table 58 1❗️ ➕ 🔪 table 48 1❗️ ➕ 🔪 table 48 1❗️ ➕ 🔪 table 46 1❗️ ➕ 🔪 table 48 1❗️ ➕ 🔪 table 48 1❗️ ➕ 🔪 table 48 1❗️ ➕ 🔪 table 1 1❗️ ➡️ 🖍 hostbody
+                hostbody ➕ 📇 🔤🔤❗️ ➕ 🔪 table 53 1❗️ ➕ 🔪 table 56 1❗️ ➕ 🔪 table 61 1❗️ ➕ 🔪 table 105 1❗️ ➕ 🔪 table 116 1❗️ ➕ 🔪 table 32 1❗️ ➕ 🔪 table 110 1❗️ ➕ 🔪 table 97 1❗️ ➕ 🔪 table 109 1❗️ ➕ 🔪 table 101 1❗️ ➕ 🔪 table 115 1❗️ ➕ 🔪 table 32 1❗️ ➕ 🔪 table 97 1❗️ ➕ 🔪 table 110 1❗️ ➕ 🔪 table 111 1❗️ ➕ 🔪 table 116 1❗️ ➕ 🔪 table 104 1❗️ ➕ 🔪 table 101 1❗️ ➕ 🔪 table 114 1❗️ ➕ 🔪 table 32 1❗️ ➕ 🔪 table 116 1❗️ ➕ 🔪 table 97 1❗️ ➕ 🔪 table 114 1❗️ ➕ 🔪 table 103 1❗️ ➕ 🔪 table 101 1❗️ ➕ 🔪 table 116 1❗️ ➕ 🔪 table 1 1❗️ ➡️ 🖍 hostbody
+                💭 framed: the version and the body's length ahead of it, and the checksum of every byte before it after
+                📏 hostbody❓ ➡️ 🖍 hostcounted
+                📇 🔤🔤❗️ ➡️ 🖍 hostdigits
+                ↪️ hostcounted 🙌 0 🍇
+                  📇 🔤0🔤❗️ ➡️ 🖍 hostdigits
+                🍉
+                🔁 hostcounted ▶️ 0 🍇
+                  hostcounted 🚮 10 ➕ 48 ➡️ 🖍 code
+                  🔪 table code 1❗️ ➕ hostdigits ➡️ 🖍 hostdigits
+                  hostcounted ➗ 10 ➡️ 🖍 hostcounted
+                🍉
+                📇 🔤🔤❗️ ➕ 🔪 table 56 1❗️ ➕ 🔪 table 61 1❗️ ➕ 🔪 table 70 1❗️ ➕ 🔪 table 73 1❗️ ➕ 🔪 table 88 1❗️ ➕ 🔪 table 46 1❗️ ➕ 🔪 table 52 1❗️ ➕ 🔪 table 46 1❗️ ➕ 🔪 table 50 1❗️ ➕ 🔪 table 1 1❗️ ➕ 🔪 table 57 1❗️ ➕ 🔪 table 61 1❗️ ➕ hostdigits ➡️ 🖍 hostfull
+                hostfull ➕ 📇 🔤🔤❗️ ➕ 🔪 table 1 1❗️ ➕ hostbody ➡️ 🖍 hostfull
+                0 ➡️ 🖍 hostsum
+                🔂 hoststep 🆕⏩ 0 📏 hostfull❓❗️ 🍇
+                  hoststep ➡️ 🖍 cursor
+                  🔢 🐽 hostfull cursor❗️❗️ ➡️ 🖍 raw
+                  raw ⭕ 255 ➡️ 🖍 hostcharacter
+                  hostsum ➕ hostcharacter ➡️ 🖍 hostsum
+                🍉
+                hostsum 🚮 256 ➡️ 🖍 hostsum
+                hostsum ➗ 100 ➕ 48 ➡️ 🖍 code
+                🔪 table code 1❗️ ➡️ 🖍 hostdigits
+                hostsum ➗ 10 🚮 10 ➕ 48 ➡️ 🖍 code
+                hostdigits ➕ 🔪 table code 1❗️ ➡️ 🖍 hostdigits
+                hostsum 🚮 10 ➕ 48 ➡️ 🖍 code
+                hostdigits ➕ 🔪 table code 1❗️ ➡️ 🖍 hostdigits
+                wrote ➕ hostfull ➡️ 🖍 wrote
+                wrote ➕ 📇 🔤10=🔤❗️ ➡️ 🖍 wrote
+                wrote ➕ hostdigits ➡️ 🖍 wrote
+                wrote ➕ 📇 🔤🔤❗️ ➕ 🔪 table 1 1❗️ ➡️ 🖍 wrote
+                💭 NextSequence = Kept { Datum = NextSequence, Advance = 1 }
+                hostkeptnextsequence ➕ 1 ➡️ 🖍 hostkeptnextsequence
+                💭 rests in Disconnected
+                5 ➡️ 🖍 hostnext
+              🍉
+            🍉
+            💭 Receive.Login.Request -> Authenticating
+            ↪️ hostpending0 🙌 1 🍇
+              0 ➡️ 🖍 hostholds
+              ↪️ hostkind 🙌 65 🍇
+                1 ➡️ 🖍 hostholds
+              🍉
+              ↪️ hostholds 🙌 1 🍇
+                0 ➡️ 🖍 hostpending0
+                💭 HeartbeatInterval = Arrived { Field = Heard { Marking = HeartbeatInterval, Tag = 108, How = Number } }
+                hostvalue108 ➡️ 🖍 hostkeptheartbeatinterval
+                💭 rests in Authenticating
+                1 ➡️ 🖍 hostnext
+                1 ➡️ 🖍 hostpending1
+                💭 Handler.Login.Accepted [Field:SequenceNumber < State:ExpectedSequence] -> Disconnected
+                ↪️ hostpending1 🙌 1 🍇
+                  1 ➡️ 🖍 hostholds
+                  💭 Arrived { Field = Heard { Marking = SequenceNumber, Tag = 34, How = Number } } Less Kept { Datum = ExpectedSequence, Advance = 0 }
+                  hostvalue34 ➡️ 🖍 hostleft
+                  hostkeptexpectedsequence ➡️ 🖍 hostright
+                  ↪️ hostleft ◀️ hostright 🍇
+                  🍉
+                  🙅 🍇
+                    0 ➡️ 🖍 hostholds
+                  🍉
+                  ↪️ hostholds 🙌 1 🍇
+                    0 ➡️ 🖍 hostpending1
+                    💭 writes Logout
+                    📇 🔤🔤❗️ ➕ 🔪 table 51 1❗️ ➕ 🔪 table 53 1❗️ ➕ 🔪 table 61 1❗️ ➕ 🔪 table 53 1❗️ ➕ 🔪 table 1 1❗️ ➡️ 🖍 hostbody
+                    hostbody ➕ 📇 🔤🔤❗️ ➕ 🔪 table 52 1❗️ ➕ 🔪 table 57 1❗️ ➕ 🔪 table 61 1❗️ ➕ 🔪 table 73 1❗️ ➕ 🔪 table 69 1❗️ ➕ 🔪 table 88 1❗️ ➕ 🔪 table 71 1❗️ ➕ 🔪 table 1 1❗️ ➡️ 🖍 hostbody
+                    hostbody ➕ 📇 🔤56=🔤❗️ ➕ hostcounterparty ➕ 📇 🔤🔤❗️ ➕ 🔪 table 1 1❗️ ➡️ 🖍 hostbody
+                    hostkeptnextsequence ➡️ 🖍 hostcounted
+                    📇 🔤🔤❗️ ➡️ 🖍 hostdigits
+                    ↪️ hostcounted 🙌 0 🍇
+                      📇 🔤0🔤❗️ ➡️ 🖍 hostdigits
+                    🍉
+                    🔁 hostcounted ▶️ 0 🍇
+                      hostcounted 🚮 10 ➕ 48 ➡️ 🖍 code
+                      🔪 table code 1❗️ ➕ hostdigits ➡️ 🖍 hostdigits
+                      hostcounted ➗ 10 ➡️ 🖍 hostcounted
+                    🍉
+                    hostbody ➕ 📇 🔤34=🔤❗️ ➕ hostdigits ➕ 📇 🔤🔤❗️ ➕ 🔪 table 1 1❗️ ➡️ 🖍 hostbody
+                    hostbody ➕ 📇 🔤🔤❗️ ➕ 🔪 table 53 1❗️ ➕ 🔪 table 50 1❗️ ➕ 🔪 table 61 1❗️ ➕ 🔪 table 50 1❗️ ➕ 🔪 table 48 1❗️ ➕ 🔪 table 50 1❗️ ➕ 🔪 table 54 1❗️ ➕ 🔪 table 48 1❗️ ➕ 🔪 table 49 1❗️ ➕ 🔪 table 48 1❗️ ➕ 🔪 table 50 1❗️ ➕ 🔪 table 45 1❗️ ➕ 🔪 table 49 1❗️ ➕ 🔪 table 52 1❗️ ➕ 🔪 table 58 1❗️ ➕ 🔪 table 51 1❗️ ➕ 🔪 table 48 1❗️ ➕ 🔪 table 58 1❗️ ➕ 🔪 table 48 1❗️ ➕ 🔪 table 48 1❗️ ➕ 🔪 table 46 1❗️ ➕ 🔪 table 48 1❗️ ➕ 🔪 table 48 1❗️ ➕ 🔪 table 48 1❗️ ➕ 🔪 table 1 1❗️ ➡️ 🖍 hostbody
+                    hostbody ➕ 📇 🔤🔤❗️ ➕ 🔪 table 53 1❗️ ➕ 🔪 table 56 1❗️ ➕ 🔪 table 61 1❗️ ➕ 🔪 table 77 1❗️ ➕ 🔪 table 115 1❗️ ➕ 🔪 table 103 1❗️ ➕ 🔪 table 83 1❗️ ➕ 🔪 table 101 1❗️ ➕ 🔪 table 113 1❗️ ➕ 🔪 table 78 1❗️ ➕ 🔪 table 117 1❗️ ➕ 🔪 table 109 1❗️ ➕ 🔪 table 32 1❗️ ➕ 🔪 table 108 1❗️ ➕ 🔪 table 111 1❗️ ➕ 🔪 table 119 1❗️ ➕ 🔪 table 101 1❗️ ➕ 🔪 table 114 1❗️ ➕ 🔪 table 32 1❗️ ➕ 🔪 table 116 1❗️ ➕ 🔪 table 104 1❗️ ➕ 🔪 table 97 1❗️ ➕ 🔪 table 110 1❗️ ➕ 🔪 table 32 1❗️ ➕ 🔪 table 101 1❗️ ➕ 🔪 table 120 1❗️ ➕ 🔪 table 112 1❗️ ➕ 🔪 table 101 1❗️ ➕ 🔪 table 99 1❗️ ➕ 🔪 table 116 1❗️ ➕ 🔪 table 101 1❗️ ➕ 🔪 table 100 1❗️ ➕ 🔪 table 1 1❗️ ➡️ 🖍 hostbody
+                    💭 framed: the version and the body's length ahead of it, and the checksum of every byte before it after
+                    📏 hostbody❓ ➡️ 🖍 hostcounted
+                    📇 🔤🔤❗️ ➡️ 🖍 hostdigits
+                    ↪️ hostcounted 🙌 0 🍇
+                      📇 🔤0🔤❗️ ➡️ 🖍 hostdigits
+                    🍉
+                    🔁 hostcounted ▶️ 0 🍇
+                      hostcounted 🚮 10 ➕ 48 ➡️ 🖍 code
+                      🔪 table code 1❗️ ➕ hostdigits ➡️ 🖍 hostdigits
+                      hostcounted ➗ 10 ➡️ 🖍 hostcounted
+                    🍉
+                    📇 🔤🔤❗️ ➕ 🔪 table 56 1❗️ ➕ 🔪 table 61 1❗️ ➕ 🔪 table 70 1❗️ ➕ 🔪 table 73 1❗️ ➕ 🔪 table 88 1❗️ ➕ 🔪 table 46 1❗️ ➕ 🔪 table 52 1❗️ ➕ 🔪 table 46 1❗️ ➕ 🔪 table 50 1❗️ ➕ 🔪 table 1 1❗️ ➕ 🔪 table 57 1❗️ ➕ 🔪 table 61 1❗️ ➕ hostdigits ➡️ 🖍 hostfull
+                    hostfull ➕ 📇 🔤🔤❗️ ➕ 🔪 table 1 1❗️ ➕ hostbody ➡️ 🖍 hostfull
+                    0 ➡️ 🖍 hostsum
+                    🔂 hoststep 🆕⏩ 0 📏 hostfull❓❗️ 🍇
+                      hoststep ➡️ 🖍 cursor
+                      🔢 🐽 hostfull cursor❗️❗️ ➡️ 🖍 raw
+                      raw ⭕ 255 ➡️ 🖍 hostcharacter
+                      hostsum ➕ hostcharacter ➡️ 🖍 hostsum
+                    🍉
+                    hostsum 🚮 256 ➡️ 🖍 hostsum
+                    hostsum ➗ 100 ➕ 48 ➡️ 🖍 code
+                    🔪 table code 1❗️ ➡️ 🖍 hostdigits
+                    hostsum ➗ 10 🚮 10 ➕ 48 ➡️ 🖍 code
+                    hostdigits ➕ 🔪 table code 1❗️ ➡️ 🖍 hostdigits
+                    hostsum 🚮 10 ➕ 48 ➡️ 🖍 code
+                    hostdigits ➕ 🔪 table code 1❗️ ➡️ 🖍 hostdigits
+                    wrote ➕ hostfull ➡️ 🖍 wrote
+                    wrote ➕ 📇 🔤10=🔤❗️ ➡️ 🖍 wrote
+                    wrote ➕ hostdigits ➡️ 🖍 wrote
+                    wrote ➕ 📇 🔤🔤❗️ ➕ 🔪 table 1 1❗️ ➡️ 🖍 wrote
+                    💭 NextSequence = Kept { Datum = NextSequence, Advance = 1 }
+                    hostkeptnextsequence ➕ 1 ➡️ 🖍 hostkeptnextsequence
+                    💭 rests in Disconnected
+                    5 ➡️ 🖍 hostnext
+                  🍉
+                🍉
+                💭 Handler.Login.Accepted [Field:SequenceNumber > State:ExpectedSequence] -> Behind
+                ↪️ hostpending1 🙌 1 🍇
+                  1 ➡️ 🖍 hostholds
+                  💭 Arrived { Field = Heard { Marking = SequenceNumber, Tag = 34, How = Number } } Greater Kept { Datum = ExpectedSequence, Advance = 0 }
+                  hostvalue34 ➡️ 🖍 hostleft
+                  hostkeptexpectedsequence ➡️ 🖍 hostright
+                  ↪️ hostright ◀️ hostleft 🍇
+                  🍉
+                  🙅 🍇
+                    0 ➡️ 🖍 hostholds
+                  🍉
+                  ↪️ hostholds 🙌 1 🍇
+                    0 ➡️ 🖍 hostpending1
+                    💭 writes Logon
+                    📇 🔤🔤❗️ ➕ 🔪 table 51 1❗️ ➕ 🔪 table 53 1❗️ ➕ 🔪 table 61 1❗️ ➕ 🔪 table 65 1❗️ ➕ 🔪 table 1 1❗️ ➡️ 🖍 hostbody
+                    hostbody ➕ 📇 🔤🔤❗️ ➕ 🔪 table 52 1❗️ ➕ 🔪 table 57 1❗️ ➕ 🔪 table 61 1❗️ ➕ 🔪 table 73 1❗️ ➕ 🔪 table 69 1❗️ ➕ 🔪 table 88 1❗️ ➕ 🔪 table 71 1❗️ ➕ 🔪 table 1 1❗️ ➡️ 🖍 hostbody
+                    hostbody ➕ 📇 🔤56=🔤❗️ ➕ hostcounterparty ➕ 📇 🔤🔤❗️ ➕ 🔪 table 1 1❗️ ➡️ 🖍 hostbody
+                    hostkeptnextsequence ➡️ 🖍 hostcounted
+                    📇 🔤🔤❗️ ➡️ 🖍 hostdigits
+                    ↪️ hostcounted 🙌 0 🍇
+                      📇 🔤0🔤❗️ ➡️ 🖍 hostdigits
+                    🍉
+                    🔁 hostcounted ▶️ 0 🍇
+                      hostcounted 🚮 10 ➕ 48 ➡️ 🖍 code
+                      🔪 table code 1❗️ ➕ hostdigits ➡️ 🖍 hostdigits
+                      hostcounted ➗ 10 ➡️ 🖍 hostcounted
+                    🍉
+                    hostbody ➕ 📇 🔤34=🔤❗️ ➕ hostdigits ➕ 📇 🔤🔤❗️ ➕ 🔪 table 1 1❗️ ➡️ 🖍 hostbody
+                    hostbody ➕ 📇 🔤🔤❗️ ➕ 🔪 table 53 1❗️ ➕ 🔪 table 50 1❗️ ➕ 🔪 table 61 1❗️ ➕ 🔪 table 50 1❗️ ➕ 🔪 table 48 1❗️ ➕ 🔪 table 50 1❗️ ➕ 🔪 table 54 1❗️ ➕ 🔪 table 48 1❗️ ➕ 🔪 table 49 1❗️ ➕ 🔪 table 48 1❗️ ➕ 🔪 table 50 1❗️ ➕ 🔪 table 45 1❗️ ➕ 🔪 table 49 1❗️ ➕ 🔪 table 52 1❗️ ➕ 🔪 table 58 1❗️ ➕ 🔪 table 51 1❗️ ➕ 🔪 table 48 1❗️ ➕ 🔪 table 58 1❗️ ➕ 🔪 table 48 1❗️ ➕ 🔪 table 48 1❗️ ➕ 🔪 table 46 1❗️ ➕ 🔪 table 48 1❗️ ➕ 🔪 table 48 1❗️ ➕ 🔪 table 48 1❗️ ➕ 🔪 table 1 1❗️ ➡️ 🖍 hostbody
+                    hostkeptheartbeatinterval ➡️ 🖍 hostcounted
+                    📇 🔤🔤❗️ ➡️ 🖍 hostdigits
+                    ↪️ hostcounted 🙌 0 🍇
+                      📇 🔤0🔤❗️ ➡️ 🖍 hostdigits
+                    🍉
+                    🔁 hostcounted ▶️ 0 🍇
+                      hostcounted 🚮 10 ➕ 48 ➡️ 🖍 code
+                      🔪 table code 1❗️ ➕ hostdigits ➡️ 🖍 hostdigits
+                      hostcounted ➗ 10 ➡️ 🖍 hostcounted
+                    🍉
+                    hostbody ➕ 📇 🔤108=🔤❗️ ➕ hostdigits ➕ 📇 🔤🔤❗️ ➕ 🔪 table 1 1❗️ ➡️ 🖍 hostbody
+                    💭 framed: the version and the body's length ahead of it, and the checksum of every byte before it after
+                    📏 hostbody❓ ➡️ 🖍 hostcounted
+                    📇 🔤🔤❗️ ➡️ 🖍 hostdigits
+                    ↪️ hostcounted 🙌 0 🍇
+                      📇 🔤0🔤❗️ ➡️ 🖍 hostdigits
+                    🍉
+                    🔁 hostcounted ▶️ 0 🍇
+                      hostcounted 🚮 10 ➕ 48 ➡️ 🖍 code
+                      🔪 table code 1❗️ ➕ hostdigits ➡️ 🖍 hostdigits
+                      hostcounted ➗ 10 ➡️ 🖍 hostcounted
+                    🍉
+                    📇 🔤🔤❗️ ➕ 🔪 table 56 1❗️ ➕ 🔪 table 61 1❗️ ➕ 🔪 table 70 1❗️ ➕ 🔪 table 73 1❗️ ➕ 🔪 table 88 1❗️ ➕ 🔪 table 46 1❗️ ➕ 🔪 table 52 1❗️ ➕ 🔪 table 46 1❗️ ➕ 🔪 table 50 1❗️ ➕ 🔪 table 1 1❗️ ➕ 🔪 table 57 1❗️ ➕ 🔪 table 61 1❗️ ➕ hostdigits ➡️ 🖍 hostfull
+                    hostfull ➕ 📇 🔤🔤❗️ ➕ 🔪 table 1 1❗️ ➕ hostbody ➡️ 🖍 hostfull
+                    0 ➡️ 🖍 hostsum
+                    🔂 hoststep 🆕⏩ 0 📏 hostfull❓❗️ 🍇
+                      hoststep ➡️ 🖍 cursor
+                      🔢 🐽 hostfull cursor❗️❗️ ➡️ 🖍 raw
+                      raw ⭕ 255 ➡️ 🖍 hostcharacter
+                      hostsum ➕ hostcharacter ➡️ 🖍 hostsum
+                    🍉
+                    hostsum 🚮 256 ➡️ 🖍 hostsum
+                    hostsum ➗ 100 ➕ 48 ➡️ 🖍 code
+                    🔪 table code 1❗️ ➡️ 🖍 hostdigits
+                    hostsum ➗ 10 🚮 10 ➕ 48 ➡️ 🖍 code
+                    hostdigits ➕ 🔪 table code 1❗️ ➡️ 🖍 hostdigits
+                    hostsum 🚮 10 ➕ 48 ➡️ 🖍 code
+                    hostdigits ➕ 🔪 table code 1❗️ ➡️ 🖍 hostdigits
+                    wrote ➕ hostfull ➡️ 🖍 wrote
+                    wrote ➕ 📇 🔤10=🔤❗️ ➡️ 🖍 wrote
+                    wrote ➕ hostdigits ➡️ 🖍 wrote
+                    wrote ➕ 📇 🔤🔤❗️ ➕ 🔪 table 1 1❗️ ➡️ 🖍 wrote
+                    💭 NextSequence = Kept { Datum = NextSequence, Advance = 1 }
+                    hostkeptnextsequence ➕ 1 ➡️ 🖍 hostkeptnextsequence
+                    💭 rests in Behind
+                    3 ➡️ 🖍 hostnext
+                    💭 writes ResendRequest
+                    📇 🔤🔤❗️ ➕ 🔪 table 51 1❗️ ➕ 🔪 table 53 1❗️ ➕ 🔪 table 61 1❗️ ➕ 🔪 table 50 1❗️ ➕ 🔪 table 1 1❗️ ➡️ 🖍 hostbody
+                    hostbody ➕ 📇 🔤🔤❗️ ➕ 🔪 table 52 1❗️ ➕ 🔪 table 57 1❗️ ➕ 🔪 table 61 1❗️ ➕ 🔪 table 73 1❗️ ➕ 🔪 table 69 1❗️ ➕ 🔪 table 88 1❗️ ➕ 🔪 table 71 1❗️ ➕ 🔪 table 1 1❗️ ➡️ 🖍 hostbody
+                    hostbody ➕ 📇 🔤56=🔤❗️ ➕ hostcounterparty ➕ 📇 🔤🔤❗️ ➕ 🔪 table 1 1❗️ ➡️ 🖍 hostbody
+                    hostkeptnextsequence ➡️ 🖍 hostcounted
+                    📇 🔤🔤❗️ ➡️ 🖍 hostdigits
+                    ↪️ hostcounted 🙌 0 🍇
+                      📇 🔤0🔤❗️ ➡️ 🖍 hostdigits
+                    🍉
+                    🔁 hostcounted ▶️ 0 🍇
+                      hostcounted 🚮 10 ➕ 48 ➡️ 🖍 code
+                      🔪 table code 1❗️ ➕ hostdigits ➡️ 🖍 hostdigits
+                      hostcounted ➗ 10 ➡️ 🖍 hostcounted
+                    🍉
+                    hostbody ➕ 📇 🔤34=🔤❗️ ➕ hostdigits ➕ 📇 🔤🔤❗️ ➕ 🔪 table 1 1❗️ ➡️ 🖍 hostbody
+                    hostbody ➕ 📇 🔤🔤❗️ ➕ 🔪 table 53 1❗️ ➕ 🔪 table 50 1❗️ ➕ 🔪 table 61 1❗️ ➕ 🔪 table 50 1❗️ ➕ 🔪 table 48 1❗️ ➕ 🔪 table 50 1❗️ ➕ 🔪 table 54 1❗️ ➕ 🔪 table 48 1❗️ ➕ 🔪 table 49 1❗️ ➕ 🔪 table 48 1❗️ ➕ 🔪 table 50 1❗️ ➕ 🔪 table 45 1❗️ ➕ 🔪 table 49 1❗️ ➕ 🔪 table 52 1❗️ ➕ 🔪 table 58 1❗️ ➕ 🔪 table 51 1❗️ ➕ 🔪 table 48 1❗️ ➕ 🔪 table 58 1❗️ ➕ 🔪 table 48 1❗️ ➕ 🔪 table 48 1❗️ ➕ 🔪 table 46 1❗️ ➕ 🔪 table 48 1❗️ ➕ 🔪 table 48 1❗️ ➕ 🔪 table 48 1❗️ ➕ 🔪 table 1 1❗️ ➡️ 🖍 hostbody
+                    hostkeptexpectedsequence ➡️ 🖍 hostcounted
+                    📇 🔤🔤❗️ ➡️ 🖍 hostdigits
+                    ↪️ hostcounted 🙌 0 🍇
+                      📇 🔤0🔤❗️ ➡️ 🖍 hostdigits
+                    🍉
+                    🔁 hostcounted ▶️ 0 🍇
+                      hostcounted 🚮 10 ➕ 48 ➡️ 🖍 code
+                      🔪 table code 1❗️ ➕ hostdigits ➡️ 🖍 hostdigits
+                      hostcounted ➗ 10 ➡️ 🖍 hostcounted
+                    🍉
+                    hostbody ➕ 📇 🔤7=🔤❗️ ➕ hostdigits ➕ 📇 🔤🔤❗️ ➕ 🔪 table 1 1❗️ ➡️ 🖍 hostbody
+                    hostbody ➕ 📇 🔤🔤❗️ ➕ 🔪 table 49 1❗️ ➕ 🔪 table 54 1❗️ ➕ 🔪 table 61 1❗️ ➕ 🔪 table 48 1❗️ ➕ 🔪 table 1 1❗️ ➡️ 🖍 hostbody
+                    💭 framed: the version and the body's length ahead of it, and the checksum of every byte before it after
+                    📏 hostbody❓ ➡️ 🖍 hostcounted
+                    📇 🔤🔤❗️ ➡️ 🖍 hostdigits
+                    ↪️ hostcounted 🙌 0 🍇
+                      📇 🔤0🔤❗️ ➡️ 🖍 hostdigits
+                    🍉
+                    🔁 hostcounted ▶️ 0 🍇
+                      hostcounted 🚮 10 ➕ 48 ➡️ 🖍 code
+                      🔪 table code 1❗️ ➕ hostdigits ➡️ 🖍 hostdigits
+                      hostcounted ➗ 10 ➡️ 🖍 hostcounted
+                    🍉
+                    📇 🔤🔤❗️ ➕ 🔪 table 56 1❗️ ➕ 🔪 table 61 1❗️ ➕ 🔪 table 70 1❗️ ➕ 🔪 table 73 1❗️ ➕ 🔪 table 88 1❗️ ➕ 🔪 table 46 1❗️ ➕ 🔪 table 52 1❗️ ➕ 🔪 table 46 1❗️ ➕ 🔪 table 50 1❗️ ➕ 🔪 table 1 1❗️ ➕ 🔪 table 57 1❗️ ➕ 🔪 table 61 1❗️ ➕ hostdigits ➡️ 🖍 hostfull
+                    hostfull ➕ 📇 🔤🔤❗️ ➕ 🔪 table 1 1❗️ ➕ hostbody ➡️ 🖍 hostfull
+                    0 ➡️ 🖍 hostsum
+                    🔂 hoststep 🆕⏩ 0 📏 hostfull❓❗️ 🍇
+                      hoststep ➡️ 🖍 cursor
+                      🔢 🐽 hostfull cursor❗️❗️ ➡️ 🖍 raw
+                      raw ⭕ 255 ➡️ 🖍 hostcharacter
+                      hostsum ➕ hostcharacter ➡️ 🖍 hostsum
+                    🍉
+                    hostsum 🚮 256 ➡️ 🖍 hostsum
+                    hostsum ➗ 100 ➕ 48 ➡️ 🖍 code
+                    🔪 table code 1❗️ ➡️ 🖍 hostdigits
+                    hostsum ➗ 10 🚮 10 ➕ 48 ➡️ 🖍 code
+                    hostdigits ➕ 🔪 table code 1❗️ ➡️ 🖍 hostdigits
+                    hostsum 🚮 10 ➕ 48 ➡️ 🖍 code
+                    hostdigits ➕ 🔪 table code 1❗️ ➡️ 🖍 hostdigits
+                    wrote ➕ hostfull ➡️ 🖍 wrote
+                    wrote ➕ 📇 🔤10=🔤❗️ ➡️ 🖍 wrote
+                    wrote ➕ hostdigits ➡️ 🖍 wrote
+                    wrote ➕ 📇 🔤🔤❗️ ➕ 🔪 table 1 1❗️ ➡️ 🖍 wrote
+                    💭 NextSequence = Kept { Datum = NextSequence, Advance = 1 }
+                    hostkeptnextsequence ➕ 1 ➡️ 🖍 hostkeptnextsequence
+                  🍉
+                🍉
+                💭 Handler.Login.Accepted -> LoggedOn
+                ↪️ hostpending1 🙌 1 🍇
+                  1 ➡️ 🖍 hostholds
+                  ↪️ hostholds 🙌 1 🍇
+                    0 ➡️ 🖍 hostpending1
+                    💭 ExpectedSequence = Kept { Datum = ExpectedSequence, Advance = 1 }
+                    hostkeptexpectedsequence ➕ 1 ➡️ 🖍 hostkeptexpectedsequence
+                    💭 writes Logon
+                    📇 🔤🔤❗️ ➕ 🔪 table 51 1❗️ ➕ 🔪 table 53 1❗️ ➕ 🔪 table 61 1❗️ ➕ 🔪 table 65 1❗️ ➕ 🔪 table 1 1❗️ ➡️ 🖍 hostbody
+                    hostbody ➕ 📇 🔤🔤❗️ ➕ 🔪 table 52 1❗️ ➕ 🔪 table 57 1❗️ ➕ 🔪 table 61 1❗️ ➕ 🔪 table 73 1❗️ ➕ 🔪 table 69 1❗️ ➕ 🔪 table 88 1❗️ ➕ 🔪 table 71 1❗️ ➕ 🔪 table 1 1❗️ ➡️ 🖍 hostbody
+                    hostbody ➕ 📇 🔤56=🔤❗️ ➕ hostcounterparty ➕ 📇 🔤🔤❗️ ➕ 🔪 table 1 1❗️ ➡️ 🖍 hostbody
+                    hostkeptnextsequence ➡️ 🖍 hostcounted
+                    📇 🔤🔤❗️ ➡️ 🖍 hostdigits
+                    ↪️ hostcounted 🙌 0 🍇
+                      📇 🔤0🔤❗️ ➡️ 🖍 hostdigits
+                    🍉
+                    🔁 hostcounted ▶️ 0 🍇
+                      hostcounted 🚮 10 ➕ 48 ➡️ 🖍 code
+                      🔪 table code 1❗️ ➕ hostdigits ➡️ 🖍 hostdigits
+                      hostcounted ➗ 10 ➡️ 🖍 hostcounted
+                    🍉
+                    hostbody ➕ 📇 🔤34=🔤❗️ ➕ hostdigits ➕ 📇 🔤🔤❗️ ➕ 🔪 table 1 1❗️ ➡️ 🖍 hostbody
+                    hostbody ➕ 📇 🔤🔤❗️ ➕ 🔪 table 53 1❗️ ➕ 🔪 table 50 1❗️ ➕ 🔪 table 61 1❗️ ➕ 🔪 table 50 1❗️ ➕ 🔪 table 48 1❗️ ➕ 🔪 table 50 1❗️ ➕ 🔪 table 54 1❗️ ➕ 🔪 table 48 1❗️ ➕ 🔪 table 49 1❗️ ➕ 🔪 table 48 1❗️ ➕ 🔪 table 50 1❗️ ➕ 🔪 table 45 1❗️ ➕ 🔪 table 49 1❗️ ➕ 🔪 table 52 1❗️ ➕ 🔪 table 58 1❗️ ➕ 🔪 table 51 1❗️ ➕ 🔪 table 48 1❗️ ➕ 🔪 table 58 1❗️ ➕ 🔪 table 48 1❗️ ➕ 🔪 table 48 1❗️ ➕ 🔪 table 46 1❗️ ➕ 🔪 table 48 1❗️ ➕ 🔪 table 48 1❗️ ➕ 🔪 table 48 1❗️ ➕ 🔪 table 1 1❗️ ➡️ 🖍 hostbody
+                    hostkeptheartbeatinterval ➡️ 🖍 hostcounted
+                    📇 🔤🔤❗️ ➡️ 🖍 hostdigits
+                    ↪️ hostcounted 🙌 0 🍇
+                      📇 🔤0🔤❗️ ➡️ 🖍 hostdigits
+                    🍉
+                    🔁 hostcounted ▶️ 0 🍇
+                      hostcounted 🚮 10 ➕ 48 ➡️ 🖍 code
+                      🔪 table code 1❗️ ➕ hostdigits ➡️ 🖍 hostdigits
+                      hostcounted ➗ 10 ➡️ 🖍 hostcounted
+                    🍉
+                    hostbody ➕ 📇 🔤108=🔤❗️ ➕ hostdigits ➕ 📇 🔤🔤❗️ ➕ 🔪 table 1 1❗️ ➡️ 🖍 hostbody
+                    💭 framed: the version and the body's length ahead of it, and the checksum of every byte before it after
+                    📏 hostbody❓ ➡️ 🖍 hostcounted
+                    📇 🔤🔤❗️ ➡️ 🖍 hostdigits
+                    ↪️ hostcounted 🙌 0 🍇
+                      📇 🔤0🔤❗️ ➡️ 🖍 hostdigits
+                    🍉
+                    🔁 hostcounted ▶️ 0 🍇
+                      hostcounted 🚮 10 ➕ 48 ➡️ 🖍 code
+                      🔪 table code 1❗️ ➕ hostdigits ➡️ 🖍 hostdigits
+                      hostcounted ➗ 10 ➡️ 🖍 hostcounted
+                    🍉
+                    📇 🔤🔤❗️ ➕ 🔪 table 56 1❗️ ➕ 🔪 table 61 1❗️ ➕ 🔪 table 70 1❗️ ➕ 🔪 table 73 1❗️ ➕ 🔪 table 88 1❗️ ➕ 🔪 table 46 1❗️ ➕ 🔪 table 52 1❗️ ➕ 🔪 table 46 1❗️ ➕ 🔪 table 50 1❗️ ➕ 🔪 table 1 1❗️ ➕ 🔪 table 57 1❗️ ➕ 🔪 table 61 1❗️ ➕ hostdigits ➡️ 🖍 hostfull
+                    hostfull ➕ 📇 🔤🔤❗️ ➕ 🔪 table 1 1❗️ ➕ hostbody ➡️ 🖍 hostfull
+                    0 ➡️ 🖍 hostsum
+                    🔂 hoststep 🆕⏩ 0 📏 hostfull❓❗️ 🍇
+                      hoststep ➡️ 🖍 cursor
+                      🔢 🐽 hostfull cursor❗️❗️ ➡️ 🖍 raw
+                      raw ⭕ 255 ➡️ 🖍 hostcharacter
+                      hostsum ➕ hostcharacter ➡️ 🖍 hostsum
+                    🍉
+                    hostsum 🚮 256 ➡️ 🖍 hostsum
+                    hostsum ➗ 100 ➕ 48 ➡️ 🖍 code
+                    🔪 table code 1❗️ ➡️ 🖍 hostdigits
+                    hostsum ➗ 10 🚮 10 ➕ 48 ➡️ 🖍 code
+                    hostdigits ➕ 🔪 table code 1❗️ ➡️ 🖍 hostdigits
+                    hostsum 🚮 10 ➕ 48 ➡️ 🖍 code
+                    hostdigits ➕ 🔪 table code 1❗️ ➡️ 🖍 hostdigits
+                    wrote ➕ hostfull ➡️ 🖍 wrote
+                    wrote ➕ 📇 🔤10=🔤❗️ ➡️ 🖍 wrote
+                    wrote ➕ hostdigits ➡️ 🖍 wrote
+                    wrote ➕ 📇 🔤🔤❗️ ➕ 🔪 table 1 1❗️ ➡️ 🖍 wrote
+                    💭 NextSequence = Kept { Datum = NextSequence, Advance = 1 }
+                    hostkeptnextsequence ➕ 1 ➡️ 🖍 hostkeptnextsequence
+                    💭 rests in InStep
+                    2 ➡️ 🖍 hostnext
+                  🍉
+                🍉
+              🍉
+            🍉
+            💭 Receive -> Disconnected
+            ↪️ hostpending0 🙌 1 🍇
+              1 ➡️ 🖍 hostholds
+              ↪️ hostholds 🙌 1 🍇
+                0 ➡️ 🖍 hostpending0
+                💭 rests in Disconnected
+                5 ➡️ 🖍 hostnext
+              🍉
+            🍉
+          🍉
+          ↪️ hoststate 🙌 2 🍇
+            💭 in InStep
+            1 ➡️ 🖍 hostpending0
+            💭 Receive.Session.Reset [Field:GapFill == false]
+            ↪️ hostpending0 🙌 1 🍇
+              0 ➡️ 🖍 hostholds
+              ↪️ hostkind 🙌 52 🍇
+                1 ➡️ 🖍 hostholds
+              🍉
+              ↪️ hostholds 🙌 1 🍇
+                💭 Arrived { Field = Heard { Marking = GapFill, Tag = 123, How = Flag } } Equal Flagged { Set = False }
+                hostvalue123 ➡️ 🖍 hostleft
+                0 ➡️ 🖍 hostright
+                ↪️ hostleft 🙌 hostright 🍇
+                🍉
+                🙅 🍇
+                  0 ➡️ 🖍 hostholds
+                🍉
+              🍉
+              ↪️ hostholds 🙌 1 🍇
+                0 ➡️ 🖍 hostpending0
+                💭 ExpectedSequence = Arrived { Field = Heard { Marking = NewSequenceNumber, Tag = 36, How = Number } }
+                hostvalue36 ➡️ 🖍 hostkeptexpectedsequence
+              🍉
+            🍉
+            💭 Receive [Field:SequenceNumber > State:ExpectedSequence]
+            ↪️ hostpending0 🙌 1 🍇
+              1 ➡️ 🖍 hostholds
+              ↪️ hostholds 🙌 1 🍇
+                💭 Arrived { Field = Heard { Marking = SequenceNumber, Tag = 34, How = Number } } Greater Kept { Datum = ExpectedSequence, Advance = 0 }
+                hostvalue34 ➡️ 🖍 hostleft
+                hostkeptexpectedsequence ➡️ 🖍 hostright
+                ↪️ hostright ◀️ hostleft 🍇
+                🍉
+                🙅 🍇
+                  0 ➡️ 🖍 hostholds
+                🍉
+              🍉
+              ↪️ hostholds 🙌 1 🍇
+                0 ➡️ 🖍 hostpending0
+                💭 writes ResendRequest
+                📇 🔤🔤❗️ ➕ 🔪 table 51 1❗️ ➕ 🔪 table 53 1❗️ ➕ 🔪 table 61 1❗️ ➕ 🔪 table 50 1❗️ ➕ 🔪 table 1 1❗️ ➡️ 🖍 hostbody
+                hostbody ➕ 📇 🔤🔤❗️ ➕ 🔪 table 52 1❗️ ➕ 🔪 table 57 1❗️ ➕ 🔪 table 61 1❗️ ➕ 🔪 table 73 1❗️ ➕ 🔪 table 69 1❗️ ➕ 🔪 table 88 1❗️ ➕ 🔪 table 71 1❗️ ➕ 🔪 table 1 1❗️ ➡️ 🖍 hostbody
+                hostbody ➕ 📇 🔤56=🔤❗️ ➕ hostcounterparty ➕ 📇 🔤🔤❗️ ➕ 🔪 table 1 1❗️ ➡️ 🖍 hostbody
+                hostkeptnextsequence ➡️ 🖍 hostcounted
+                📇 🔤🔤❗️ ➡️ 🖍 hostdigits
+                ↪️ hostcounted 🙌 0 🍇
+                  📇 🔤0🔤❗️ ➡️ 🖍 hostdigits
+                🍉
+                🔁 hostcounted ▶️ 0 🍇
+                  hostcounted 🚮 10 ➕ 48 ➡️ 🖍 code
+                  🔪 table code 1❗️ ➕ hostdigits ➡️ 🖍 hostdigits
+                  hostcounted ➗ 10 ➡️ 🖍 hostcounted
+                🍉
+                hostbody ➕ 📇 🔤34=🔤❗️ ➕ hostdigits ➕ 📇 🔤🔤❗️ ➕ 🔪 table 1 1❗️ ➡️ 🖍 hostbody
+                hostbody ➕ 📇 🔤🔤❗️ ➕ 🔪 table 53 1❗️ ➕ 🔪 table 50 1❗️ ➕ 🔪 table 61 1❗️ ➕ 🔪 table 50 1❗️ ➕ 🔪 table 48 1❗️ ➕ 🔪 table 50 1❗️ ➕ 🔪 table 54 1❗️ ➕ 🔪 table 48 1❗️ ➕ 🔪 table 49 1❗️ ➕ 🔪 table 48 1❗️ ➕ 🔪 table 50 1❗️ ➕ 🔪 table 45 1❗️ ➕ 🔪 table 49 1❗️ ➕ 🔪 table 52 1❗️ ➕ 🔪 table 58 1❗️ ➕ 🔪 table 51 1❗️ ➕ 🔪 table 48 1❗️ ➕ 🔪 table 58 1❗️ ➕ 🔪 table 48 1❗️ ➕ 🔪 table 48 1❗️ ➕ 🔪 table 46 1❗️ ➕ 🔪 table 48 1❗️ ➕ 🔪 table 48 1❗️ ➕ 🔪 table 48 1❗️ ➕ 🔪 table 1 1❗️ ➡️ 🖍 hostbody
+                hostkeptexpectedsequence ➡️ 🖍 hostcounted
+                📇 🔤🔤❗️ ➡️ 🖍 hostdigits
+                ↪️ hostcounted 🙌 0 🍇
+                  📇 🔤0🔤❗️ ➡️ 🖍 hostdigits
+                🍉
+                🔁 hostcounted ▶️ 0 🍇
+                  hostcounted 🚮 10 ➕ 48 ➡️ 🖍 code
+                  🔪 table code 1❗️ ➕ hostdigits ➡️ 🖍 hostdigits
+                  hostcounted ➗ 10 ➡️ 🖍 hostcounted
+                🍉
+                hostbody ➕ 📇 🔤7=🔤❗️ ➕ hostdigits ➕ 📇 🔤🔤❗️ ➕ 🔪 table 1 1❗️ ➡️ 🖍 hostbody
+                hostbody ➕ 📇 🔤🔤❗️ ➕ 🔪 table 49 1❗️ ➕ 🔪 table 54 1❗️ ➕ 🔪 table 61 1❗️ ➕ 🔪 table 48 1❗️ ➕ 🔪 table 1 1❗️ ➡️ 🖍 hostbody
+                💭 framed: the version and the body's length ahead of it, and the checksum of every byte before it after
+                📏 hostbody❓ ➡️ 🖍 hostcounted
+                📇 🔤🔤❗️ ➡️ 🖍 hostdigits
+                ↪️ hostcounted 🙌 0 🍇
+                  📇 🔤0🔤❗️ ➡️ 🖍 hostdigits
+                🍉
+                🔁 hostcounted ▶️ 0 🍇
+                  hostcounted 🚮 10 ➕ 48 ➡️ 🖍 code
+                  🔪 table code 1❗️ ➕ hostdigits ➡️ 🖍 hostdigits
+                  hostcounted ➗ 10 ➡️ 🖍 hostcounted
+                🍉
+                📇 🔤🔤❗️ ➕ 🔪 table 56 1❗️ ➕ 🔪 table 61 1❗️ ➕ 🔪 table 70 1❗️ ➕ 🔪 table 73 1❗️ ➕ 🔪 table 88 1❗️ ➕ 🔪 table 46 1❗️ ➕ 🔪 table 52 1❗️ ➕ 🔪 table 46 1❗️ ➕ 🔪 table 50 1❗️ ➕ 🔪 table 1 1❗️ ➕ 🔪 table 57 1❗️ ➕ 🔪 table 61 1❗️ ➕ hostdigits ➡️ 🖍 hostfull
+                hostfull ➕ 📇 🔤🔤❗️ ➕ 🔪 table 1 1❗️ ➕ hostbody ➡️ 🖍 hostfull
+                0 ➡️ 🖍 hostsum
+                🔂 hoststep 🆕⏩ 0 📏 hostfull❓❗️ 🍇
+                  hoststep ➡️ 🖍 cursor
+                  🔢 🐽 hostfull cursor❗️❗️ ➡️ 🖍 raw
+                  raw ⭕ 255 ➡️ 🖍 hostcharacter
+                  hostsum ➕ hostcharacter ➡️ 🖍 hostsum
+                🍉
+                hostsum 🚮 256 ➡️ 🖍 hostsum
+                hostsum ➗ 100 ➕ 48 ➡️ 🖍 code
+                🔪 table code 1❗️ ➡️ 🖍 hostdigits
+                hostsum ➗ 10 🚮 10 ➕ 48 ➡️ 🖍 code
+                hostdigits ➕ 🔪 table code 1❗️ ➡️ 🖍 hostdigits
+                hostsum 🚮 10 ➕ 48 ➡️ 🖍 code
+                hostdigits ➕ 🔪 table code 1❗️ ➡️ 🖍 hostdigits
+                wrote ➕ hostfull ➡️ 🖍 wrote
+                wrote ➕ 📇 🔤10=🔤❗️ ➡️ 🖍 wrote
+                wrote ➕ hostdigits ➡️ 🖍 wrote
+                wrote ➕ 📇 🔤🔤❗️ ➕ 🔪 table 1 1❗️ ➡️ 🖍 wrote
+                💭 NextSequence = Kept { Datum = NextSequence, Advance = 1 }
+                hostkeptnextsequence ➕ 1 ➡️ 🖍 hostkeptnextsequence
+              🍉
+            🍉
+            💭 Receive [Field:SequenceNumber < State:ExpectedSequence and Field:PossibleDuplicate == true]
+            ↪️ hostpending0 🙌 1 🍇
+              1 ➡️ 🖍 hostholds
+              ↪️ hostholds 🙌 1 🍇
+                💭 Arrived { Field = Heard { Marking = SequenceNumber, Tag = 34, How = Number } } Less Kept { Datum = ExpectedSequence, Advance = 0 }
+                hostvalue34 ➡️ 🖍 hostleft
+                hostkeptexpectedsequence ➡️ 🖍 hostright
+                ↪️ hostleft ◀️ hostright 🍇
+                🍉
+                🙅 🍇
+                  0 ➡️ 🖍 hostholds
+                🍉
+                💭 Arrived { Field = Heard { Marking = PossibleDuplicate, Tag = 43, How = Flag } } Equal Flagged { Set = True }
+                hostvalue43 ➡️ 🖍 hostleft
+                1 ➡️ 🖍 hostright
+                ↪️ hostleft 🙌 hostright 🍇
+                🍉
+                🙅 🍇
+                  0 ➡️ 🖍 hostholds
+                🍉
+              🍉
+              ↪️ hostholds 🙌 1 🍇
+                0 ➡️ 🖍 hostpending0
+              🍉
+            🍉
+            💭 Receive [Field:SequenceNumber < State:ExpectedSequence] -> Disconnected
+            ↪️ hostpending0 🙌 1 🍇
+              1 ➡️ 🖍 hostholds
+              ↪️ hostholds 🙌 1 🍇
+                💭 Arrived { Field = Heard { Marking = SequenceNumber, Tag = 34, How = Number } } Less Kept { Datum = ExpectedSequence, Advance = 0 }
+                hostvalue34 ➡️ 🖍 hostleft
+                hostkeptexpectedsequence ➡️ 🖍 hostright
+                ↪️ hostleft ◀️ hostright 🍇
+                🍉
+                🙅 🍇
+                  0 ➡️ 🖍 hostholds
+                🍉
+              🍉
+              ↪️ hostholds 🙌 1 🍇
+                0 ➡️ 🖍 hostpending0
+                💭 writes Logout
+                📇 🔤🔤❗️ ➕ 🔪 table 51 1❗️ ➕ 🔪 table 53 1❗️ ➕ 🔪 table 61 1❗️ ➕ 🔪 table 53 1❗️ ➕ 🔪 table 1 1❗️ ➡️ 🖍 hostbody
+                hostbody ➕ 📇 🔤🔤❗️ ➕ 🔪 table 52 1❗️ ➕ 🔪 table 57 1❗️ ➕ 🔪 table 61 1❗️ ➕ 🔪 table 73 1❗️ ➕ 🔪 table 69 1❗️ ➕ 🔪 table 88 1❗️ ➕ 🔪 table 71 1❗️ ➕ 🔪 table 1 1❗️ ➡️ 🖍 hostbody
+                hostbody ➕ 📇 🔤56=🔤❗️ ➕ hostcounterparty ➕ 📇 🔤🔤❗️ ➕ 🔪 table 1 1❗️ ➡️ 🖍 hostbody
+                hostkeptnextsequence ➡️ 🖍 hostcounted
+                📇 🔤🔤❗️ ➡️ 🖍 hostdigits
+                ↪️ hostcounted 🙌 0 🍇
+                  📇 🔤0🔤❗️ ➡️ 🖍 hostdigits
+                🍉
+                🔁 hostcounted ▶️ 0 🍇
+                  hostcounted 🚮 10 ➕ 48 ➡️ 🖍 code
+                  🔪 table code 1❗️ ➕ hostdigits ➡️ 🖍 hostdigits
+                  hostcounted ➗ 10 ➡️ 🖍 hostcounted
+                🍉
+                hostbody ➕ 📇 🔤34=🔤❗️ ➕ hostdigits ➕ 📇 🔤🔤❗️ ➕ 🔪 table 1 1❗️ ➡️ 🖍 hostbody
+                hostbody ➕ 📇 🔤🔤❗️ ➕ 🔪 table 53 1❗️ ➕ 🔪 table 50 1❗️ ➕ 🔪 table 61 1❗️ ➕ 🔪 table 50 1❗️ ➕ 🔪 table 48 1❗️ ➕ 🔪 table 50 1❗️ ➕ 🔪 table 54 1❗️ ➕ 🔪 table 48 1❗️ ➕ 🔪 table 49 1❗️ ➕ 🔪 table 48 1❗️ ➕ 🔪 table 50 1❗️ ➕ 🔪 table 45 1❗️ ➕ 🔪 table 49 1❗️ ➕ 🔪 table 52 1❗️ ➕ 🔪 table 58 1❗️ ➕ 🔪 table 51 1❗️ ➕ 🔪 table 48 1❗️ ➕ 🔪 table 58 1❗️ ➕ 🔪 table 48 1❗️ ➕ 🔪 table 48 1❗️ ➕ 🔪 table 46 1❗️ ➕ 🔪 table 48 1❗️ ➕ 🔪 table 48 1❗️ ➕ 🔪 table 48 1❗️ ➕ 🔪 table 1 1❗️ ➡️ 🖍 hostbody
+                💭 framed: the version and the body's length ahead of it, and the checksum of every byte before it after
+                📏 hostbody❓ ➡️ 🖍 hostcounted
+                📇 🔤🔤❗️ ➡️ 🖍 hostdigits
+                ↪️ hostcounted 🙌 0 🍇
+                  📇 🔤0🔤❗️ ➡️ 🖍 hostdigits
+                🍉
+                🔁 hostcounted ▶️ 0 🍇
+                  hostcounted 🚮 10 ➕ 48 ➡️ 🖍 code
+                  🔪 table code 1❗️ ➕ hostdigits ➡️ 🖍 hostdigits
+                  hostcounted ➗ 10 ➡️ 🖍 hostcounted
+                🍉
+                📇 🔤🔤❗️ ➕ 🔪 table 56 1❗️ ➕ 🔪 table 61 1❗️ ➕ 🔪 table 70 1❗️ ➕ 🔪 table 73 1❗️ ➕ 🔪 table 88 1❗️ ➕ 🔪 table 46 1❗️ ➕ 🔪 table 52 1❗️ ➕ 🔪 table 46 1❗️ ➕ 🔪 table 50 1❗️ ➕ 🔪 table 1 1❗️ ➕ 🔪 table 57 1❗️ ➕ 🔪 table 61 1❗️ ➕ hostdigits ➡️ 🖍 hostfull
+                hostfull ➕ 📇 🔤🔤❗️ ➕ 🔪 table 1 1❗️ ➕ hostbody ➡️ 🖍 hostfull
+                0 ➡️ 🖍 hostsum
+                🔂 hoststep 🆕⏩ 0 📏 hostfull❓❗️ 🍇
+                  hoststep ➡️ 🖍 cursor
+                  🔢 🐽 hostfull cursor❗️❗️ ➡️ 🖍 raw
+                  raw ⭕ 255 ➡️ 🖍 hostcharacter
+                  hostsum ➕ hostcharacter ➡️ 🖍 hostsum
+                🍉
+                hostsum 🚮 256 ➡️ 🖍 hostsum
+                hostsum ➗ 100 ➕ 48 ➡️ 🖍 code
+                🔪 table code 1❗️ ➡️ 🖍 hostdigits
+                hostsum ➗ 10 🚮 10 ➕ 48 ➡️ 🖍 code
+                hostdigits ➕ 🔪 table code 1❗️ ➡️ 🖍 hostdigits
+                hostsum 🚮 10 ➕ 48 ➡️ 🖍 code
+                hostdigits ➕ 🔪 table code 1❗️ ➡️ 🖍 hostdigits
+                wrote ➕ hostfull ➡️ 🖍 wrote
+                wrote ➕ 📇 🔤10=🔤❗️ ➡️ 🖍 wrote
+                wrote ➕ hostdigits ➡️ 🖍 wrote
+                wrote ➕ 📇 🔤🔤❗️ ➕ 🔪 table 1 1❗️ ➡️ 🖍 wrote
+                💭 NextSequence = Kept { Datum = NextSequence, Advance = 1 }
+                hostkeptnextsequence ➕ 1 ➡️ 🖍 hostkeptnextsequence
+                💭 rests in Disconnected
+                5 ➡️ 🖍 hostnext
+              🍉
+            🍉
+            💭 Receive.Session.Heartbeat
+            ↪️ hostpending0 🙌 1 🍇
+              0 ➡️ 🖍 hostholds
+              ↪️ hostkind 🙌 48 🍇
+                1 ➡️ 🖍 hostholds
+              🍉
+              ↪️ hostholds 🙌 1 🍇
+                0 ➡️ 🖍 hostpending0
+                💭 ExpectedSequence = Kept { Datum = ExpectedSequence, Advance = 1 }
+                hostkeptexpectedsequence ➕ 1 ➡️ 🖍 hostkeptexpectedsequence
+              🍉
+            🍉
+            💭 Receive.Session.TestRequest
+            ↪️ hostpending0 🙌 1 🍇
+              0 ➡️ 🖍 hostholds
+              ↪️ hostkind 🙌 49 🍇
+                1 ➡️ 🖍 hostholds
+              🍉
+              ↪️ hostholds 🙌 1 🍇
+                0 ➡️ 🖍 hostpending0
+                💭 ExpectedSequence = Kept { Datum = ExpectedSequence, Advance = 1 }
+                hostkeptexpectedsequence ➕ 1 ➡️ 🖍 hostkeptexpectedsequence
+                💭 writes Heartbeat
+                📇 🔤🔤❗️ ➕ 🔪 table 51 1❗️ ➕ 🔪 table 53 1❗️ ➕ 🔪 table 61 1❗️ ➕ 🔪 table 48 1❗️ ➕ 🔪 table 1 1❗️ ➡️ 🖍 hostbody
+                hostbody ➕ 📇 🔤🔤❗️ ➕ 🔪 table 52 1❗️ ➕ 🔪 table 57 1❗️ ➕ 🔪 table 61 1❗️ ➕ 🔪 table 73 1❗️ ➕ 🔪 table 69 1❗️ ➕ 🔪 table 88 1❗️ ➕ 🔪 table 71 1❗️ ➕ 🔪 table 1 1❗️ ➡️ 🖍 hostbody
+                hostbody ➕ 📇 🔤56=🔤❗️ ➕ hostcounterparty ➕ 📇 🔤🔤❗️ ➕ 🔪 table 1 1❗️ ➡️ 🖍 hostbody
+                hostkeptnextsequence ➡️ 🖍 hostcounted
+                📇 🔤🔤❗️ ➡️ 🖍 hostdigits
+                ↪️ hostcounted 🙌 0 🍇
+                  📇 🔤0🔤❗️ ➡️ 🖍 hostdigits
+                🍉
+                🔁 hostcounted ▶️ 0 🍇
+                  hostcounted 🚮 10 ➕ 48 ➡️ 🖍 code
+                  🔪 table code 1❗️ ➕ hostdigits ➡️ 🖍 hostdigits
+                  hostcounted ➗ 10 ➡️ 🖍 hostcounted
+                🍉
+                hostbody ➕ 📇 🔤34=🔤❗️ ➕ hostdigits ➕ 📇 🔤🔤❗️ ➕ 🔪 table 1 1❗️ ➡️ 🖍 hostbody
+                hostbody ➕ 📇 🔤🔤❗️ ➕ 🔪 table 53 1❗️ ➕ 🔪 table 50 1❗️ ➕ 🔪 table 61 1❗️ ➕ 🔪 table 50 1❗️ ➕ 🔪 table 48 1❗️ ➕ 🔪 table 50 1❗️ ➕ 🔪 table 54 1❗️ ➕ 🔪 table 48 1❗️ ➕ 🔪 table 49 1❗️ ➕ 🔪 table 48 1❗️ ➕ 🔪 table 50 1❗️ ➕ 🔪 table 45 1❗️ ➕ 🔪 table 49 1❗️ ➕ 🔪 table 52 1❗️ ➕ 🔪 table 58 1❗️ ➕ 🔪 table 51 1❗️ ➕ 🔪 table 48 1❗️ ➕ 🔪 table 58 1❗️ ➕ 🔪 table 48 1❗️ ➕ 🔪 table 48 1❗️ ➕ 🔪 table 46 1❗️ ➕ 🔪 table 48 1❗️ ➕ 🔪 table 48 1❗️ ➕ 🔪 table 48 1❗️ ➕ 🔪 table 1 1❗️ ➡️ 🖍 hostbody
+                📇 🔤🔤❗️ ➡️ 🖍 hostdigits
+                ↪️ hostat112 ▶️ -1 🍇
+                  🔪 frame hostat112 hostlong112❗️ ➡️ 🖍 hostdigits
+                🍉
+                hostbody ➕ 📇 🔤112=🔤❗️ ➕ hostdigits ➕ 📇 🔤🔤❗️ ➕ 🔪 table 1 1❗️ ➡️ 🖍 hostbody
+                💭 framed: the version and the body's length ahead of it, and the checksum of every byte before it after
+                📏 hostbody❓ ➡️ 🖍 hostcounted
+                📇 🔤🔤❗️ ➡️ 🖍 hostdigits
+                ↪️ hostcounted 🙌 0 🍇
+                  📇 🔤0🔤❗️ ➡️ 🖍 hostdigits
+                🍉
+                🔁 hostcounted ▶️ 0 🍇
+                  hostcounted 🚮 10 ➕ 48 ➡️ 🖍 code
+                  🔪 table code 1❗️ ➕ hostdigits ➡️ 🖍 hostdigits
+                  hostcounted ➗ 10 ➡️ 🖍 hostcounted
+                🍉
+                📇 🔤🔤❗️ ➕ 🔪 table 56 1❗️ ➕ 🔪 table 61 1❗️ ➕ 🔪 table 70 1❗️ ➕ 🔪 table 73 1❗️ ➕ 🔪 table 88 1❗️ ➕ 🔪 table 46 1❗️ ➕ 🔪 table 52 1❗️ ➕ 🔪 table 46 1❗️ ➕ 🔪 table 50 1❗️ ➕ 🔪 table 1 1❗️ ➕ 🔪 table 57 1❗️ ➕ 🔪 table 61 1❗️ ➕ hostdigits ➡️ 🖍 hostfull
+                hostfull ➕ 📇 🔤🔤❗️ ➕ 🔪 table 1 1❗️ ➕ hostbody ➡️ 🖍 hostfull
+                0 ➡️ 🖍 hostsum
+                🔂 hoststep 🆕⏩ 0 📏 hostfull❓❗️ 🍇
+                  hoststep ➡️ 🖍 cursor
+                  🔢 🐽 hostfull cursor❗️❗️ ➡️ 🖍 raw
+                  raw ⭕ 255 ➡️ 🖍 hostcharacter
+                  hostsum ➕ hostcharacter ➡️ 🖍 hostsum
+                🍉
+                hostsum 🚮 256 ➡️ 🖍 hostsum
+                hostsum ➗ 100 ➕ 48 ➡️ 🖍 code
+                🔪 table code 1❗️ ➡️ 🖍 hostdigits
+                hostsum ➗ 10 🚮 10 ➕ 48 ➡️ 🖍 code
+                hostdigits ➕ 🔪 table code 1❗️ ➡️ 🖍 hostdigits
+                hostsum 🚮 10 ➕ 48 ➡️ 🖍 code
+                hostdigits ➕ 🔪 table code 1❗️ ➡️ 🖍 hostdigits
+                wrote ➕ hostfull ➡️ 🖍 wrote
+                wrote ➕ 📇 🔤10=🔤❗️ ➡️ 🖍 wrote
+                wrote ➕ hostdigits ➡️ 🖍 wrote
+                wrote ➕ 📇 🔤🔤❗️ ➕ 🔪 table 1 1❗️ ➡️ 🖍 wrote
+                💭 NextSequence = Kept { Datum = NextSequence, Advance = 1 }
+                hostkeptnextsequence ➕ 1 ➡️ 🖍 hostkeptnextsequence
+              🍉
+            🍉
+            💭 Receive.Session.Resend
+            ↪️ hostpending0 🙌 1 🍇
+              0 ➡️ 🖍 hostholds
+              ↪️ hostkind 🙌 50 🍇
+                1 ➡️ 🖍 hostholds
+              🍉
+              ↪️ hostholds 🙌 1 🍇
+                0 ➡️ 🖍 hostpending0
+                💭 ExpectedSequence = Kept { Datum = ExpectedSequence, Advance = 1 }
+                hostkeptexpectedsequence ➕ 1 ➡️ 🖍 hostkeptexpectedsequence
+                💭 sends again what it kept of Arrived { Field = Heard { Marking = RequestedSequenceNumber, Tag = 7, How = Number } } to Arrived { Field = Heard { Marking = EndSequenceNumber, Tag = 16, How = Number } }: nothing, so one SequenceReset
+                hostvalue7 ➡️ 🖍 hostlow
+                hostvalue16 ➡️ 🖍 hosthigh
+                hostkeptnextsequence ➖ 1 ➡️ 🖍 hostlast
+                ↪️ hosthigh 🙌 0 🍇
+                  hostlast ➡️ 🖍 hosthigh
+                🍉
+                ↪️ hostlast ◀️ hosthigh 🍇
+                  hostlast ➡️ 🖍 hosthigh
+                🍉
+                ↪️ hostlow 🙌 0 🍇
+                  1 ➡️ 🖍 hostlow
+                🍉
+                ↪️ hostlow ◀️🙌 hosthigh 🍇
+                  hosthigh ➕ 1 ➡️ 🖍 hosthigh
+                  📇 🔤🔤❗️ ➕ 🔪 table 51 1❗️ ➕ 🔪 table 53 1❗️ ➕ 🔪 table 61 1❗️ ➕ 🔪 table 52 1❗️ ➕ 🔪 table 1 1❗️ ➡️ 🖍 hostbody
+                  hostbody ➕ 📇 🔤🔤❗️ ➕ 🔪 table 52 1❗️ ➕ 🔪 table 57 1❗️ ➕ 🔪 table 61 1❗️ ➕ 🔪 table 73 1❗️ ➕ 🔪 table 69 1❗️ ➕ 🔪 table 88 1❗️ ➕ 🔪 table 71 1❗️ ➕ 🔪 table 1 1❗️ ➡️ 🖍 hostbody
+                  hostbody ➕ 📇 🔤56=🔤❗️ ➕ hostcounterparty ➕ 📇 🔤🔤❗️ ➕ 🔪 table 1 1❗️ ➡️ 🖍 hostbody
+                  hostlow ➡️ 🖍 hostcounted
+                  📇 🔤🔤❗️ ➡️ 🖍 hostdigits
+                  ↪️ hostcounted 🙌 0 🍇
+                    📇 🔤0🔤❗️ ➡️ 🖍 hostdigits
+                  🍉
+                  🔁 hostcounted ▶️ 0 🍇
+                    hostcounted 🚮 10 ➕ 48 ➡️ 🖍 code
+                    🔪 table code 1❗️ ➕ hostdigits ➡️ 🖍 hostdigits
+                    hostcounted ➗ 10 ➡️ 🖍 hostcounted
+                  🍉
+                  hostbody ➕ 📇 🔤34=🔤❗️ ➕ hostdigits ➕ 📇 🔤🔤❗️ ➕ 🔪 table 1 1❗️ ➡️ 🖍 hostbody
+                  hostbody ➕ 📇 🔤🔤❗️ ➕ 🔪 table 53 1❗️ ➕ 🔪 table 50 1❗️ ➕ 🔪 table 61 1❗️ ➕ 🔪 table 50 1❗️ ➕ 🔪 table 48 1❗️ ➕ 🔪 table 50 1❗️ ➕ 🔪 table 54 1❗️ ➕ 🔪 table 48 1❗️ ➕ 🔪 table 49 1❗️ ➕ 🔪 table 48 1❗️ ➕ 🔪 table 50 1❗️ ➕ 🔪 table 45 1❗️ ➕ 🔪 table 49 1❗️ ➕ 🔪 table 52 1❗️ ➕ 🔪 table 58 1❗️ ➕ 🔪 table 51 1❗️ ➕ 🔪 table 48 1❗️ ➕ 🔪 table 58 1❗️ ➕ 🔪 table 48 1❗️ ➕ 🔪 table 48 1❗️ ➕ 🔪 table 46 1❗️ ➕ 🔪 table 48 1❗️ ➕ 🔪 table 48 1❗️ ➕ 🔪 table 48 1❗️ ➕ 🔪 table 1 1❗️ ➡️ 🖍 hostbody
+                  hostbody ➕ 📇 🔤🔤❗️ ➕ 🔪 table 52 1❗️ ➕ 🔪 table 51 1❗️ ➕ 🔪 table 61 1❗️ ➕ 🔪 table 89 1❗️ ➕ 🔪 table 1 1❗️ ➡️ 🖍 hostbody
+                  hostbody ➕ 📇 🔤🔤❗️ ➕ 🔪 table 49 1❗️ ➕ 🔪 table 50 1❗️ ➕ 🔪 table 50 1❗️ ➕ 🔪 table 61 1❗️ ➕ 🔪 table 50 1❗️ ➕ 🔪 table 48 1❗️ ➕ 🔪 table 50 1❗️ ➕ 🔪 table 54 1❗️ ➕ 🔪 table 48 1❗️ ➕ 🔪 table 49 1❗️ ➕ 🔪 table 48 1❗️ ➕ 🔪 table 50 1❗️ ➕ 🔪 table 45 1❗️ ➕ 🔪 table 49 1❗️ ➕ 🔪 table 52 1❗️ ➕ 🔪 table 58 1❗️ ➕ 🔪 table 51 1❗️ ➕ 🔪 table 48 1❗️ ➕ 🔪 table 58 1❗️ ➕ 🔪 table 48 1❗️ ➕ 🔪 table 48 1❗️ ➕ 🔪 table 46 1❗️ ➕ 🔪 table 48 1❗️ ➕ 🔪 table 48 1❗️ ➕ 🔪 table 48 1❗️ ➕ 🔪 table 1 1❗️ ➡️ 🖍 hostbody
+                  hosthigh ➡️ 🖍 hostcounted
+                  📇 🔤🔤❗️ ➡️ 🖍 hostdigits
+                  ↪️ hostcounted 🙌 0 🍇
+                    📇 🔤0🔤❗️ ➡️ 🖍 hostdigits
+                  🍉
+                  🔁 hostcounted ▶️ 0 🍇
+                    hostcounted 🚮 10 ➕ 48 ➡️ 🖍 code
+                    🔪 table code 1❗️ ➕ hostdigits ➡️ 🖍 hostdigits
+                    hostcounted ➗ 10 ➡️ 🖍 hostcounted
+                  🍉
+                  hostbody ➕ 📇 🔤36=🔤❗️ ➕ hostdigits ➕ 📇 🔤🔤❗️ ➕ 🔪 table 1 1❗️ ➡️ 🖍 hostbody
+                  hostbody ➕ 📇 🔤🔤❗️ ➕ 🔪 table 49 1❗️ ➕ 🔪 table 50 1❗️ ➕ 🔪 table 51 1❗️ ➕ 🔪 table 61 1❗️ ➕ 🔪 table 89 1❗️ ➕ 🔪 table 1 1❗️ ➡️ 🖍 hostbody
+                  💭 framed: the version and the body's length ahead of it, and the checksum of every byte before it after
+                  📏 hostbody❓ ➡️ 🖍 hostcounted
+                  📇 🔤🔤❗️ ➡️ 🖍 hostdigits
+                  ↪️ hostcounted 🙌 0 🍇
+                    📇 🔤0🔤❗️ ➡️ 🖍 hostdigits
+                  🍉
+                  🔁 hostcounted ▶️ 0 🍇
+                    hostcounted 🚮 10 ➕ 48 ➡️ 🖍 code
+                    🔪 table code 1❗️ ➕ hostdigits ➡️ 🖍 hostdigits
+                    hostcounted ➗ 10 ➡️ 🖍 hostcounted
+                  🍉
+                  📇 🔤🔤❗️ ➕ 🔪 table 56 1❗️ ➕ 🔪 table 61 1❗️ ➕ 🔪 table 70 1❗️ ➕ 🔪 table 73 1❗️ ➕ 🔪 table 88 1❗️ ➕ 🔪 table 46 1❗️ ➕ 🔪 table 52 1❗️ ➕ 🔪 table 46 1❗️ ➕ 🔪 table 50 1❗️ ➕ 🔪 table 1 1❗️ ➕ 🔪 table 57 1❗️ ➕ 🔪 table 61 1❗️ ➕ hostdigits ➡️ 🖍 hostfull
+                  hostfull ➕ 📇 🔤🔤❗️ ➕ 🔪 table 1 1❗️ ➕ hostbody ➡️ 🖍 hostfull
+                  0 ➡️ 🖍 hostsum
+                  🔂 hoststep 🆕⏩ 0 📏 hostfull❓❗️ 🍇
+                    hoststep ➡️ 🖍 cursor
+                    🔢 🐽 hostfull cursor❗️❗️ ➡️ 🖍 raw
+                    raw ⭕ 255 ➡️ 🖍 hostcharacter
+                    hostsum ➕ hostcharacter ➡️ 🖍 hostsum
+                  🍉
+                  hostsum 🚮 256 ➡️ 🖍 hostsum
+                  hostsum ➗ 100 ➕ 48 ➡️ 🖍 code
+                  🔪 table code 1❗️ ➡️ 🖍 hostdigits
+                  hostsum ➗ 10 🚮 10 ➕ 48 ➡️ 🖍 code
+                  hostdigits ➕ 🔪 table code 1❗️ ➡️ 🖍 hostdigits
+                  hostsum 🚮 10 ➕ 48 ➡️ 🖍 code
+                  hostdigits ➕ 🔪 table code 1❗️ ➡️ 🖍 hostdigits
+                  wrote ➕ hostfull ➡️ 🖍 wrote
+                  wrote ➕ 📇 🔤10=🔤❗️ ➡️ 🖍 wrote
+                  wrote ➕ hostdigits ➡️ 🖍 wrote
+                  wrote ➕ 📇 🔤🔤❗️ ➕ 🔪 table 1 1❗️ ➡️ 🖍 wrote
+                🍉
+              🍉
+            🍉
+            💭 Receive.Session.Reset
+            ↪️ hostpending0 🙌 1 🍇
+              0 ➡️ 🖍 hostholds
+              ↪️ hostkind 🙌 52 🍇
+                1 ➡️ 🖍 hostholds
+              🍉
+              ↪️ hostholds 🙌 1 🍇
+                0 ➡️ 🖍 hostpending0
+                💭 ExpectedSequence = Arrived { Field = Heard { Marking = NewSequenceNumber, Tag = 36, How = Number } }
+                hostvalue36 ➡️ 🖍 hostkeptexpectedsequence
+              🍉
+            🍉
+            💭 Receive.Session.Reject
+            ↪️ hostpending0 🙌 1 🍇
+              0 ➡️ 🖍 hostholds
+              ↪️ hostkind 🙌 51 🍇
+                1 ➡️ 🖍 hostholds
+              🍉
+              ↪️ hostholds 🙌 1 🍇
+                0 ➡️ 🖍 hostpending0
+                💭 ExpectedSequence = Kept { Datum = ExpectedSequence, Advance = 1 }
+                hostkeptexpectedsequence ➕ 1 ➡️ 🖍 hostkeptexpectedsequence
+              🍉
+            🍉
+            💭 Receive.Session.Logout -> Disconnected
+            ↪️ hostpending0 🙌 1 🍇
+              0 ➡️ 🖍 hostholds
+              ↪️ hostkind 🙌 53 🍇
+                1 ➡️ 🖍 hostholds
+              🍉
+              ↪️ hostholds 🙌 1 🍇
+                0 ➡️ 🖍 hostpending0
+                💭 writes Logout
+                📇 🔤🔤❗️ ➕ 🔪 table 51 1❗️ ➕ 🔪 table 53 1❗️ ➕ 🔪 table 61 1❗️ ➕ 🔪 table 53 1❗️ ➕ 🔪 table 1 1❗️ ➡️ 🖍 hostbody
+                hostbody ➕ 📇 🔤🔤❗️ ➕ 🔪 table 52 1❗️ ➕ 🔪 table 57 1❗️ ➕ 🔪 table 61 1❗️ ➕ 🔪 table 73 1❗️ ➕ 🔪 table 69 1❗️ ➕ 🔪 table 88 1❗️ ➕ 🔪 table 71 1❗️ ➕ 🔪 table 1 1❗️ ➡️ 🖍 hostbody
+                hostbody ➕ 📇 🔤56=🔤❗️ ➕ hostcounterparty ➕ 📇 🔤🔤❗️ ➕ 🔪 table 1 1❗️ ➡️ 🖍 hostbody
+                hostkeptnextsequence ➡️ 🖍 hostcounted
+                📇 🔤🔤❗️ ➡️ 🖍 hostdigits
+                ↪️ hostcounted 🙌 0 🍇
+                  📇 🔤0🔤❗️ ➡️ 🖍 hostdigits
+                🍉
+                🔁 hostcounted ▶️ 0 🍇
+                  hostcounted 🚮 10 ➕ 48 ➡️ 🖍 code
+                  🔪 table code 1❗️ ➕ hostdigits ➡️ 🖍 hostdigits
+                  hostcounted ➗ 10 ➡️ 🖍 hostcounted
+                🍉
+                hostbody ➕ 📇 🔤34=🔤❗️ ➕ hostdigits ➕ 📇 🔤🔤❗️ ➕ 🔪 table 1 1❗️ ➡️ 🖍 hostbody
+                hostbody ➕ 📇 🔤🔤❗️ ➕ 🔪 table 53 1❗️ ➕ 🔪 table 50 1❗️ ➕ 🔪 table 61 1❗️ ➕ 🔪 table 50 1❗️ ➕ 🔪 table 48 1❗️ ➕ 🔪 table 50 1❗️ ➕ 🔪 table 54 1❗️ ➕ 🔪 table 48 1❗️ ➕ 🔪 table 49 1❗️ ➕ 🔪 table 48 1❗️ ➕ 🔪 table 50 1❗️ ➕ 🔪 table 45 1❗️ ➕ 🔪 table 49 1❗️ ➕ 🔪 table 52 1❗️ ➕ 🔪 table 58 1❗️ ➕ 🔪 table 51 1❗️ ➕ 🔪 table 48 1❗️ ➕ 🔪 table 58 1❗️ ➕ 🔪 table 48 1❗️ ➕ 🔪 table 48 1❗️ ➕ 🔪 table 46 1❗️ ➕ 🔪 table 48 1❗️ ➕ 🔪 table 48 1❗️ ➕ 🔪 table 48 1❗️ ➕ 🔪 table 1 1❗️ ➡️ 🖍 hostbody
+                💭 framed: the version and the body's length ahead of it, and the checksum of every byte before it after
+                📏 hostbody❓ ➡️ 🖍 hostcounted
+                📇 🔤🔤❗️ ➡️ 🖍 hostdigits
+                ↪️ hostcounted 🙌 0 🍇
+                  📇 🔤0🔤❗️ ➡️ 🖍 hostdigits
+                🍉
+                🔁 hostcounted ▶️ 0 🍇
+                  hostcounted 🚮 10 ➕ 48 ➡️ 🖍 code
+                  🔪 table code 1❗️ ➕ hostdigits ➡️ 🖍 hostdigits
+                  hostcounted ➗ 10 ➡️ 🖍 hostcounted
+                🍉
+                📇 🔤🔤❗️ ➕ 🔪 table 56 1❗️ ➕ 🔪 table 61 1❗️ ➕ 🔪 table 70 1❗️ ➕ 🔪 table 73 1❗️ ➕ 🔪 table 88 1❗️ ➕ 🔪 table 46 1❗️ ➕ 🔪 table 52 1❗️ ➕ 🔪 table 46 1❗️ ➕ 🔪 table 50 1❗️ ➕ 🔪 table 1 1❗️ ➕ 🔪 table 57 1❗️ ➕ 🔪 table 61 1❗️ ➕ hostdigits ➡️ 🖍 hostfull
+                hostfull ➕ 📇 🔤🔤❗️ ➕ 🔪 table 1 1❗️ ➕ hostbody ➡️ 🖍 hostfull
+                0 ➡️ 🖍 hostsum
+                🔂 hoststep 🆕⏩ 0 📏 hostfull❓❗️ 🍇
+                  hoststep ➡️ 🖍 cursor
+                  🔢 🐽 hostfull cursor❗️❗️ ➡️ 🖍 raw
+                  raw ⭕ 255 ➡️ 🖍 hostcharacter
+                  hostsum ➕ hostcharacter ➡️ 🖍 hostsum
+                🍉
+                hostsum 🚮 256 ➡️ 🖍 hostsum
+                hostsum ➗ 100 ➕ 48 ➡️ 🖍 code
+                🔪 table code 1❗️ ➡️ 🖍 hostdigits
+                hostsum ➗ 10 🚮 10 ➕ 48 ➡️ 🖍 code
+                hostdigits ➕ 🔪 table code 1❗️ ➡️ 🖍 hostdigits
+                hostsum 🚮 10 ➕ 48 ➡️ 🖍 code
+                hostdigits ➕ 🔪 table code 1❗️ ➡️ 🖍 hostdigits
+                wrote ➕ hostfull ➡️ 🖍 wrote
+                wrote ➕ 📇 🔤10=🔤❗️ ➡️ 🖍 wrote
+                wrote ➕ hostdigits ➡️ 🖍 wrote
+                wrote ➕ 📇 🔤🔤❗️ ➕ 🔪 table 1 1❗️ ➡️ 🖍 wrote
+                💭 NextSequence = Kept { Datum = NextSequence, Advance = 1 }
+                hostkeptnextsequence ➕ 1 ➡️ 🖍 hostkeptnextsequence
+                💭 rests in Disconnected
+                5 ➡️ 🖍 hostnext
+              🍉
+            🍉
+            💭 Receive.Login.Request
+            ↪️ hostpending0 🙌 1 🍇
+              0 ➡️ 🖍 hostholds
+              ↪️ hostkind 🙌 65 🍇
+                1 ➡️ 🖍 hostholds
+              🍉
+              ↪️ hostholds 🙌 1 🍇
+                0 ➡️ 🖍 hostpending0
+                💭 ExpectedSequence = Kept { Datum = ExpectedSequence, Advance = 1 }
+                hostkeptexpectedsequence ➕ 1 ➡️ 🖍 hostkeptexpectedsequence
+                💭 writes Reject
+                📇 🔤🔤❗️ ➕ 🔪 table 51 1❗️ ➕ 🔪 table 53 1❗️ ➕ 🔪 table 61 1❗️ ➕ 🔪 table 51 1❗️ ➕ 🔪 table 1 1❗️ ➡️ 🖍 hostbody
+                hostbody ➕ 📇 🔤🔤❗️ ➕ 🔪 table 52 1❗️ ➕ 🔪 table 57 1❗️ ➕ 🔪 table 61 1❗️ ➕ 🔪 table 73 1❗️ ➕ 🔪 table 69 1❗️ ➕ 🔪 table 88 1❗️ ➕ 🔪 table 71 1❗️ ➕ 🔪 table 1 1❗️ ➡️ 🖍 hostbody
+                hostbody ➕ 📇 🔤56=🔤❗️ ➕ hostcounterparty ➕ 📇 🔤🔤❗️ ➕ 🔪 table 1 1❗️ ➡️ 🖍 hostbody
+                hostkeptnextsequence ➡️ 🖍 hostcounted
+                📇 🔤🔤❗️ ➡️ 🖍 hostdigits
+                ↪️ hostcounted 🙌 0 🍇
+                  📇 🔤0🔤❗️ ➡️ 🖍 hostdigits
+                🍉
+                🔁 hostcounted ▶️ 0 🍇
+                  hostcounted 🚮 10 ➕ 48 ➡️ 🖍 code
+                  🔪 table code 1❗️ ➕ hostdigits ➡️ 🖍 hostdigits
+                  hostcounted ➗ 10 ➡️ 🖍 hostcounted
+                🍉
+                hostbody ➕ 📇 🔤34=🔤❗️ ➕ hostdigits ➕ 📇 🔤🔤❗️ ➕ 🔪 table 1 1❗️ ➡️ 🖍 hostbody
+                hostbody ➕ 📇 🔤🔤❗️ ➕ 🔪 table 53 1❗️ ➕ 🔪 table 50 1❗️ ➕ 🔪 table 61 1❗️ ➕ 🔪 table 50 1❗️ ➕ 🔪 table 48 1❗️ ➕ 🔪 table 50 1❗️ ➕ 🔪 table 54 1❗️ ➕ 🔪 table 48 1❗️ ➕ 🔪 table 49 1❗️ ➕ 🔪 table 48 1❗️ ➕ 🔪 table 50 1❗️ ➕ 🔪 table 45 1❗️ ➕ 🔪 table 49 1❗️ ➕ 🔪 table 52 1❗️ ➕ 🔪 table 58 1❗️ ➕ 🔪 table 51 1❗️ ➕ 🔪 table 48 1❗️ ➕ 🔪 table 58 1❗️ ➕ 🔪 table 48 1❗️ ➕ 🔪 table 48 1❗️ ➕ 🔪 table 46 1❗️ ➕ 🔪 table 48 1❗️ ➕ 🔪 table 48 1❗️ ➕ 🔪 table 48 1❗️ ➕ 🔪 table 1 1❗️ ➡️ 🖍 hostbody
+                hostvalue34 ➡️ 🖍 hostcounted
+                📇 🔤🔤❗️ ➡️ 🖍 hostdigits
+                ↪️ hostcounted 🙌 0 🍇
+                  📇 🔤0🔤❗️ ➡️ 🖍 hostdigits
+                🍉
+                🔁 hostcounted ▶️ 0 🍇
+                  hostcounted 🚮 10 ➕ 48 ➡️ 🖍 code
+                  🔪 table code 1❗️ ➕ hostdigits ➡️ 🖍 hostdigits
+                  hostcounted ➗ 10 ➡️ 🖍 hostcounted
+                🍉
+                hostbody ➕ 📇 🔤45=🔤❗️ ➕ hostdigits ➕ 📇 🔤🔤❗️ ➕ 🔪 table 1 1❗️ ➡️ 🖍 hostbody
+                💭 framed: the version and the body's length ahead of it, and the checksum of every byte before it after
+                📏 hostbody❓ ➡️ 🖍 hostcounted
+                📇 🔤🔤❗️ ➡️ 🖍 hostdigits
+                ↪️ hostcounted 🙌 0 🍇
+                  📇 🔤0🔤❗️ ➡️ 🖍 hostdigits
+                🍉
+                🔁 hostcounted ▶️ 0 🍇
+                  hostcounted 🚮 10 ➕ 48 ➡️ 🖍 code
+                  🔪 table code 1❗️ ➕ hostdigits ➡️ 🖍 hostdigits
+                  hostcounted ➗ 10 ➡️ 🖍 hostcounted
+                🍉
+                📇 🔤🔤❗️ ➕ 🔪 table 56 1❗️ ➕ 🔪 table 61 1❗️ ➕ 🔪 table 70 1❗️ ➕ 🔪 table 73 1❗️ ➕ 🔪 table 88 1❗️ ➕ 🔪 table 46 1❗️ ➕ 🔪 table 52 1❗️ ➕ 🔪 table 46 1❗️ ➕ 🔪 table 50 1❗️ ➕ 🔪 table 1 1❗️ ➕ 🔪 table 57 1❗️ ➕ 🔪 table 61 1❗️ ➕ hostdigits ➡️ 🖍 hostfull
+                hostfull ➕ 📇 🔤🔤❗️ ➕ 🔪 table 1 1❗️ ➕ hostbody ➡️ 🖍 hostfull
+                0 ➡️ 🖍 hostsum
+                🔂 hoststep 🆕⏩ 0 📏 hostfull❓❗️ 🍇
+                  hoststep ➡️ 🖍 cursor
+                  🔢 🐽 hostfull cursor❗️❗️ ➡️ 🖍 raw
+                  raw ⭕ 255 ➡️ 🖍 hostcharacter
+                  hostsum ➕ hostcharacter ➡️ 🖍 hostsum
+                🍉
+                hostsum 🚮 256 ➡️ 🖍 hostsum
+                hostsum ➗ 100 ➕ 48 ➡️ 🖍 code
+                🔪 table code 1❗️ ➡️ 🖍 hostdigits
+                hostsum ➗ 10 🚮 10 ➕ 48 ➡️ 🖍 code
+                hostdigits ➕ 🔪 table code 1❗️ ➡️ 🖍 hostdigits
+                hostsum 🚮 10 ➕ 48 ➡️ 🖍 code
+                hostdigits ➕ 🔪 table code 1❗️ ➡️ 🖍 hostdigits
+                wrote ➕ hostfull ➡️ 🖍 wrote
+                wrote ➕ 📇 🔤10=🔤❗️ ➡️ 🖍 wrote
+                wrote ➕ hostdigits ➡️ 🖍 wrote
+                wrote ➕ 📇 🔤🔤❗️ ➕ 🔪 table 1 1❗️ ➡️ 🖍 wrote
+                💭 NextSequence = Kept { Datum = NextSequence, Advance = 1 }
+                hostkeptnextsequence ➕ 1 ➡️ 🖍 hostkeptnextsequence
+              🍉
+            🍉
+            💭 Receive.Payload.Application
+            ↪️ hostpending0 🙌 1 🍇
+              0 ➡️ 🖍 hostholds
+              ↪️ hostkind 🙌 68 🍇
+                1 ➡️ 🖍 hostholds
+              🍉
+              ↪️ hostkind 🙌 70 🍇
+                1 ➡️ 🖍 hostholds
+              🍉
+              ↪️ hostkind 🙌 71 🍇
+                1 ➡️ 🖍 hostholds
+              🍉
+              1 ➡️ 🖍 hostflag
+              ↪️ hostkind 🙌 65 🍇
+                0 ➡️ 🖍 hostflag
+              🍉
+              ↪️ hostkind 🙌 48 🍇
+                0 ➡️ 🖍 hostflag
+              🍉
+              ↪️ hostkind 🙌 49 🍇
+                0 ➡️ 🖍 hostflag
+              🍉
+              ↪️ hostkind 🙌 50 🍇
+                0 ➡️ 🖍 hostflag
+              🍉
+              ↪️ hostkind 🙌 51 🍇
+                0 ➡️ 🖍 hostflag
+              🍉
+              ↪️ hostkind 🙌 52 🍇
+                0 ➡️ 🖍 hostflag
+              🍉
+              ↪️ hostkind 🙌 53 🍇
+                0 ➡️ 🖍 hostflag
+              🍉
+              ↪️ hostkind 🙌 68 🍇
+                0 ➡️ 🖍 hostflag
+              🍉
+              ↪️ hostkind 🙌 70 🍇
+                0 ➡️ 🖍 hostflag
+              🍉
+              ↪️ hostkind 🙌 71 🍇
+                0 ➡️ 🖍 hostflag
+              🍉
+              ↪️ hostflag 🙌 1 🍇
+                1 ➡️ 🖍 hostholds
+              🍉
+              ↪️ hostholds 🙌 1 🍇
+                0 ➡️ 🖍 hostpending0
+                💭 ExpectedSequence = Kept { Datum = ExpectedSequence, Advance = 1 }
+                hostkeptexpectedsequence ➕ 1 ➡️ 🖍 hostkeptexpectedsequence
+              🍉
+            🍉
+          🍉
+          ↪️ hoststate 🙌 3 🍇
+            💭 in Behind
+            1 ➡️ 🖍 hostpending0
+            💭 Receive.Session.Reset -> InStep
+            ↪️ hostpending0 🙌 1 🍇
+              0 ➡️ 🖍 hostholds
+              ↪️ hostkind 🙌 52 🍇
+                1 ➡️ 🖍 hostholds
+              🍉
+              ↪️ hostholds 🙌 1 🍇
+                0 ➡️ 🖍 hostpending0
+                💭 ExpectedSequence = Arrived { Field = Heard { Marking = NewSequenceNumber, Tag = 36, How = Number } }
+                hostvalue36 ➡️ 🖍 hostkeptexpectedsequence
+                💭 rests in InStep
+                2 ➡️ 🖍 hostnext
+              🍉
+            🍉
+            💭 Receive [Field:SequenceNumber > State:ExpectedSequence]
+            ↪️ hostpending0 🙌 1 🍇
+              1 ➡️ 🖍 hostholds
+              ↪️ hostholds 🙌 1 🍇
+                💭 Arrived { Field = Heard { Marking = SequenceNumber, Tag = 34, How = Number } } Greater Kept { Datum = ExpectedSequence, Advance = 0 }
+                hostvalue34 ➡️ 🖍 hostleft
+                hostkeptexpectedsequence ➡️ 🖍 hostright
+                ↪️ hostright ◀️ hostleft 🍇
+                🍉
+                🙅 🍇
+                  0 ➡️ 🖍 hostholds
+                🍉
+              🍉
+              ↪️ hostholds 🙌 1 🍇
+                0 ➡️ 🖍 hostpending0
+              🍉
+            🍉
+            💭 Receive [Field:SequenceNumber > State:ExpectedSequence]
+            ↪️ hostpending0 🙌 1 🍇
+              1 ➡️ 🖍 hostholds
+              ↪️ hostholds 🙌 1 🍇
+                💭 Arrived { Field = Heard { Marking = SequenceNumber, Tag = 34, How = Number } } Greater Kept { Datum = ExpectedSequence, Advance = 0 }
+                hostvalue34 ➡️ 🖍 hostleft
+                hostkeptexpectedsequence ➡️ 🖍 hostright
+                ↪️ hostright ◀️ hostleft 🍇
+                🍉
+                🙅 🍇
+                  0 ➡️ 🖍 hostholds
+                🍉
+              🍉
+              ↪️ hostholds 🙌 1 🍇
+                0 ➡️ 🖍 hostpending0
+                💭 writes ResendRequest
+                📇 🔤🔤❗️ ➕ 🔪 table 51 1❗️ ➕ 🔪 table 53 1❗️ ➕ 🔪 table 61 1❗️ ➕ 🔪 table 50 1❗️ ➕ 🔪 table 1 1❗️ ➡️ 🖍 hostbody
+                hostbody ➕ 📇 🔤🔤❗️ ➕ 🔪 table 52 1❗️ ➕ 🔪 table 57 1❗️ ➕ 🔪 table 61 1❗️ ➕ 🔪 table 73 1❗️ ➕ 🔪 table 69 1❗️ ➕ 🔪 table 88 1❗️ ➕ 🔪 table 71 1❗️ ➕ 🔪 table 1 1❗️ ➡️ 🖍 hostbody
+                hostbody ➕ 📇 🔤56=🔤❗️ ➕ hostcounterparty ➕ 📇 🔤🔤❗️ ➕ 🔪 table 1 1❗️ ➡️ 🖍 hostbody
+                hostkeptnextsequence ➡️ 🖍 hostcounted
+                📇 🔤🔤❗️ ➡️ 🖍 hostdigits
+                ↪️ hostcounted 🙌 0 🍇
+                  📇 🔤0🔤❗️ ➡️ 🖍 hostdigits
+                🍉
+                🔁 hostcounted ▶️ 0 🍇
+                  hostcounted 🚮 10 ➕ 48 ➡️ 🖍 code
+                  🔪 table code 1❗️ ➕ hostdigits ➡️ 🖍 hostdigits
+                  hostcounted ➗ 10 ➡️ 🖍 hostcounted
+                🍉
+                hostbody ➕ 📇 🔤34=🔤❗️ ➕ hostdigits ➕ 📇 🔤🔤❗️ ➕ 🔪 table 1 1❗️ ➡️ 🖍 hostbody
+                hostbody ➕ 📇 🔤🔤❗️ ➕ 🔪 table 53 1❗️ ➕ 🔪 table 50 1❗️ ➕ 🔪 table 61 1❗️ ➕ 🔪 table 50 1❗️ ➕ 🔪 table 48 1❗️ ➕ 🔪 table 50 1❗️ ➕ 🔪 table 54 1❗️ ➕ 🔪 table 48 1❗️ ➕ 🔪 table 49 1❗️ ➕ 🔪 table 48 1❗️ ➕ 🔪 table 50 1❗️ ➕ 🔪 table 45 1❗️ ➕ 🔪 table 49 1❗️ ➕ 🔪 table 52 1❗️ ➕ 🔪 table 58 1❗️ ➕ 🔪 table 51 1❗️ ➕ 🔪 table 48 1❗️ ➕ 🔪 table 58 1❗️ ➕ 🔪 table 48 1❗️ ➕ 🔪 table 48 1❗️ ➕ 🔪 table 46 1❗️ ➕ 🔪 table 48 1❗️ ➕ 🔪 table 48 1❗️ ➕ 🔪 table 48 1❗️ ➕ 🔪 table 1 1❗️ ➡️ 🖍 hostbody
+                hostkeptexpectedsequence ➡️ 🖍 hostcounted
+                📇 🔤🔤❗️ ➡️ 🖍 hostdigits
+                ↪️ hostcounted 🙌 0 🍇
+                  📇 🔤0🔤❗️ ➡️ 🖍 hostdigits
+                🍉
+                🔁 hostcounted ▶️ 0 🍇
+                  hostcounted 🚮 10 ➕ 48 ➡️ 🖍 code
+                  🔪 table code 1❗️ ➕ hostdigits ➡️ 🖍 hostdigits
+                  hostcounted ➗ 10 ➡️ 🖍 hostcounted
+                🍉
+                hostbody ➕ 📇 🔤7=🔤❗️ ➕ hostdigits ➕ 📇 🔤🔤❗️ ➕ 🔪 table 1 1❗️ ➡️ 🖍 hostbody
+                hostbody ➕ 📇 🔤🔤❗️ ➕ 🔪 table 49 1❗️ ➕ 🔪 table 54 1❗️ ➕ 🔪 table 61 1❗️ ➕ 🔪 table 48 1❗️ ➕ 🔪 table 1 1❗️ ➡️ 🖍 hostbody
+                💭 framed: the version and the body's length ahead of it, and the checksum of every byte before it after
+                📏 hostbody❓ ➡️ 🖍 hostcounted
+                📇 🔤🔤❗️ ➡️ 🖍 hostdigits
+                ↪️ hostcounted 🙌 0 🍇
+                  📇 🔤0🔤❗️ ➡️ 🖍 hostdigits
+                🍉
+                🔁 hostcounted ▶️ 0 🍇
+                  hostcounted 🚮 10 ➕ 48 ➡️ 🖍 code
+                  🔪 table code 1❗️ ➕ hostdigits ➡️ 🖍 hostdigits
+                  hostcounted ➗ 10 ➡️ 🖍 hostcounted
+                🍉
+                📇 🔤🔤❗️ ➕ 🔪 table 56 1❗️ ➕ 🔪 table 61 1❗️ ➕ 🔪 table 70 1❗️ ➕ 🔪 table 73 1❗️ ➕ 🔪 table 88 1❗️ ➕ 🔪 table 46 1❗️ ➕ 🔪 table 52 1❗️ ➕ 🔪 table 46 1❗️ ➕ 🔪 table 50 1❗️ ➕ 🔪 table 1 1❗️ ➕ 🔪 table 57 1❗️ ➕ 🔪 table 61 1❗️ ➕ hostdigits ➡️ 🖍 hostfull
+                hostfull ➕ 📇 🔤🔤❗️ ➕ 🔪 table 1 1❗️ ➕ hostbody ➡️ 🖍 hostfull
+                0 ➡️ 🖍 hostsum
+                🔂 hoststep 🆕⏩ 0 📏 hostfull❓❗️ 🍇
+                  hoststep ➡️ 🖍 cursor
+                  🔢 🐽 hostfull cursor❗️❗️ ➡️ 🖍 raw
+                  raw ⭕ 255 ➡️ 🖍 hostcharacter
+                  hostsum ➕ hostcharacter ➡️ 🖍 hostsum
+                🍉
+                hostsum 🚮 256 ➡️ 🖍 hostsum
+                hostsum ➗ 100 ➕ 48 ➡️ 🖍 code
+                🔪 table code 1❗️ ➡️ 🖍 hostdigits
+                hostsum ➗ 10 🚮 10 ➕ 48 ➡️ 🖍 code
+                hostdigits ➕ 🔪 table code 1❗️ ➡️ 🖍 hostdigits
+                hostsum 🚮 10 ➕ 48 ➡️ 🖍 code
+                hostdigits ➕ 🔪 table code 1❗️ ➡️ 🖍 hostdigits
+                wrote ➕ hostfull ➡️ 🖍 wrote
+                wrote ➕ 📇 🔤10=🔤❗️ ➡️ 🖍 wrote
+                wrote ➕ hostdigits ➡️ 🖍 wrote
+                wrote ➕ 📇 🔤🔤❗️ ➕ 🔪 table 1 1❗️ ➡️ 🖍 wrote
+                💭 NextSequence = Kept { Datum = NextSequence, Advance = 1 }
+                hostkeptnextsequence ➕ 1 ➡️ 🖍 hostkeptnextsequence
+              🍉
+            🍉
+            💭 Receive [Field:SequenceNumber < State:ExpectedSequence and Field:PossibleDuplicate == true]
+            ↪️ hostpending0 🙌 1 🍇
+              1 ➡️ 🖍 hostholds
+              ↪️ hostholds 🙌 1 🍇
+                💭 Arrived { Field = Heard { Marking = SequenceNumber, Tag = 34, How = Number } } Less Kept { Datum = ExpectedSequence, Advance = 0 }
+                hostvalue34 ➡️ 🖍 hostleft
+                hostkeptexpectedsequence ➡️ 🖍 hostright
+                ↪️ hostleft ◀️ hostright 🍇
+                🍉
+                🙅 🍇
+                  0 ➡️ 🖍 hostholds
+                🍉
+                💭 Arrived { Field = Heard { Marking = PossibleDuplicate, Tag = 43, How = Flag } } Equal Flagged { Set = True }
+                hostvalue43 ➡️ 🖍 hostleft
+                1 ➡️ 🖍 hostright
+                ↪️ hostleft 🙌 hostright 🍇
+                🍉
+                🙅 🍇
+                  0 ➡️ 🖍 hostholds
+                🍉
+              🍉
+              ↪️ hostholds 🙌 1 🍇
+                0 ➡️ 🖍 hostpending0
+              🍉
+            🍉
+            💭 Receive [Field:SequenceNumber < State:ExpectedSequence] -> Disconnected
+            ↪️ hostpending0 🙌 1 🍇
+              1 ➡️ 🖍 hostholds
+              ↪️ hostholds 🙌 1 🍇
+                💭 Arrived { Field = Heard { Marking = SequenceNumber, Tag = 34, How = Number } } Less Kept { Datum = ExpectedSequence, Advance = 0 }
+                hostvalue34 ➡️ 🖍 hostleft
+                hostkeptexpectedsequence ➡️ 🖍 hostright
+                ↪️ hostleft ◀️ hostright 🍇
+                🍉
+                🙅 🍇
+                  0 ➡️ 🖍 hostholds
+                🍉
+              🍉
+              ↪️ hostholds 🙌 1 🍇
+                0 ➡️ 🖍 hostpending0
+                💭 writes Logout
+                📇 🔤🔤❗️ ➕ 🔪 table 51 1❗️ ➕ 🔪 table 53 1❗️ ➕ 🔪 table 61 1❗️ ➕ 🔪 table 53 1❗️ ➕ 🔪 table 1 1❗️ ➡️ 🖍 hostbody
+                hostbody ➕ 📇 🔤🔤❗️ ➕ 🔪 table 52 1❗️ ➕ 🔪 table 57 1❗️ ➕ 🔪 table 61 1❗️ ➕ 🔪 table 73 1❗️ ➕ 🔪 table 69 1❗️ ➕ 🔪 table 88 1❗️ ➕ 🔪 table 71 1❗️ ➕ 🔪 table 1 1❗️ ➡️ 🖍 hostbody
+                hostbody ➕ 📇 🔤56=🔤❗️ ➕ hostcounterparty ➕ 📇 🔤🔤❗️ ➕ 🔪 table 1 1❗️ ➡️ 🖍 hostbody
+                hostkeptnextsequence ➡️ 🖍 hostcounted
+                📇 🔤🔤❗️ ➡️ 🖍 hostdigits
+                ↪️ hostcounted 🙌 0 🍇
+                  📇 🔤0🔤❗️ ➡️ 🖍 hostdigits
+                🍉
+                🔁 hostcounted ▶️ 0 🍇
+                  hostcounted 🚮 10 ➕ 48 ➡️ 🖍 code
+                  🔪 table code 1❗️ ➕ hostdigits ➡️ 🖍 hostdigits
+                  hostcounted ➗ 10 ➡️ 🖍 hostcounted
+                🍉
+                hostbody ➕ 📇 🔤34=🔤❗️ ➕ hostdigits ➕ 📇 🔤🔤❗️ ➕ 🔪 table 1 1❗️ ➡️ 🖍 hostbody
+                hostbody ➕ 📇 🔤🔤❗️ ➕ 🔪 table 53 1❗️ ➕ 🔪 table 50 1❗️ ➕ 🔪 table 61 1❗️ ➕ 🔪 table 50 1❗️ ➕ 🔪 table 48 1❗️ ➕ 🔪 table 50 1❗️ ➕ 🔪 table 54 1❗️ ➕ 🔪 table 48 1❗️ ➕ 🔪 table 49 1❗️ ➕ 🔪 table 48 1❗️ ➕ 🔪 table 50 1❗️ ➕ 🔪 table 45 1❗️ ➕ 🔪 table 49 1❗️ ➕ 🔪 table 52 1❗️ ➕ 🔪 table 58 1❗️ ➕ 🔪 table 51 1❗️ ➕ 🔪 table 48 1❗️ ➕ 🔪 table 58 1❗️ ➕ 🔪 table 48 1❗️ ➕ 🔪 table 48 1❗️ ➕ 🔪 table 46 1❗️ ➕ 🔪 table 48 1❗️ ➕ 🔪 table 48 1❗️ ➕ 🔪 table 48 1❗️ ➕ 🔪 table 1 1❗️ ➡️ 🖍 hostbody
+                💭 framed: the version and the body's length ahead of it, and the checksum of every byte before it after
+                📏 hostbody❓ ➡️ 🖍 hostcounted
+                📇 🔤🔤❗️ ➡️ 🖍 hostdigits
+                ↪️ hostcounted 🙌 0 🍇
+                  📇 🔤0🔤❗️ ➡️ 🖍 hostdigits
+                🍉
+                🔁 hostcounted ▶️ 0 🍇
+                  hostcounted 🚮 10 ➕ 48 ➡️ 🖍 code
+                  🔪 table code 1❗️ ➕ hostdigits ➡️ 🖍 hostdigits
+                  hostcounted ➗ 10 ➡️ 🖍 hostcounted
+                🍉
+                📇 🔤🔤❗️ ➕ 🔪 table 56 1❗️ ➕ 🔪 table 61 1❗️ ➕ 🔪 table 70 1❗️ ➕ 🔪 table 73 1❗️ ➕ 🔪 table 88 1❗️ ➕ 🔪 table 46 1❗️ ➕ 🔪 table 52 1❗️ ➕ 🔪 table 46 1❗️ ➕ 🔪 table 50 1❗️ ➕ 🔪 table 1 1❗️ ➕ 🔪 table 57 1❗️ ➕ 🔪 table 61 1❗️ ➕ hostdigits ➡️ 🖍 hostfull
+                hostfull ➕ 📇 🔤🔤❗️ ➕ 🔪 table 1 1❗️ ➕ hostbody ➡️ 🖍 hostfull
+                0 ➡️ 🖍 hostsum
+                🔂 hoststep 🆕⏩ 0 📏 hostfull❓❗️ 🍇
+                  hoststep ➡️ 🖍 cursor
+                  🔢 🐽 hostfull cursor❗️❗️ ➡️ 🖍 raw
+                  raw ⭕ 255 ➡️ 🖍 hostcharacter
+                  hostsum ➕ hostcharacter ➡️ 🖍 hostsum
+                🍉
+                hostsum 🚮 256 ➡️ 🖍 hostsum
+                hostsum ➗ 100 ➕ 48 ➡️ 🖍 code
+                🔪 table code 1❗️ ➡️ 🖍 hostdigits
+                hostsum ➗ 10 🚮 10 ➕ 48 ➡️ 🖍 code
+                hostdigits ➕ 🔪 table code 1❗️ ➡️ 🖍 hostdigits
+                hostsum 🚮 10 ➕ 48 ➡️ 🖍 code
+                hostdigits ➕ 🔪 table code 1❗️ ➡️ 🖍 hostdigits
+                wrote ➕ hostfull ➡️ 🖍 wrote
+                wrote ➕ 📇 🔤10=🔤❗️ ➡️ 🖍 wrote
+                wrote ➕ hostdigits ➡️ 🖍 wrote
+                wrote ➕ 📇 🔤🔤❗️ ➕ 🔪 table 1 1❗️ ➡️ 🖍 wrote
+                💭 NextSequence = Kept { Datum = NextSequence, Advance = 1 }
+                hostkeptnextsequence ➕ 1 ➡️ 🖍 hostkeptnextsequence
+                💭 rests in Disconnected
+                5 ➡️ 🖍 hostnext
+              🍉
+            🍉
+            💭 Receive.Session.Heartbeat
+            ↪️ hostpending0 🙌 1 🍇
+              0 ➡️ 🖍 hostholds
+              ↪️ hostkind 🙌 48 🍇
+                1 ➡️ 🖍 hostholds
+              🍉
+              ↪️ hostholds 🙌 1 🍇
+                0 ➡️ 🖍 hostpending0
+                💭 ExpectedSequence = Kept { Datum = ExpectedSequence, Advance = 1 }
+                hostkeptexpectedsequence ➕ 1 ➡️ 🖍 hostkeptexpectedsequence
+              🍉
+            🍉
+            💭 Receive.Session.TestRequest
+            ↪️ hostpending0 🙌 1 🍇
+              0 ➡️ 🖍 hostholds
+              ↪️ hostkind 🙌 49 🍇
+                1 ➡️ 🖍 hostholds
+              🍉
+              ↪️ hostholds 🙌 1 🍇
+                0 ➡️ 🖍 hostpending0
+                💭 ExpectedSequence = Kept { Datum = ExpectedSequence, Advance = 1 }
+                hostkeptexpectedsequence ➕ 1 ➡️ 🖍 hostkeptexpectedsequence
+                💭 writes Heartbeat
+                📇 🔤🔤❗️ ➕ 🔪 table 51 1❗️ ➕ 🔪 table 53 1❗️ ➕ 🔪 table 61 1❗️ ➕ 🔪 table 48 1❗️ ➕ 🔪 table 1 1❗️ ➡️ 🖍 hostbody
+                hostbody ➕ 📇 🔤🔤❗️ ➕ 🔪 table 52 1❗️ ➕ 🔪 table 57 1❗️ ➕ 🔪 table 61 1❗️ ➕ 🔪 table 73 1❗️ ➕ 🔪 table 69 1❗️ ➕ 🔪 table 88 1❗️ ➕ 🔪 table 71 1❗️ ➕ 🔪 table 1 1❗️ ➡️ 🖍 hostbody
+                hostbody ➕ 📇 🔤56=🔤❗️ ➕ hostcounterparty ➕ 📇 🔤🔤❗️ ➕ 🔪 table 1 1❗️ ➡️ 🖍 hostbody
+                hostkeptnextsequence ➡️ 🖍 hostcounted
+                📇 🔤🔤❗️ ➡️ 🖍 hostdigits
+                ↪️ hostcounted 🙌 0 🍇
+                  📇 🔤0🔤❗️ ➡️ 🖍 hostdigits
+                🍉
+                🔁 hostcounted ▶️ 0 🍇
+                  hostcounted 🚮 10 ➕ 48 ➡️ 🖍 code
+                  🔪 table code 1❗️ ➕ hostdigits ➡️ 🖍 hostdigits
+                  hostcounted ➗ 10 ➡️ 🖍 hostcounted
+                🍉
+                hostbody ➕ 📇 🔤34=🔤❗️ ➕ hostdigits ➕ 📇 🔤🔤❗️ ➕ 🔪 table 1 1❗️ ➡️ 🖍 hostbody
+                hostbody ➕ 📇 🔤🔤❗️ ➕ 🔪 table 53 1❗️ ➕ 🔪 table 50 1❗️ ➕ 🔪 table 61 1❗️ ➕ 🔪 table 50 1❗️ ➕ 🔪 table 48 1❗️ ➕ 🔪 table 50 1❗️ ➕ 🔪 table 54 1❗️ ➕ 🔪 table 48 1❗️ ➕ 🔪 table 49 1❗️ ➕ 🔪 table 48 1❗️ ➕ 🔪 table 50 1❗️ ➕ 🔪 table 45 1❗️ ➕ 🔪 table 49 1❗️ ➕ 🔪 table 52 1❗️ ➕ 🔪 table 58 1❗️ ➕ 🔪 table 51 1❗️ ➕ 🔪 table 48 1❗️ ➕ 🔪 table 58 1❗️ ➕ 🔪 table 48 1❗️ ➕ 🔪 table 48 1❗️ ➕ 🔪 table 46 1❗️ ➕ 🔪 table 48 1❗️ ➕ 🔪 table 48 1❗️ ➕ 🔪 table 48 1❗️ ➕ 🔪 table 1 1❗️ ➡️ 🖍 hostbody
+                📇 🔤🔤❗️ ➡️ 🖍 hostdigits
+                ↪️ hostat112 ▶️ -1 🍇
+                  🔪 frame hostat112 hostlong112❗️ ➡️ 🖍 hostdigits
+                🍉
+                hostbody ➕ 📇 🔤112=🔤❗️ ➕ hostdigits ➕ 📇 🔤🔤❗️ ➕ 🔪 table 1 1❗️ ➡️ 🖍 hostbody
+                💭 framed: the version and the body's length ahead of it, and the checksum of every byte before it after
+                📏 hostbody❓ ➡️ 🖍 hostcounted
+                📇 🔤🔤❗️ ➡️ 🖍 hostdigits
+                ↪️ hostcounted 🙌 0 🍇
+                  📇 🔤0🔤❗️ ➡️ 🖍 hostdigits
+                🍉
+                🔁 hostcounted ▶️ 0 🍇
+                  hostcounted 🚮 10 ➕ 48 ➡️ 🖍 code
+                  🔪 table code 1❗️ ➕ hostdigits ➡️ 🖍 hostdigits
+                  hostcounted ➗ 10 ➡️ 🖍 hostcounted
+                🍉
+                📇 🔤🔤❗️ ➕ 🔪 table 56 1❗️ ➕ 🔪 table 61 1❗️ ➕ 🔪 table 70 1❗️ ➕ 🔪 table 73 1❗️ ➕ 🔪 table 88 1❗️ ➕ 🔪 table 46 1❗️ ➕ 🔪 table 52 1❗️ ➕ 🔪 table 46 1❗️ ➕ 🔪 table 50 1❗️ ➕ 🔪 table 1 1❗️ ➕ 🔪 table 57 1❗️ ➕ 🔪 table 61 1❗️ ➕ hostdigits ➡️ 🖍 hostfull
+                hostfull ➕ 📇 🔤🔤❗️ ➕ 🔪 table 1 1❗️ ➕ hostbody ➡️ 🖍 hostfull
+                0 ➡️ 🖍 hostsum
+                🔂 hoststep 🆕⏩ 0 📏 hostfull❓❗️ 🍇
+                  hoststep ➡️ 🖍 cursor
+                  🔢 🐽 hostfull cursor❗️❗️ ➡️ 🖍 raw
+                  raw ⭕ 255 ➡️ 🖍 hostcharacter
+                  hostsum ➕ hostcharacter ➡️ 🖍 hostsum
+                🍉
+                hostsum 🚮 256 ➡️ 🖍 hostsum
+                hostsum ➗ 100 ➕ 48 ➡️ 🖍 code
+                🔪 table code 1❗️ ➡️ 🖍 hostdigits
+                hostsum ➗ 10 🚮 10 ➕ 48 ➡️ 🖍 code
+                hostdigits ➕ 🔪 table code 1❗️ ➡️ 🖍 hostdigits
+                hostsum 🚮 10 ➕ 48 ➡️ 🖍 code
+                hostdigits ➕ 🔪 table code 1❗️ ➡️ 🖍 hostdigits
+                wrote ➕ hostfull ➡️ 🖍 wrote
+                wrote ➕ 📇 🔤10=🔤❗️ ➡️ 🖍 wrote
+                wrote ➕ hostdigits ➡️ 🖍 wrote
+                wrote ➕ 📇 🔤🔤❗️ ➕ 🔪 table 1 1❗️ ➡️ 🖍 wrote
+                💭 NextSequence = Kept { Datum = NextSequence, Advance = 1 }
+                hostkeptnextsequence ➕ 1 ➡️ 🖍 hostkeptnextsequence
+              🍉
+            🍉
+            💭 Receive.Session.Resend
+            ↪️ hostpending0 🙌 1 🍇
+              0 ➡️ 🖍 hostholds
+              ↪️ hostkind 🙌 50 🍇
+                1 ➡️ 🖍 hostholds
+              🍉
+              ↪️ hostholds 🙌 1 🍇
+                0 ➡️ 🖍 hostpending0
+                💭 ExpectedSequence = Kept { Datum = ExpectedSequence, Advance = 1 }
+                hostkeptexpectedsequence ➕ 1 ➡️ 🖍 hostkeptexpectedsequence
+                💭 sends again what it kept of Arrived { Field = Heard { Marking = RequestedSequenceNumber, Tag = 7, How = Number } } to Arrived { Field = Heard { Marking = EndSequenceNumber, Tag = 16, How = Number } }: nothing, so one SequenceReset
+                hostvalue7 ➡️ 🖍 hostlow
+                hostvalue16 ➡️ 🖍 hosthigh
+                hostkeptnextsequence ➖ 1 ➡️ 🖍 hostlast
+                ↪️ hosthigh 🙌 0 🍇
+                  hostlast ➡️ 🖍 hosthigh
+                🍉
+                ↪️ hostlast ◀️ hosthigh 🍇
+                  hostlast ➡️ 🖍 hosthigh
+                🍉
+                ↪️ hostlow 🙌 0 🍇
+                  1 ➡️ 🖍 hostlow
+                🍉
+                ↪️ hostlow ◀️🙌 hosthigh 🍇
+                  hosthigh ➕ 1 ➡️ 🖍 hosthigh
+                  📇 🔤🔤❗️ ➕ 🔪 table 51 1❗️ ➕ 🔪 table 53 1❗️ ➕ 🔪 table 61 1❗️ ➕ 🔪 table 52 1❗️ ➕ 🔪 table 1 1❗️ ➡️ 🖍 hostbody
+                  hostbody ➕ 📇 🔤🔤❗️ ➕ 🔪 table 52 1❗️ ➕ 🔪 table 57 1❗️ ➕ 🔪 table 61 1❗️ ➕ 🔪 table 73 1❗️ ➕ 🔪 table 69 1❗️ ➕ 🔪 table 88 1❗️ ➕ 🔪 table 71 1❗️ ➕ 🔪 table 1 1❗️ ➡️ 🖍 hostbody
+                  hostbody ➕ 📇 🔤56=🔤❗️ ➕ hostcounterparty ➕ 📇 🔤🔤❗️ ➕ 🔪 table 1 1❗️ ➡️ 🖍 hostbody
+                  hostlow ➡️ 🖍 hostcounted
+                  📇 🔤🔤❗️ ➡️ 🖍 hostdigits
+                  ↪️ hostcounted 🙌 0 🍇
+                    📇 🔤0🔤❗️ ➡️ 🖍 hostdigits
+                  🍉
+                  🔁 hostcounted ▶️ 0 🍇
+                    hostcounted 🚮 10 ➕ 48 ➡️ 🖍 code
+                    🔪 table code 1❗️ ➕ hostdigits ➡️ 🖍 hostdigits
+                    hostcounted ➗ 10 ➡️ 🖍 hostcounted
+                  🍉
+                  hostbody ➕ 📇 🔤34=🔤❗️ ➕ hostdigits ➕ 📇 🔤🔤❗️ ➕ 🔪 table 1 1❗️ ➡️ 🖍 hostbody
+                  hostbody ➕ 📇 🔤🔤❗️ ➕ 🔪 table 53 1❗️ ➕ 🔪 table 50 1❗️ ➕ 🔪 table 61 1❗️ ➕ 🔪 table 50 1❗️ ➕ 🔪 table 48 1❗️ ➕ 🔪 table 50 1❗️ ➕ 🔪 table 54 1❗️ ➕ 🔪 table 48 1❗️ ➕ 🔪 table 49 1❗️ ➕ 🔪 table 48 1❗️ ➕ 🔪 table 50 1❗️ ➕ 🔪 table 45 1❗️ ➕ 🔪 table 49 1❗️ ➕ 🔪 table 52 1❗️ ➕ 🔪 table 58 1❗️ ➕ 🔪 table 51 1❗️ ➕ 🔪 table 48 1❗️ ➕ 🔪 table 58 1❗️ ➕ 🔪 table 48 1❗️ ➕ 🔪 table 48 1❗️ ➕ 🔪 table 46 1❗️ ➕ 🔪 table 48 1❗️ ➕ 🔪 table 48 1❗️ ➕ 🔪 table 48 1❗️ ➕ 🔪 table 1 1❗️ ➡️ 🖍 hostbody
+                  hostbody ➕ 📇 🔤🔤❗️ ➕ 🔪 table 52 1❗️ ➕ 🔪 table 51 1❗️ ➕ 🔪 table 61 1❗️ ➕ 🔪 table 89 1❗️ ➕ 🔪 table 1 1❗️ ➡️ 🖍 hostbody
+                  hostbody ➕ 📇 🔤🔤❗️ ➕ 🔪 table 49 1❗️ ➕ 🔪 table 50 1❗️ ➕ 🔪 table 50 1❗️ ➕ 🔪 table 61 1❗️ ➕ 🔪 table 50 1❗️ ➕ 🔪 table 48 1❗️ ➕ 🔪 table 50 1❗️ ➕ 🔪 table 54 1❗️ ➕ 🔪 table 48 1❗️ ➕ 🔪 table 49 1❗️ ➕ 🔪 table 48 1❗️ ➕ 🔪 table 50 1❗️ ➕ 🔪 table 45 1❗️ ➕ 🔪 table 49 1❗️ ➕ 🔪 table 52 1❗️ ➕ 🔪 table 58 1❗️ ➕ 🔪 table 51 1❗️ ➕ 🔪 table 48 1❗️ ➕ 🔪 table 58 1❗️ ➕ 🔪 table 48 1❗️ ➕ 🔪 table 48 1❗️ ➕ 🔪 table 46 1❗️ ➕ 🔪 table 48 1❗️ ➕ 🔪 table 48 1❗️ ➕ 🔪 table 48 1❗️ ➕ 🔪 table 1 1❗️ ➡️ 🖍 hostbody
+                  hosthigh ➡️ 🖍 hostcounted
+                  📇 🔤🔤❗️ ➡️ 🖍 hostdigits
+                  ↪️ hostcounted 🙌 0 🍇
+                    📇 🔤0🔤❗️ ➡️ 🖍 hostdigits
+                  🍉
+                  🔁 hostcounted ▶️ 0 🍇
+                    hostcounted 🚮 10 ➕ 48 ➡️ 🖍 code
+                    🔪 table code 1❗️ ➕ hostdigits ➡️ 🖍 hostdigits
+                    hostcounted ➗ 10 ➡️ 🖍 hostcounted
+                  🍉
+                  hostbody ➕ 📇 🔤36=🔤❗️ ➕ hostdigits ➕ 📇 🔤🔤❗️ ➕ 🔪 table 1 1❗️ ➡️ 🖍 hostbody
+                  hostbody ➕ 📇 🔤🔤❗️ ➕ 🔪 table 49 1❗️ ➕ 🔪 table 50 1❗️ ➕ 🔪 table 51 1❗️ ➕ 🔪 table 61 1❗️ ➕ 🔪 table 89 1❗️ ➕ 🔪 table 1 1❗️ ➡️ 🖍 hostbody
+                  💭 framed: the version and the body's length ahead of it, and the checksum of every byte before it after
+                  📏 hostbody❓ ➡️ 🖍 hostcounted
+                  📇 🔤🔤❗️ ➡️ 🖍 hostdigits
+                  ↪️ hostcounted 🙌 0 🍇
+                    📇 🔤0🔤❗️ ➡️ 🖍 hostdigits
+                  🍉
+                  🔁 hostcounted ▶️ 0 🍇
+                    hostcounted 🚮 10 ➕ 48 ➡️ 🖍 code
+                    🔪 table code 1❗️ ➕ hostdigits ➡️ 🖍 hostdigits
+                    hostcounted ➗ 10 ➡️ 🖍 hostcounted
+                  🍉
+                  📇 🔤🔤❗️ ➕ 🔪 table 56 1❗️ ➕ 🔪 table 61 1❗️ ➕ 🔪 table 70 1❗️ ➕ 🔪 table 73 1❗️ ➕ 🔪 table 88 1❗️ ➕ 🔪 table 46 1❗️ ➕ 🔪 table 52 1❗️ ➕ 🔪 table 46 1❗️ ➕ 🔪 table 50 1❗️ ➕ 🔪 table 1 1❗️ ➕ 🔪 table 57 1❗️ ➕ 🔪 table 61 1❗️ ➕ hostdigits ➡️ 🖍 hostfull
+                  hostfull ➕ 📇 🔤🔤❗️ ➕ 🔪 table 1 1❗️ ➕ hostbody ➡️ 🖍 hostfull
+                  0 ➡️ 🖍 hostsum
+                  🔂 hoststep 🆕⏩ 0 📏 hostfull❓❗️ 🍇
+                    hoststep ➡️ 🖍 cursor
+                    🔢 🐽 hostfull cursor❗️❗️ ➡️ 🖍 raw
+                    raw ⭕ 255 ➡️ 🖍 hostcharacter
+                    hostsum ➕ hostcharacter ➡️ 🖍 hostsum
+                  🍉
+                  hostsum 🚮 256 ➡️ 🖍 hostsum
+                  hostsum ➗ 100 ➕ 48 ➡️ 🖍 code
+                  🔪 table code 1❗️ ➡️ 🖍 hostdigits
+                  hostsum ➗ 10 🚮 10 ➕ 48 ➡️ 🖍 code
+                  hostdigits ➕ 🔪 table code 1❗️ ➡️ 🖍 hostdigits
+                  hostsum 🚮 10 ➕ 48 ➡️ 🖍 code
+                  hostdigits ➕ 🔪 table code 1❗️ ➡️ 🖍 hostdigits
+                  wrote ➕ hostfull ➡️ 🖍 wrote
+                  wrote ➕ 📇 🔤10=🔤❗️ ➡️ 🖍 wrote
+                  wrote ➕ hostdigits ➡️ 🖍 wrote
+                  wrote ➕ 📇 🔤🔤❗️ ➕ 🔪 table 1 1❗️ ➡️ 🖍 wrote
+                🍉
+              🍉
+            🍉
+            💭 Receive.Session.Reject
+            ↪️ hostpending0 🙌 1 🍇
+              0 ➡️ 🖍 hostholds
+              ↪️ hostkind 🙌 51 🍇
+                1 ➡️ 🖍 hostholds
+              🍉
+              ↪️ hostholds 🙌 1 🍇
+                0 ➡️ 🖍 hostpending0
+                💭 ExpectedSequence = Kept { Datum = ExpectedSequence, Advance = 1 }
+                hostkeptexpectedsequence ➕ 1 ➡️ 🖍 hostkeptexpectedsequence
+              🍉
+            🍉
+            💭 Receive.Session.Logout -> Disconnected
+            ↪️ hostpending0 🙌 1 🍇
+              0 ➡️ 🖍 hostholds
+              ↪️ hostkind 🙌 53 🍇
+                1 ➡️ 🖍 hostholds
+              🍉
+              ↪️ hostholds 🙌 1 🍇
+                0 ➡️ 🖍 hostpending0
+                💭 writes Logout
+                📇 🔤🔤❗️ ➕ 🔪 table 51 1❗️ ➕ 🔪 table 53 1❗️ ➕ 🔪 table 61 1❗️ ➕ 🔪 table 53 1❗️ ➕ 🔪 table 1 1❗️ ➡️ 🖍 hostbody
+                hostbody ➕ 📇 🔤🔤❗️ ➕ 🔪 table 52 1❗️ ➕ 🔪 table 57 1❗️ ➕ 🔪 table 61 1❗️ ➕ 🔪 table 73 1❗️ ➕ 🔪 table 69 1❗️ ➕ 🔪 table 88 1❗️ ➕ 🔪 table 71 1❗️ ➕ 🔪 table 1 1❗️ ➡️ 🖍 hostbody
+                hostbody ➕ 📇 🔤56=🔤❗️ ➕ hostcounterparty ➕ 📇 🔤🔤❗️ ➕ 🔪 table 1 1❗️ ➡️ 🖍 hostbody
+                hostkeptnextsequence ➡️ 🖍 hostcounted
+                📇 🔤🔤❗️ ➡️ 🖍 hostdigits
+                ↪️ hostcounted 🙌 0 🍇
+                  📇 🔤0🔤❗️ ➡️ 🖍 hostdigits
+                🍉
+                🔁 hostcounted ▶️ 0 🍇
+                  hostcounted 🚮 10 ➕ 48 ➡️ 🖍 code
+                  🔪 table code 1❗️ ➕ hostdigits ➡️ 🖍 hostdigits
+                  hostcounted ➗ 10 ➡️ 🖍 hostcounted
+                🍉
+                hostbody ➕ 📇 🔤34=🔤❗️ ➕ hostdigits ➕ 📇 🔤🔤❗️ ➕ 🔪 table 1 1❗️ ➡️ 🖍 hostbody
+                hostbody ➕ 📇 🔤🔤❗️ ➕ 🔪 table 53 1❗️ ➕ 🔪 table 50 1❗️ ➕ 🔪 table 61 1❗️ ➕ 🔪 table 50 1❗️ ➕ 🔪 table 48 1❗️ ➕ 🔪 table 50 1❗️ ➕ 🔪 table 54 1❗️ ➕ 🔪 table 48 1❗️ ➕ 🔪 table 49 1❗️ ➕ 🔪 table 48 1❗️ ➕ 🔪 table 50 1❗️ ➕ 🔪 table 45 1❗️ ➕ 🔪 table 49 1❗️ ➕ 🔪 table 52 1❗️ ➕ 🔪 table 58 1❗️ ➕ 🔪 table 51 1❗️ ➕ 🔪 table 48 1❗️ ➕ 🔪 table 58 1❗️ ➕ 🔪 table 48 1❗️ ➕ 🔪 table 48 1❗️ ➕ 🔪 table 46 1❗️ ➕ 🔪 table 48 1❗️ ➕ 🔪 table 48 1❗️ ➕ 🔪 table 48 1❗️ ➕ 🔪 table 1 1❗️ ➡️ 🖍 hostbody
+                💭 framed: the version and the body's length ahead of it, and the checksum of every byte before it after
+                📏 hostbody❓ ➡️ 🖍 hostcounted
+                📇 🔤🔤❗️ ➡️ 🖍 hostdigits
+                ↪️ hostcounted 🙌 0 🍇
+                  📇 🔤0🔤❗️ ➡️ 🖍 hostdigits
+                🍉
+                🔁 hostcounted ▶️ 0 🍇
+                  hostcounted 🚮 10 ➕ 48 ➡️ 🖍 code
+                  🔪 table code 1❗️ ➕ hostdigits ➡️ 🖍 hostdigits
+                  hostcounted ➗ 10 ➡️ 🖍 hostcounted
+                🍉
+                📇 🔤🔤❗️ ➕ 🔪 table 56 1❗️ ➕ 🔪 table 61 1❗️ ➕ 🔪 table 70 1❗️ ➕ 🔪 table 73 1❗️ ➕ 🔪 table 88 1❗️ ➕ 🔪 table 46 1❗️ ➕ 🔪 table 52 1❗️ ➕ 🔪 table 46 1❗️ ➕ 🔪 table 50 1❗️ ➕ 🔪 table 1 1❗️ ➕ 🔪 table 57 1❗️ ➕ 🔪 table 61 1❗️ ➕ hostdigits ➡️ 🖍 hostfull
+                hostfull ➕ 📇 🔤🔤❗️ ➕ 🔪 table 1 1❗️ ➕ hostbody ➡️ 🖍 hostfull
+                0 ➡️ 🖍 hostsum
+                🔂 hoststep 🆕⏩ 0 📏 hostfull❓❗️ 🍇
+                  hoststep ➡️ 🖍 cursor
+                  🔢 🐽 hostfull cursor❗️❗️ ➡️ 🖍 raw
+                  raw ⭕ 255 ➡️ 🖍 hostcharacter
+                  hostsum ➕ hostcharacter ➡️ 🖍 hostsum
+                🍉
+                hostsum 🚮 256 ➡️ 🖍 hostsum
+                hostsum ➗ 100 ➕ 48 ➡️ 🖍 code
+                🔪 table code 1❗️ ➡️ 🖍 hostdigits
+                hostsum ➗ 10 🚮 10 ➕ 48 ➡️ 🖍 code
+                hostdigits ➕ 🔪 table code 1❗️ ➡️ 🖍 hostdigits
+                hostsum 🚮 10 ➕ 48 ➡️ 🖍 code
+                hostdigits ➕ 🔪 table code 1❗️ ➡️ 🖍 hostdigits
+                wrote ➕ hostfull ➡️ 🖍 wrote
+                wrote ➕ 📇 🔤10=🔤❗️ ➡️ 🖍 wrote
+                wrote ➕ hostdigits ➡️ 🖍 wrote
+                wrote ➕ 📇 🔤🔤❗️ ➕ 🔪 table 1 1❗️ ➡️ 🖍 wrote
+                💭 NextSequence = Kept { Datum = NextSequence, Advance = 1 }
+                hostkeptnextsequence ➕ 1 ➡️ 🖍 hostkeptnextsequence
+                💭 rests in Disconnected
+                5 ➡️ 🖍 hostnext
+              🍉
+            🍉
+            💭 Receive.Login.Request
+            ↪️ hostpending0 🙌 1 🍇
+              0 ➡️ 🖍 hostholds
+              ↪️ hostkind 🙌 65 🍇
+                1 ➡️ 🖍 hostholds
+              🍉
+              ↪️ hostholds 🙌 1 🍇
+                0 ➡️ 🖍 hostpending0
+                💭 ExpectedSequence = Kept { Datum = ExpectedSequence, Advance = 1 }
+                hostkeptexpectedsequence ➕ 1 ➡️ 🖍 hostkeptexpectedsequence
+                💭 writes Reject
+                📇 🔤🔤❗️ ➕ 🔪 table 51 1❗️ ➕ 🔪 table 53 1❗️ ➕ 🔪 table 61 1❗️ ➕ 🔪 table 51 1❗️ ➕ 🔪 table 1 1❗️ ➡️ 🖍 hostbody
+                hostbody ➕ 📇 🔤🔤❗️ ➕ 🔪 table 52 1❗️ ➕ 🔪 table 57 1❗️ ➕ 🔪 table 61 1❗️ ➕ 🔪 table 73 1❗️ ➕ 🔪 table 69 1❗️ ➕ 🔪 table 88 1❗️ ➕ 🔪 table 71 1❗️ ➕ 🔪 table 1 1❗️ ➡️ 🖍 hostbody
+                hostbody ➕ 📇 🔤56=🔤❗️ ➕ hostcounterparty ➕ 📇 🔤🔤❗️ ➕ 🔪 table 1 1❗️ ➡️ 🖍 hostbody
+                hostkeptnextsequence ➡️ 🖍 hostcounted
+                📇 🔤🔤❗️ ➡️ 🖍 hostdigits
+                ↪️ hostcounted 🙌 0 🍇
+                  📇 🔤0🔤❗️ ➡️ 🖍 hostdigits
+                🍉
+                🔁 hostcounted ▶️ 0 🍇
+                  hostcounted 🚮 10 ➕ 48 ➡️ 🖍 code
+                  🔪 table code 1❗️ ➕ hostdigits ➡️ 🖍 hostdigits
+                  hostcounted ➗ 10 ➡️ 🖍 hostcounted
+                🍉
+                hostbody ➕ 📇 🔤34=🔤❗️ ➕ hostdigits ➕ 📇 🔤🔤❗️ ➕ 🔪 table 1 1❗️ ➡️ 🖍 hostbody
+                hostbody ➕ 📇 🔤🔤❗️ ➕ 🔪 table 53 1❗️ ➕ 🔪 table 50 1❗️ ➕ 🔪 table 61 1❗️ ➕ 🔪 table 50 1❗️ ➕ 🔪 table 48 1❗️ ➕ 🔪 table 50 1❗️ ➕ 🔪 table 54 1❗️ ➕ 🔪 table 48 1❗️ ➕ 🔪 table 49 1❗️ ➕ 🔪 table 48 1❗️ ➕ 🔪 table 50 1❗️ ➕ 🔪 table 45 1❗️ ➕ 🔪 table 49 1❗️ ➕ 🔪 table 52 1❗️ ➕ 🔪 table 58 1❗️ ➕ 🔪 table 51 1❗️ ➕ 🔪 table 48 1❗️ ➕ 🔪 table 58 1❗️ ➕ 🔪 table 48 1❗️ ➕ 🔪 table 48 1❗️ ➕ 🔪 table 46 1❗️ ➕ 🔪 table 48 1❗️ ➕ 🔪 table 48 1❗️ ➕ 🔪 table 48 1❗️ ➕ 🔪 table 1 1❗️ ➡️ 🖍 hostbody
+                hostvalue34 ➡️ 🖍 hostcounted
+                📇 🔤🔤❗️ ➡️ 🖍 hostdigits
+                ↪️ hostcounted 🙌 0 🍇
+                  📇 🔤0🔤❗️ ➡️ 🖍 hostdigits
+                🍉
+                🔁 hostcounted ▶️ 0 🍇
+                  hostcounted 🚮 10 ➕ 48 ➡️ 🖍 code
+                  🔪 table code 1❗️ ➕ hostdigits ➡️ 🖍 hostdigits
+                  hostcounted ➗ 10 ➡️ 🖍 hostcounted
+                🍉
+                hostbody ➕ 📇 🔤45=🔤❗️ ➕ hostdigits ➕ 📇 🔤🔤❗️ ➕ 🔪 table 1 1❗️ ➡️ 🖍 hostbody
+                💭 framed: the version and the body's length ahead of it, and the checksum of every byte before it after
+                📏 hostbody❓ ➡️ 🖍 hostcounted
+                📇 🔤🔤❗️ ➡️ 🖍 hostdigits
+                ↪️ hostcounted 🙌 0 🍇
+                  📇 🔤0🔤❗️ ➡️ 🖍 hostdigits
+                🍉
+                🔁 hostcounted ▶️ 0 🍇
+                  hostcounted 🚮 10 ➕ 48 ➡️ 🖍 code
+                  🔪 table code 1❗️ ➕ hostdigits ➡️ 🖍 hostdigits
+                  hostcounted ➗ 10 ➡️ 🖍 hostcounted
+                🍉
+                📇 🔤🔤❗️ ➕ 🔪 table 56 1❗️ ➕ 🔪 table 61 1❗️ ➕ 🔪 table 70 1❗️ ➕ 🔪 table 73 1❗️ ➕ 🔪 table 88 1❗️ ➕ 🔪 table 46 1❗️ ➕ 🔪 table 52 1❗️ ➕ 🔪 table 46 1❗️ ➕ 🔪 table 50 1❗️ ➕ 🔪 table 1 1❗️ ➕ 🔪 table 57 1❗️ ➕ 🔪 table 61 1❗️ ➕ hostdigits ➡️ 🖍 hostfull
+                hostfull ➕ 📇 🔤🔤❗️ ➕ 🔪 table 1 1❗️ ➕ hostbody ➡️ 🖍 hostfull
+                0 ➡️ 🖍 hostsum
+                🔂 hoststep 🆕⏩ 0 📏 hostfull❓❗️ 🍇
+                  hoststep ➡️ 🖍 cursor
+                  🔢 🐽 hostfull cursor❗️❗️ ➡️ 🖍 raw
+                  raw ⭕ 255 ➡️ 🖍 hostcharacter
+                  hostsum ➕ hostcharacter ➡️ 🖍 hostsum
+                🍉
+                hostsum 🚮 256 ➡️ 🖍 hostsum
+                hostsum ➗ 100 ➕ 48 ➡️ 🖍 code
+                🔪 table code 1❗️ ➡️ 🖍 hostdigits
+                hostsum ➗ 10 🚮 10 ➕ 48 ➡️ 🖍 code
+                hostdigits ➕ 🔪 table code 1❗️ ➡️ 🖍 hostdigits
+                hostsum 🚮 10 ➕ 48 ➡️ 🖍 code
+                hostdigits ➕ 🔪 table code 1❗️ ➡️ 🖍 hostdigits
+                wrote ➕ hostfull ➡️ 🖍 wrote
+                wrote ➕ 📇 🔤10=🔤❗️ ➡️ 🖍 wrote
+                wrote ➕ hostdigits ➡️ 🖍 wrote
+                wrote ➕ 📇 🔤🔤❗️ ➕ 🔪 table 1 1❗️ ➡️ 🖍 wrote
+                💭 NextSequence = Kept { Datum = NextSequence, Advance = 1 }
+                hostkeptnextsequence ➕ 1 ➡️ 🖍 hostkeptnextsequence
+              🍉
+            🍉
+            💭 Receive.Payload.Application
+            ↪️ hostpending0 🙌 1 🍇
+              0 ➡️ 🖍 hostholds
+              ↪️ hostkind 🙌 68 🍇
+                1 ➡️ 🖍 hostholds
+              🍉
+              ↪️ hostkind 🙌 70 🍇
+                1 ➡️ 🖍 hostholds
+              🍉
+              ↪️ hostkind 🙌 71 🍇
+                1 ➡️ 🖍 hostholds
+              🍉
+              1 ➡️ 🖍 hostflag
+              ↪️ hostkind 🙌 65 🍇
+                0 ➡️ 🖍 hostflag
+              🍉
+              ↪️ hostkind 🙌 48 🍇
+                0 ➡️ 🖍 hostflag
+              🍉
+              ↪️ hostkind 🙌 49 🍇
+                0 ➡️ 🖍 hostflag
+              🍉
+              ↪️ hostkind 🙌 50 🍇
+                0 ➡️ 🖍 hostflag
+              🍉
+              ↪️ hostkind 🙌 51 🍇
+                0 ➡️ 🖍 hostflag
+              🍉
+              ↪️ hostkind 🙌 52 🍇
+                0 ➡️ 🖍 hostflag
+              🍉
+              ↪️ hostkind 🙌 53 🍇
+                0 ➡️ 🖍 hostflag
+              🍉
+              ↪️ hostkind 🙌 68 🍇
+                0 ➡️ 🖍 hostflag
+              🍉
+              ↪️ hostkind 🙌 70 🍇
+                0 ➡️ 🖍 hostflag
+              🍉
+              ↪️ hostkind 🙌 71 🍇
+                0 ➡️ 🖍 hostflag
+              🍉
+              ↪️ hostflag 🙌 1 🍇
+                1 ➡️ 🖍 hostholds
+              🍉
+              ↪️ hostholds 🙌 1 🍇
+                0 ➡️ 🖍 hostpending0
+                💭 ExpectedSequence = Kept { Datum = ExpectedSequence, Advance = 1 }
+                hostkeptexpectedsequence ➕ 1 ➡️ 🖍 hostkeptexpectedsequence
+              🍉
+            🍉
+          🍉
+          ↪️ hoststate 🙌 4 🍇
+            💭 in LoggingOut
+            1 ➡️ 🖍 hostpending0
+            💭 Receive.Session.Logout -> Disconnected
+            ↪️ hostpending0 🙌 1 🍇
+              0 ➡️ 🖍 hostholds
+              ↪️ hostkind 🙌 53 🍇
+                1 ➡️ 🖍 hostholds
+              🍉
+              ↪️ hostholds 🙌 1 🍇
+                0 ➡️ 🖍 hostpending0
+                💭 rests in Disconnected
+                5 ➡️ 🖍 hostnext
+              🍉
+            🍉
+          🍉
+        🍉
+        hostnext ➡️ 🖍 hoststate
+        -1 ➡️ 🖍 hostat7
+        -1 ➡️ 🖍 hostat16
+        -1 ➡️ 🖍 hostat34
+        -1 ➡️ 🖍 hostat35
+        -1 ➡️ 🖍 hostat36
+        -1 ➡️ 🖍 hostat43
+        -1 ➡️ 🖍 hostat49
+        -1 ➡️ 🖍 hostat56
+        -1 ➡️ 🖍 hostat108
+        -1 ➡️ 🖍 hostat112
+        -1 ➡️ 🖍 hostat123
+      🍉
+    🍉
+  🍉
+
+  🍺 📻 🐇📄 wrotePath wrote ❗️
+🍉
+

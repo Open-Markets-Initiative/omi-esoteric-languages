@@ -26,6 +26,9 @@ python3 demo.py NsmEquities
 ```
 A market can be driven rather than replayed. `run.py` builds that venue's own order stream out of steps said in words, runs the market on it, and reads back what the market published field by field:
 
+```
+python3 run.py brainfuck/exchanges/iexequities/IexEquities.Market.bf to Continuous , buy 1 7@9995 , sell 2 4@9995
+```
 **Or run one without installing anything.** This repository's own build workflow takes a market and a run of orders when it is dispatched by hand, so the Actions tab will run an engine and print what it published — no clone and no Python. What a person types reaches the script through the environment and quoted, so a dispatch states a run of orders and cannot state a command.
 
 The steps are `buy <order> <quantity>@<price>`, `sell` the same, `cancel <order>`, `replace <order> with <new order> buy|sell <quantity>@<price>` where the venue's day answers a replace, `phase <change>` for a change the venue's chart answers, and `to <phase>` to walk the day to a phase by the shortest run of changes it answers. A price written plainly is the integer the field holds and one written with a point is scaled the way that field is scaled, so `9995` and `0.9995` are the same price where the model states four decimal places. `--frame <file>` replays a published frame instead of building one, `--at <nanoseconds>` fixes the stamp every step carries so that two runs can be compared, and `--every` replays every market here over everything published beside it, which is what the build runs.
@@ -37,7 +40,7 @@ bf brainfuck/dialect.bf < /dev/null
 ```
 That program takes no input and prints one line per claim, saying of each whether this interpreter kept it. All four should say `ok`. One that says `no`, or a line that stops partway through, names what your interpreter does differently — and the claims are listed in the order the programs here lean on them, which was measured rather than guessed.
 
-The one byte wrap is the one that matters most: of 342 frames published here, only 21 still read the same under cells of 32 bits. The spent read matters to the markets alone and matters absolutely — a market reads to the end of its input and stops on a length of nothing, so under either of the other two conventions every market run never stops at all. The tape's length matters least: nothing published here beside the dialect's own program was run, so how high up the tape a program reaches was not measured.
+The one byte wrap is the one that matters most: of 381 frames published here, only 21 still read the same under cells of 32 bits. The spent read matters to the markets alone and matters absolutely — a market reads to the end of its input and stops on a length of nothing, so under either of the other two conventions every market run never stops at all. The tape's length matters least: leaving aside the dialect's own program, which walks to the last cell to ask whether it is there, the highest cell anything here touches is 6,094, so classic Brainfuck's 30,000 would do 4 times over, and the room is asked for because a book over a real price band would want it rather than because anything here does.
 
 ## Layout
 
@@ -90,19 +93,19 @@ What it does **not** cost is the size of the number. The amount added costs the 
 
 ## What the programs are made of
 
-Every instruction of the 1 programs here, counted off the files as they are published, by kind of program. A note in a program is not an instruction and is not counted.
+Every instruction of the 42 programs here, counted off the files as they are published, by kind of program. A note in a program is not an instruction and is not counted.
 
-| Instruction | dialect | All | Share |
-| --- | ---: | ---: | ---: |
-| `+` | 3,373 | 3,373 | 2.4% |
-| `-` | 2,941 | 2,941 | 2.1% |
-| `<` | 65,622 | 65,622 | 47.6% |
-| `>` | 65,628 | 65,628 | 47.6% |
-| `[` | 67 | 67 | 0.0% |
-| `]` | 67 | 67 | 0.0% |
-| `.` | 164 | 164 | 0.1% |
-| `,` | 1 | 1 | 0.0% |
-| All | 137,863 | 137,863 | 100.0% |
+| Instruction | decoder | dialect | session | gateway | market | responder | feed | All | Share |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| `+` | 781,883 | 3,373 | 170,987 | 58,948 | 1,118,576 | 30,877 | 58,497 | 2,223,141 | 1.8% |
+| `-` | 399,165 | 2,941 | 164,734 | 71,976 | 323,776 | 42,742 | 54,129 | 1,059,463 | 0.9% |
+| `<` | 13,805,519 | 65,622 | 2,369,707 | 2,022,990 | 37,411,027 | 3,057,658 | 683,611 | 59,416,134 | 48.0% |
+| `>` | 13,806,206 | 65,628 | 2,369,769 | 2,023,059 | 37,412,832 | 3,057,728 | 684,059 | 59,419,281 | 48.0% |
+| `[` | 72,114 | 67 | 170,596 | 78,010 | 373,228 | 46,659 | 46,829 | 787,503 | 0.6% |
+| `]` | 72,114 | 67 | 170,596 | 78,010 | 373,228 | 46,659 | 46,829 | 787,503 | 0.6% |
+| `.` | 65,823 | 164 | 2,531 | 187 | 979 | 1,540 | 885 | 72,109 | 0.1% |
+| `,` | 18,932 | 1 | 330 | 748 | 316 | 538 | 428 | 21,293 | 0.0% |
+| All | 29,021,756 | 137,863 | 5,419,250 | 4,333,928 | 77,013,962 | 6,284,401 | 1,575,267 | 123,786,427 | 100.0% |
 
 ## Development
 
@@ -110,15 +113,25 @@ Updates are greatly appreciated; however, this entire repository is source gener
 
 | Kind | Programs | Runs |
 | --- | ---: | ---: |
+| decoder | 29 | 322 |
 | dialect | 1 | 1 |
-| All | 1 | 1 |
+| session | 5 | 37 |
+| gateway | 2 | 10 |
+| market | 2 | 20 |
+| responder | 1 | 4 |
+| feed | 2 | 20 |
+| All | 42 | 414 |
 
 
-- Protocol decoders: 0
-- Instructions in the decoders: 0
-- Reading every field the model states: 0 of 0
-- Published with a frame they are held to: 0 of 0
-- Frames, of which recorded from the wire: 0, 0
+- Protocol decoders: 29
+- Instructions in the decoders: 29,021,756
+- Reading every field the model states: 28 of 29
+- Published with a frame they are held to: 28 of 29
+- Frames, of which recorded from the wire: 322, 40
+- Sessions, of which proven on a run: 5, 3
+- Runs, and the packets they were answered with: 37, 58
+- Markets, of which proven on a run: 2, 2
+- Orders put to them, the trades those made and the orders refused: 87, 33, 4
 
 ## Testing
 
