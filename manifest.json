@@ -37,66 +37,6 @@
     },
     {
       "language": "brainfuck",
-      "kind": "feed",
-      "venue": "IexEquities",
-      "path": "brainfuck/exchanges/iexequities/IexEquities.DeepPlus.Feed.bf",
-      "reads": "Iex.IexEquities.BasicMatchingEngine.Ipc.v2026",
-      "writes": "Iex.IexEquities.DeepPlus.IexTp.v1.05",
-      "runs": [
-        {
-          "name": "crossing",
-          "frame": "brainfuck/exchanges/iexequities/runs/deepplus.feed/crossing.frame",
-          "wrote": "brainfuck/exchanges/iexequities/runs/deepplus.feed/crossing.wrote"
-        },
-        {
-          "name": "cancelling",
-          "frame": "brainfuck/exchanges/iexequities/runs/deepplus.feed/cancelling.frame",
-          "wrote": "brainfuck/exchanges/iexequities/runs/deepplus.feed/cancelling.wrote"
-        },
-        {
-          "name": "sharing",
-          "frame": "brainfuck/exchanges/iexequities/runs/deepplus.feed/sharing.frame",
-          "wrote": "brainfuck/exchanges/iexequities/runs/deepplus.feed/sharing.wrote"
-        },
-        {
-          "name": "eliminating",
-          "frame": "brainfuck/exchanges/iexequities/runs/deepplus.feed/eliminating.frame",
-          "wrote": "brainfuck/exchanges/iexequities/runs/deepplus.feed/eliminating.wrote"
-        },
-        {
-          "name": "day",
-          "frame": "brainfuck/exchanges/iexequities/runs/deepplus.feed/day.frame",
-          "wrote": "brainfuck/exchanges/iexequities/runs/deepplus.feed/day.wrote"
-        },
-        {
-          "name": "replacing",
-          "frame": "brainfuck/exchanges/iexequities/runs/deepplus.feed/replacing.frame",
-          "wrote": "brainfuck/exchanges/iexequities/runs/deepplus.feed/replacing.wrote"
-        },
-        {
-          "name": "entered-crossing",
-          "frame": "brainfuck/exchanges/iexequities/runs/deepplus.feed/entered-crossing.frame",
-          "wrote": "brainfuck/exchanges/iexequities/runs/deepplus.feed/entered-crossing.wrote"
-        },
-        {
-          "name": "entered-cancelling",
-          "frame": "brainfuck/exchanges/iexequities/runs/deepplus.feed/entered-cancelling.frame",
-          "wrote": "brainfuck/exchanges/iexequities/runs/deepplus.feed/entered-cancelling.wrote"
-        },
-        {
-          "name": "entered-day",
-          "frame": "brainfuck/exchanges/iexequities/runs/deepplus.feed/entered-day.frame",
-          "wrote": "brainfuck/exchanges/iexequities/runs/deepplus.feed/entered-day.wrote"
-        },
-        {
-          "name": "entered-immediate",
-          "frame": "brainfuck/exchanges/iexequities/runs/deepplus.feed/entered-immediate.frame",
-          "wrote": "brainfuck/exchanges/iexequities/runs/deepplus.feed/entered-immediate.wrote"
-        }
-      ]
-    },
-    {
-      "language": "brainfuck",
       "kind": "session",
       "venue": "IexEquities",
       "path": "brainfuck/exchanges/iexequities/IexEquities.Fix.bf",
@@ -242,101 +182,6 @@
           "name": "Behind.PayloadApplication",
           "frame": "brainfuck/exchanges/iexequities/runs/fix/Behind.PayloadApplication.frame",
           "wrote": "brainfuck/exchanges/iexequities/runs/fix/Behind.PayloadApplication.wrote"
-        }
-      ]
-    },
-    {
-      "language": "brainfuck",
-      "kind": "gateway",
-      "venue": "IexEquities",
-      "path": "brainfuck/exchanges/iexequities/IexEquities.Gateway.bf",
-      "reads": "Iex.IexEquities.OrderEntry.Fix.v2.91",
-      "writes": "Iex.IexEquities.BasicMatchingEngine.Ipc.v2026",
-      "runs": [
-        {
-          "name": "crossing",
-          "frame": "brainfuck/exchanges/iexequities/runs/gateway/crossing.frame",
-          "wrote": "brainfuck/exchanges/iexequities/runs/gateway/crossing.wrote"
-        },
-        {
-          "name": "cancelling",
-          "frame": "brainfuck/exchanges/iexequities/runs/gateway/cancelling.frame",
-          "wrote": "brainfuck/exchanges/iexequities/runs/gateway/cancelling.wrote"
-        },
-        {
-          "name": "unadmitted",
-          "frame": "brainfuck/exchanges/iexequities/runs/gateway/unadmitted.frame",
-          "wrote": "brainfuck/exchanges/iexequities/runs/gateway/unadmitted.wrote"
-        },
-        {
-          "name": "day",
-          "frame": "brainfuck/exchanges/iexequities/runs/gateway/day.frame",
-          "wrote": "brainfuck/exchanges/iexequities/runs/gateway/day.wrote"
-        },
-        {
-          "name": "immediate",
-          "frame": "brainfuck/exchanges/iexequities/runs/gateway/immediate.frame",
-          "wrote": "brainfuck/exchanges/iexequities/runs/gateway/immediate.wrote"
-        }
-      ]
-    },
-    {
-      "language": "brainfuck",
-      "kind": "market",
-      "venue": "IexEquities",
-      "path": "brainfuck/exchanges/iexequities/IexEquities.Market.bf",
-      "reads": "Iex.IexEquities.BasicMatchingEngine.Ipc.v2026",
-      "writes": "Iex.IexEquities.BasicMatchingEngine.Ipc.v2026",
-      "runs": [
-        {
-          "name": "crossing",
-          "frame": "brainfuck/exchanges/iexequities/runs/market/crossing.frame",
-          "wrote": "brainfuck/exchanges/iexequities/runs/market/crossing.wrote"
-        },
-        {
-          "name": "cancelling",
-          "frame": "brainfuck/exchanges/iexequities/runs/market/cancelling.frame",
-          "wrote": "brainfuck/exchanges/iexequities/runs/market/cancelling.wrote"
-        },
-        {
-          "name": "sharing",
-          "frame": "brainfuck/exchanges/iexequities/runs/market/sharing.frame",
-          "wrote": "brainfuck/exchanges/iexequities/runs/market/sharing.wrote"
-        },
-        {
-          "name": "eliminating",
-          "frame": "brainfuck/exchanges/iexequities/runs/market/eliminating.frame",
-          "wrote": "brainfuck/exchanges/iexequities/runs/market/eliminating.wrote"
-        },
-        {
-          "name": "day",
-          "frame": "brainfuck/exchanges/iexequities/runs/market/day.frame",
-          "wrote": "brainfuck/exchanges/iexequities/runs/market/day.wrote"
-        },
-        {
-          "name": "replacing",
-          "frame": "brainfuck/exchanges/iexequities/runs/market/replacing.frame",
-          "wrote": "brainfuck/exchanges/iexequities/runs/market/replacing.wrote"
-        },
-        {
-          "name": "entered-crossing",
-          "frame": "brainfuck/exchanges/iexequities/runs/market/entered-crossing.frame",
-          "wrote": "brainfuck/exchanges/iexequities/runs/market/entered-crossing.wrote"
-        },
-        {
-          "name": "entered-cancelling",
-          "frame": "brainfuck/exchanges/iexequities/runs/market/entered-cancelling.frame",
-          "wrote": "brainfuck/exchanges/iexequities/runs/market/entered-cancelling.wrote"
-        },
-        {
-          "name": "entered-day",
-          "frame": "brainfuck/exchanges/iexequities/runs/market/entered-day.frame",
-          "wrote": "brainfuck/exchanges/iexequities/runs/market/entered-day.wrote"
-        },
-        {
-          "name": "entered-immediate",
-          "frame": "brainfuck/exchanges/iexequities/runs/market/entered-immediate.frame",
-          "wrote": "brainfuck/exchanges/iexequities/runs/market/entered-immediate.wrote"
         }
       ]
     },
@@ -913,6 +758,11 @@
           "name": "Sample.imbalanceindicatedmessage",
           "frame": "brainfuck/protocols/iex/iexequities/matchingengine/frames/matchingengine.v2026/Sample.imbalanceindicatedmessage.frame",
           "wrote": "brainfuck/protocols/iex/iexequities/matchingengine/frames/matchingengine.v2026/Sample.imbalanceindicatedmessage.wrote"
+        },
+        {
+          "name": "Sample.instrumentmessage",
+          "frame": "brainfuck/protocols/iex/iexequities/matchingengine/frames/matchingengine.v2026/Sample.instrumentmessage.frame",
+          "wrote": "brainfuck/protocols/iex/iexequities/matchingengine/frames/matchingengine.v2026/Sample.instrumentmessage.wrote"
         },
         {
           "name": "Sample.orderrestedmessage",
@@ -3641,6 +3491,11 @@
           "wrote": "emojicode/protocols/iex/iexequities/matchingengine/frames/matchingengine.v2026/Sample.imbalanceindicatedmessage.wrote"
         },
         {
+          "name": "Sample.instrumentmessage",
+          "frame": "emojicode/protocols/iex/iexequities/matchingengine/frames/matchingengine.v2026/Sample.instrumentmessage.frame",
+          "wrote": "emojicode/protocols/iex/iexequities/matchingengine/frames/matchingengine.v2026/Sample.instrumentmessage.wrote"
+        },
+        {
           "name": "Sample.orderrestedmessage",
           "frame": "emojicode/protocols/iex/iexequities/matchingengine/frames/matchingengine.v2026/Sample.orderrestedmessage.frame",
           "wrote": "emojicode/protocols/iex/iexequities/matchingengine/frames/matchingengine.v2026/Sample.orderrestedmessage.wrote"
@@ -5228,104 +5083,6 @@
     }
   ],
   "joins": [
-    {
-      "language": "brainfuck",
-      "venue": "IexEquities",
-      "run": "cancelling",
-      "wrote": "brainfuck/exchanges/iexequities/runs/gateway/cancelling.wrote",
-      "frame": "brainfuck/exchanges/iexequities/runs/market/entered-cancelling.frame"
-    },
-    {
-      "language": "brainfuck",
-      "venue": "IexEquities",
-      "run": "crossing",
-      "wrote": "brainfuck/exchanges/iexequities/runs/gateway/crossing.wrote",
-      "frame": "brainfuck/exchanges/iexequities/runs/market/entered-crossing.frame"
-    },
-    {
-      "language": "brainfuck",
-      "venue": "IexEquities",
-      "run": "day",
-      "wrote": "brainfuck/exchanges/iexequities/runs/gateway/day.wrote",
-      "frame": "brainfuck/exchanges/iexequities/runs/market/entered-day.frame"
-    },
-    {
-      "language": "brainfuck",
-      "venue": "IexEquities",
-      "run": "immediate",
-      "wrote": "brainfuck/exchanges/iexequities/runs/gateway/immediate.wrote",
-      "frame": "brainfuck/exchanges/iexequities/runs/market/entered-immediate.frame"
-    },
-    {
-      "language": "brainfuck",
-      "venue": "IexEquities",
-      "run": "cancelling",
-      "wrote": "brainfuck/exchanges/iexequities/runs/market/cancelling.wrote",
-      "frame": "brainfuck/exchanges/iexequities/runs/deepplus.feed/cancelling.frame"
-    },
-    {
-      "language": "brainfuck",
-      "venue": "IexEquities",
-      "run": "crossing",
-      "wrote": "brainfuck/exchanges/iexequities/runs/market/crossing.wrote",
-      "frame": "brainfuck/exchanges/iexequities/runs/deepplus.feed/crossing.frame"
-    },
-    {
-      "language": "brainfuck",
-      "venue": "IexEquities",
-      "run": "day",
-      "wrote": "brainfuck/exchanges/iexequities/runs/market/day.wrote",
-      "frame": "brainfuck/exchanges/iexequities/runs/deepplus.feed/day.frame"
-    },
-    {
-      "language": "brainfuck",
-      "venue": "IexEquities",
-      "run": "eliminating",
-      "wrote": "brainfuck/exchanges/iexequities/runs/market/eliminating.wrote",
-      "frame": "brainfuck/exchanges/iexequities/runs/deepplus.feed/eliminating.frame"
-    },
-    {
-      "language": "brainfuck",
-      "venue": "IexEquities",
-      "run": "entered-cancelling",
-      "wrote": "brainfuck/exchanges/iexequities/runs/market/entered-cancelling.wrote",
-      "frame": "brainfuck/exchanges/iexequities/runs/deepplus.feed/entered-cancelling.frame"
-    },
-    {
-      "language": "brainfuck",
-      "venue": "IexEquities",
-      "run": "entered-crossing",
-      "wrote": "brainfuck/exchanges/iexequities/runs/market/entered-crossing.wrote",
-      "frame": "brainfuck/exchanges/iexequities/runs/deepplus.feed/entered-crossing.frame"
-    },
-    {
-      "language": "brainfuck",
-      "venue": "IexEquities",
-      "run": "entered-day",
-      "wrote": "brainfuck/exchanges/iexequities/runs/market/entered-day.wrote",
-      "frame": "brainfuck/exchanges/iexequities/runs/deepplus.feed/entered-day.frame"
-    },
-    {
-      "language": "brainfuck",
-      "venue": "IexEquities",
-      "run": "entered-immediate",
-      "wrote": "brainfuck/exchanges/iexequities/runs/market/entered-immediate.wrote",
-      "frame": "brainfuck/exchanges/iexequities/runs/deepplus.feed/entered-immediate.frame"
-    },
-    {
-      "language": "brainfuck",
-      "venue": "IexEquities",
-      "run": "replacing",
-      "wrote": "brainfuck/exchanges/iexequities/runs/market/replacing.wrote",
-      "frame": "brainfuck/exchanges/iexequities/runs/deepplus.feed/replacing.frame"
-    },
-    {
-      "language": "brainfuck",
-      "venue": "IexEquities",
-      "run": "sharing",
-      "wrote": "brainfuck/exchanges/iexequities/runs/market/sharing.wrote",
-      "frame": "brainfuck/exchanges/iexequities/runs/deepplus.feed/sharing.frame"
-    },
     {
       "language": "brainfuck",
       "venue": "NseFo",

@@ -242,7 +242,7 @@ Under `runs/`, in a folder named for each program, is a `.frame` per run, holdin
 | `NsmEquities.Gateway.emojic` | 2,103 | 45 | ➡️ 518 🖍 512 ➕ 189 ❗️ 186 ⭕ 93 |
 | `NsmEquities.Market.emojic` | 10,780 | 45 | ➡️ 2,907 🖍 2,892 ❗️ 987 ➕ 931 ⭕ 799 |
 | `NsmEquities.Responder.emojic` | 7,547 | 47 | ➡️ 1,618 🖍 1,610 ❗️ 1,207 ➕ 699 🐻 522 |
-| `NsmEquities.TotalView.Feed.emojic` | 8,257 | 45 | ➡️ 1,839 🖍 1,833 ❗️ 1,276 ➕ 775 🐻 520 |
+| `NsmEquities.TotalView.Feed.emojic` | 8,221 | 45 | ➡️ 1,839 🖍 1,833 ❗️ 1,264 ➕ 763 🐻 520 |
 
 ## Running
 

@@ -100,30 +100,30 @@ The runs cover an order crossing one level and resting the remainder, **an order
 
 ## What the programs are made of
 
-Every emoji of the 43 programs here, 276,894 of them and 49 different, counted off the files as they are published, most used first. Where the generator writes one under a name of its own, the name is given; the rest are written only as part of something longer, or only in the header a program opens with.
+Every emoji of the 43 programs here, 277,047 of them and 49 different, counted off the files as they are published, most used first. Where the generator writes one under a name of its own, the name is given; the rest are written only as part of something longer, or only in the header a program opens with.
 
 | Emoji | The generator's name for it | Count | Share |
 | --- | --- | ---: | ---: |
-| ➡️ | Into | 68,498 | 24.7% |
-| 🖍 | Over | 68,170 | 24.6% |
-| ➕ | Joins | 37,978 | 13.7% |
-| ❗️ | Call | 26,505 | 9.6% |
-| 🔤 | Quote | 15,368 | 5.6% |
-| 🔪 | Slice | 13,111 | 4.7% |
-| 💭 | Note | 9,207 | 3.3% |
+| ➡️ | Into | 68,546 | 24.7% |
+| 🖍 | Over | 68,218 | 24.6% |
+| ➕ | Joins | 37,998 | 13.7% |
+| ❗️ | Call | 26,509 | 9.6% |
+| 🔤 | Quote | 15,384 | 5.6% |
+| 🔪 | Slice | 13,107 | 4.7% |
+| 💭 | Note | 9,215 | 3.3% |
 | ⭕ | And | 7,838 | 2.8% |
-| 📇 | Data, Reads | 7,749 | 2.8% |
+| 📇 | Data, Reads | 7,757 | 2.8% |
 | 👉 | Shifted | 3,880 | 1.4% |
 | 🐽 | At | 2,320 | 0.8% |
 | 🔢 | Integer | 2,020 | 0.7% |
-| 🍇 | Opens | 1,995 | 0.7% |
-| 🍉 | Closes | 1,995 | 0.7% |
+| 🍇 | Opens | 1,996 | 0.7% |
+| 🍉 | Closes | 1,996 | 0.7% |
 | ✖ | Scales | 1,990 | 0.7% |
-| ↪️ | If | 1,561 | 0.6% |
-| 🙌 | Same | 1,209 | 0.4% |
+| ↪️ | If | 1,562 | 0.6% |
+| 🙌 | Same | 1,210 | 0.4% |
 | 🆕 | Creates | 1,138 | 0.4% |
 | 🐻 | Adds | 1,088 | 0.4% |
-| 🙅 | Else | 720 | 0.3% |
+| 🙅 | Else | 721 | 0.3% |
 | ▶️ | Above | 443 | 0.2% |
 | ➖ | Takes | 276 | 0.1% |
 | 🔁 | Repeat | 153 | 0.1% |
@@ -182,17 +182,17 @@ Updates are greatly appreciated; however, this entire repository is source gener
 
 | Kind | Programs | Runs |
 | --- | ---: | ---: |
-| decoder | 29 | 334 |
+| decoder | 29 | 335 |
 | session | 3 | 38 |
 | gateway | 3 | 20 |
 | market | 3 | 38 |
 | responder | 2 | 13 |
 | feed | 3 | 38 |
-| All | 43 | 481 |
+| All | 43 | 482 |
 
 | Protocol decoders | Characters in them | Reading every field the model states | Frames | Recorded from the wire |
 | --- | --- | --- | --- | --- |
-| 29 | 1,914,270 | 29 of 29 | 334 | 50 |
+| 29 | 1,916,055 | 29 of 29 | 335 | 50 |
 
 ## Open Markets Initiative
 
