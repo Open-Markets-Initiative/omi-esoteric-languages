@@ -182,43 +182,11 @@ One run per transition of the chart, named for the state it rests in and the pac
 | `SignedOn.SessionLogout` | 1 |
 | `SignedOn.SessionHeartbeat` | 1 |
 
-`NseFo.MtbtRecovery.bf` runs the chart `Nse.Mtbt.Recovery` over `Nse.NseFo.Recovery.Tbt.v7.1`: it reads the other end's packets from standard input, holds a state, and writes the answers the chart says to write.
-
-What was settled when the program was written rather than asked while it ran:
-
-- Asking: Handler.Request.Accepted is taken as the chart writes it, so the program never asks
-
-Transitions of the chart no program with one input and one output can run, because a Request, a Handler or an Ask has nowhere to put a question and nobody to ask it of:
-
-- Timer.Request answers something that is not bytes, so no program with one input and one output can reach it
-- Request.Message answers something that is not bytes, so no program with one input and one output can reach it
-- Request.End answers something that is not bytes, so no program with one input and one output can reach it
-- Receive.Request names no single packet of the arriving end, so nothing can wait for it
-- entering Waiting: Send Timer.Request after State:RequestInterval goes somewhere that is not the wire
-
-No run is published for it. the chart states no transition a program can run
-
-`NseFo.MtbtSnapshot.bf` runs the chart `Nse.Mtbt.Snapshot` over `Nse.NseFo.Snapshot.Tbt.v7.1`: it reads the other end's packets from standard input, holds a state, and writes the answers the chart says to write.
-
-What was settled when the program was written rather than asked while it ran:
-
-- Asking: Handler.Request.Accepted is taken as the chart writes it, so the program never asks
-
-Transitions of the chart no program with one input and one output can run, because a Request, a Handler or an Ask has nowhere to put a question and nobody to ask it of:
-
-- Request.Message answers something that is not bytes, so no program with one input and one output can reach it
-- Request.End answers something that is not bytes, so no program with one input and one output can reach it
-- Receive.Request names no single packet of the arriving end, so nothing can wait for it
-
-No run is published for it. the chart states no transition a program can run
-
 ## Files
 
 | Program | What it is | Runs published |
 | --- | --- | ---: |
 | `NseFo.Nnf.bf` | the venue's handshake | 3 |
-| `NseFo.MtbtRecovery.bf` | the venue's handshake | 0 |
-| `NseFo.MtbtSnapshot.bf` | the venue's handshake | 0 |
 | `NseFo.Gateway.bf` | the venue's order entry, under its session chart | 5 |
 | `NseFo.Market.bf` | the venue's book and the matching over it | 10 |
 | `NseFo.Mtbt.Feed.bf` | the venue's Mtbt feed | 10 |
@@ -230,8 +198,6 @@ Under `runs/`, in a folder named for each program, is a `.frame` per run, holdin
 | Program | `+` | `-` | `<` | `>` | `[` | `]` | `.` | `,` | All |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | `NseFo.Nnf.bf` | 2,696 | 1,158 | 2,933 | 2,946 | 718 | 718 | 283 | 99 | 11,551 |
-| `NseFo.MtbtRecovery.bf` | 660 | 311 | 1,070 | 1,078 | 345 | 345 | 0 | 17 | 3,826 |
-| `NseFo.MtbtSnapshot.bf` | 5,820 | 455 | 1,746 | 1,758 | 497 | 497 | 0 | 53 | 10,826 |
 | `NseFo.Gateway.bf` | 18,190 | 31,421 | 625,001 | 625,049 | 34,714 | 34,714 | 83 | 641 | 1,369,813 |
 | `NseFo.Market.bf` | 559,504 | 161,885 | 18,749,316 | 18,750,216 | 186,606 | 186,606 | 521 | 153 | 38,594,807 |
 | `NseFo.Responder.bf` | 30,877 | 42,742 | 3,057,658 | 3,057,728 | 46,659 | 46,659 | 1,540 | 538 | 6,284,401 |

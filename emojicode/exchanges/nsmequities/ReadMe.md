@@ -50,7 +50,7 @@ What was settled when the program was written rather than asked while it ran:
 - timestamp is when the sequencer took the message, and a program reading one file and writing another has no clock and is given no time by the request, so it is written as 09:30 on 2 January 2026, 5:00 behind UTC, the venue's open on a day chosen for its published runs rather than read from anything
 - sequence is a message's place in the order the engine is sent them, which the venue's sequencer states; with one gateway and nothing between it and the engine, this counts them itself, from one
 - the session is SoupBin Tcp: a connection opens in NotLoggedIn, and a request is admitted only while it rests in LoggedIn, which is where the chart receives the other end's own data. A login moves the connection as the chart says an accepted one does; whether to accept it is the session program's to say and was settled there
-- an order is held to 4 rules as it arrives, in the order the venue's transforms write them, and one failing any is not numbered and not sent to the engine: quantity from 1 to 999999; price from 0 to 1999999900; timeinforce one of '0', '3'; side one of 'B', 'S', 'T', 'E'
+- an order is held to 5 rules as it arrives, in the order the venue's transforms write them, and one failing any is not numbered and not sent to the engine: quantity from 1 to 999999; price from 0 to 1999999900; timeinforce one of '0', '3'; side one of 'B', 'S', 'T', 'E'; symbol one of 'ZVZZT'
 
 What the venue declares of its order entry that this program does not run, and why:
 
@@ -58,7 +58,6 @@ What the venue declares of its order entry that this program does not run, and w
 - the 9 responses it declares: each answers a client from an event of the engine and what the gateway remembers of the order, and a program reading one stream and writing one has the client's requests to read and the engine to write to, and neither the engine's events nor the client the other way round
 - ouch_rejected_replace_quantity: it is a rule about replace_order_message, which is not the request an order is entered by
 - ouch_rejected_replace_time_in_force: it is a rule about replace_order_message, which is not the request an order is entered by
-- ouch_rejected_symbol: it holds the field to a security the venue lists, and the venue declares no one security
 
 Each run is a client's packets and what the gateway should write for them. A run nobody logged in for is published with nothing to write, because declining is half of what a gate does:
 
@@ -122,7 +121,6 @@ What the venue declares of its answers that this program does not write, and why
 - ouch_eliminated_market: it is conditioned on price=2147483647, and this writes every answer its event is declared for
 - ouch_rejected_replace_quantity: the gateway beside this does not turn a request away by it, for the reason its own notes give
 - ouch_rejected_replace_time_in_force: the gateway beside this does not turn a request away by it, for the reason its own notes give
-- ouch_rejected_symbol: the gateway beside this does not turn a request away by it, for the reason its own notes give
 
 Each run is the gateway's run of the same name and what the market should write for it, joined, and the answers this should write. Each was held to the C# parser reading the answers back through the order entry's own model before it was published:
 
@@ -239,9 +237,9 @@ Under `runs/`, in a folder named for each program, is a `.frame` per run, holdin
 | Program | Emoji | Different | Most used |
 | --- | ---: | ---: | --- |
 | `NsmEquities.SoupBin.emojic` | 446 | 42 | ➡️ 90 🖍 82 💭 41 ❗️ 33 ➕ 23 |
-| `NsmEquities.Gateway.emojic` | 2,103 | 45 | ➡️ 518 🖍 512 ➕ 189 ❗️ 186 ⭕ 93 |
+| `NsmEquities.Gateway.emojic` | 2,272 | 45 | ➡️ 563 🖍 557 ➕ 206 ❗️ 202 ⭕ 101 |
 | `NsmEquities.Market.emojic` | 10,780 | 45 | ➡️ 2,907 🖍 2,892 ❗️ 987 ➕ 931 ⭕ 799 |
-| `NsmEquities.Responder.emojic` | 7,547 | 47 | ➡️ 1,618 🖍 1,610 ❗️ 1,207 ➕ 699 🐻 522 |
+| `NsmEquities.Responder.emojic` | 7,936 | 47 | ➡️ 1,705 🖍 1,697 ❗️ 1,256 ➕ 751 🐻 522 |
 | `NsmEquities.TotalView.Feed.emojic` | 8,221 | 45 | ➡️ 1,839 🖍 1,833 ❗️ 1,264 ➕ 763 🐻 520 |
 
 ## Running

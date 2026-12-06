@@ -870,7 +870,7 @@
               🍉
             🍉
             ↪️ fixorder ▶️ 0 🍇
-              wrote ➕ 📇 🔤🔤❗️ ➕ 🔪 table 25 1❗️ ➕ 🔪 table 0 1❗️ ➡️ 🖍 wrote
+              wrote ➕ 📇 🔤🔤❗️ ➕ 🔪 table 33 1❗️ ➕ 🔪 table 0 1❗️ ➡️ 🖍 wrote
               wrote ➕ 📇 🔤C🔤❗️ ➡️ 🖍 wrote
               wrote ➕ 📇 🔤🔤❗️ ➕ 🔪 table 0 1❗️ ➕ 🔪 table 16 1❗️ ➕ 🔪 table 190 1❗️ ➕ 🔪 table 65 1❗️ ➕ 🔪 table 96 1❗️ ➕ 🔪 table 240 1❗️ ➕ 🔪 table 134 1❗️ ➕ 🔪 table 24 1❗️ ➡️ 🖍 wrote
               fixsent ➡️ 🖍 taken
@@ -923,6 +923,60 @@
               taken 👉 56 ➡️ 🖍 code
               code ⭕ 255 ➡️ 🖍 code
               wrote ➕ 🔪 table code 1❗️ ➡️ 🖍 wrote
+              💭 symbol, from tag 55
+              ↪️ fixat55 ▶️ -1 🍇
+                ↪️ 0 ◀️ fixsize55 🍇
+                  wrote ➕ 🔪 frame fixat55 ➕ 0 1❗️ ➡️ 🖍 wrote
+                🍉
+                🙅 🍇
+                  wrote ➕ 📇 🔤 🔤❗️ ➡️ 🖍 wrote
+                🍉
+                ↪️ 1 ◀️ fixsize55 🍇
+                  wrote ➕ 🔪 frame fixat55 ➕ 1 1❗️ ➡️ 🖍 wrote
+                🍉
+                🙅 🍇
+                  wrote ➕ 📇 🔤 🔤❗️ ➡️ 🖍 wrote
+                🍉
+                ↪️ 2 ◀️ fixsize55 🍇
+                  wrote ➕ 🔪 frame fixat55 ➕ 2 1❗️ ➡️ 🖍 wrote
+                🍉
+                🙅 🍇
+                  wrote ➕ 📇 🔤 🔤❗️ ➡️ 🖍 wrote
+                🍉
+                ↪️ 3 ◀️ fixsize55 🍇
+                  wrote ➕ 🔪 frame fixat55 ➕ 3 1❗️ ➡️ 🖍 wrote
+                🍉
+                🙅 🍇
+                  wrote ➕ 📇 🔤 🔤❗️ ➡️ 🖍 wrote
+                🍉
+                ↪️ 4 ◀️ fixsize55 🍇
+                  wrote ➕ 🔪 frame fixat55 ➕ 4 1❗️ ➡️ 🖍 wrote
+                🍉
+                🙅 🍇
+                  wrote ➕ 📇 🔤 🔤❗️ ➡️ 🖍 wrote
+                🍉
+                ↪️ 5 ◀️ fixsize55 🍇
+                  wrote ➕ 🔪 frame fixat55 ➕ 5 1❗️ ➡️ 🖍 wrote
+                🍉
+                🙅 🍇
+                  wrote ➕ 📇 🔤 🔤❗️ ➡️ 🖍 wrote
+                🍉
+                ↪️ 6 ◀️ fixsize55 🍇
+                  wrote ➕ 🔪 frame fixat55 ➕ 6 1❗️ ➡️ 🖍 wrote
+                🍉
+                🙅 🍇
+                  wrote ➕ 📇 🔤 🔤❗️ ➡️ 🖍 wrote
+                🍉
+                ↪️ 7 ◀️ fixsize55 🍇
+                  wrote ➕ 🔪 frame fixat55 ➕ 7 1❗️ ➡️ 🖍 wrote
+                🍉
+                🙅 🍇
+                  wrote ➕ 📇 🔤 🔤❗️ ➡️ 🖍 wrote
+                🍉
+              🍉
+              🙅 🍇
+                wrote ➕ 📇 🔤        🔤❗️ ➡️ 🖍 wrote
+              🍉
               fixsent ➕ 1 ➡️ 🖍 fixsent
             🍉
           🍉

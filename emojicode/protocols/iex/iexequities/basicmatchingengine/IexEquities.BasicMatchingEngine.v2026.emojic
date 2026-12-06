@@ -164,6 +164,14 @@
     wrote ➕ newline ➡️ 🖍 wrote
     position ➕ 8 ➡️ 🖍 position
 
+    💭 symbol, 8 bytes
+    📇 🔤symbol=🔤❗️ ➡️ 🖍 named
+    wrote ➕ named ➡️ 🖍 wrote
+    🔪 frame position 8❗️ ➡️ 🖍 held
+    wrote ➕ held ➡️ 🖍 wrote
+    wrote ➕ newline ➡️ 🖍 wrote
+    position ➕ 8 ➡️ 🖍 position
+
   🍉
   🙅↪️ value1 🙌 82 🍇
     💭 timestamp, 8 bytes
@@ -318,6 +326,14 @@
 
     💭 orderid, 8 bytes
     📇 🔤orderid=🔤❗️ ➡️ 🖍 named
+    wrote ➕ named ➡️ 🖍 wrote
+    🔪 frame position 8❗️ ➡️ 🖍 held
+    wrote ➕ held ➡️ 🖍 wrote
+    wrote ➕ newline ➡️ 🖍 wrote
+    position ➕ 8 ➡️ 🖍 position
+
+    💭 symbol, 8 bytes
+    📇 🔤symbol=🔤❗️ ➡️ 🖍 named
     wrote ➕ named ➡️ 🖍 wrote
     🔪 frame position 8❗️ ➡️ 🖍 held
     wrote ➕ held ➡️ 🖍 wrote

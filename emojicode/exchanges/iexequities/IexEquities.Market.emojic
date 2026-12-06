@@ -73,7 +73,7 @@
   💭 the day starts in Continuous
   0 ➡️ phase
   0 ➡️ 🖍🆕 execution
-  📇 🔤        🔤❗️ ➡️ 🖍🆕 symbol
+  📇 🔤ZIEXT   🔤❗️ ➡️ 🖍🆕 symbol
 
   💭 one message at a time, as far as the frame reaches
   🔁 📏 frame❓ ➖ position ▶️🙌 3 🍇
@@ -289,7 +289,7 @@
       ↪️ phase 🙌 0 🍇
         💭 Continuous: Book.Cross
         💭 orderacceptedmessage
-        17 ➡️ 🖍 taken
+        25 ➡️ 🖍 taken
         taken ➡️ 🖍 code
         code ⭕ 255 ➡️ 🖍 code
         wrote ➕ 🔪 table code 1❗️ ➡️ 🖍 wrote
@@ -350,6 +350,7 @@
         taken 👉 56 ➡️ 🖍 code
         code ⭕ 255 ➡️ 🖍 code
         wrote ➕ 🔪 table code 1❗️ ➡️ 🖍 wrote
+        wrote ➕ symbol ➡️ 🖍 wrote
 
         1 ➡️ 🖍 going
         🔁 going ▶️ 0 🍇

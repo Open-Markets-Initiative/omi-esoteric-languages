@@ -63,9 +63,9 @@ Each run is a client's packets and what the gateway should write for them. A run
 | Run | Requests | Bytes written |
 | --- | ---: | ---: |
 | `IexEquities.Gateway.crossing` | 3 | 150 |
-| `IexEquities.Gateway.cancelling` | 3 | 127 |
+| `IexEquities.Gateway.cancelling` | 3 | 135 |
 | `IexEquities.Gateway.unadmitted` | 3 | 0 |
-| `IexEquities.Gateway.day` | 8 | 377 |
+| `IexEquities.Gateway.day` | 8 | 385 |
 | `IexEquities.Gateway.immediate` | 3 | 150 |
 
 ## Market
@@ -97,7 +97,7 @@ Each run below is published as a `.frame` of the orders put to it and a `.wrote`
 
 ## Feeds
 
-`IexEquities.DeepPlus.Feed.emojic` reads the venue's own events and writes each one the venue's transforms name as a packet of `Iex.IexEquities.DeepPlus.IexTp.v1.05`, one message to a packet. It writes 9 of the 11 events the venue declares for this feed.
+`IexEquities.DeepPlus.Feed.emojic` reads the venue's own events and writes each one the venue's transforms name as a packet of `Iex.IexEquities.DeepPlus.IexTp.v1.05`, one message to a packet. It writes 6 of the 14 events the venue declares for this feed.
 
 What was settled when the program was written rather than asked while it ran:
 
@@ -107,7 +107,13 @@ What was settled when the program was written rather than asked while it ran:
 Events the venue declares for it that the program does not write, and why:
 
 - deepplus_security_directory: it publishes a message for each Instrument, which a start of day does and an event read off a stream does not
+- deepplus_short_sale_price_test_spin: it publishes a message for each Instrument, which a start of day does and an event read off a stream does not
+- deepplus_operational_halt_spin: it publishes a message for each Instrument, which a start of day does and an event read off a stream does not
 - deepplus_trading_status: it publishes a message for each Instrument, which a start of day does and an event read off a stream does not
+- deepplus_retail_liquidity_spin: it publishes a message for each Instrument, which a start of day does and an event read off a stream does not
+- deepplus_replaced_traded: fields.reserved_1 is set to ' ', which is not something packet.messages.message.messagedata.orderdeletemessage.reserved1 can be written as
+- deepplus_order_delete: fields.reserved_1 is set to ' ', which is not something packet.messages.message.messagedata.orderdeletemessage.reserved1 can be written as
+- deepplus_replaced_delete: fields.reserved_1 is set to ' ', which is not something packet.messages.message.messagedata.orderdeletemessage.reserved1 can be written as
 
 Each run is what the market should write for the run of the same name, and the packets this should write for it:
 
@@ -116,13 +122,13 @@ Each run is what the market should write for the run of the same name, and the p
 | `IexEquities.DeepPlus.Feed.crossing` | 4 |
 | `IexEquities.DeepPlus.Feed.sweeping` | 5 |
 | `IexEquities.DeepPlus.Feed.selling` | 2 |
-| `IexEquities.DeepPlus.Feed.cancelling` | 3 |
-| `IexEquities.DeepPlus.Feed.day` | 10 |
-| `IexEquities.DeepPlus.Feed.replacing` | 10 |
+| `IexEquities.DeepPlus.Feed.cancelling` | 2 |
+| `IexEquities.DeepPlus.Feed.day` | 9 |
+| `IexEquities.DeepPlus.Feed.replacing` | 8 |
 | `IexEquities.DeepPlus.Feed.eliminating` | 3 |
 | `IexEquities.DeepPlus.Feed.entered-crossing` | 4 |
-| `IexEquities.DeepPlus.Feed.entered-cancelling` | 3 |
-| `IexEquities.DeepPlus.Feed.entered-day` | 10 |
+| `IexEquities.DeepPlus.Feed.entered-cancelling` | 2 |
+| `IexEquities.DeepPlus.Feed.entered-day` | 9 |
 | `IexEquities.DeepPlus.Feed.entered-immediate` | 3 |
 
 ## Session
@@ -203,9 +209,9 @@ Under `runs/`, in a folder named for each program, is a `.frame` per run, holdin
 | Program | Emoji | Different | Most used |
 | --- | ---: | ---: | --- |
 | `IexEquities.Fix.emojic` | 9,299 | 44 | ➕ 1,611 ❗️ 1,581 🔪 1,175 ➡️ 1,070 🖍 1,063 |
-| `IexEquities.Gateway.emojic` | 2,815 | 46 | ➡️ 560 🖍 553 ❗️ 230 ➕ 208 🍇 177 |
-| `IexEquities.Market.emojic` | 9,898 | 45 | ➡️ 2,679 🖍 2,664 ❗️ 915 ➕ 860 ⭕ 727 |
-| `IexEquities.DeepPlus.Feed.emojic` | 10,704 | 42 | ➡️ 2,734 🖍 2,728 ➕ 1,222 ❗️ 1,168 ⭕ 639 |
+| `IexEquities.Gateway.emojic` | 2,990 | 46 | ➡️ 577 🖍 570 ❗️ 247 ➕ 233 🍇 195 |
+| `IexEquities.Market.emojic` | 9,901 | 45 | ➡️ 2,680 🖍 2,665 ❗️ 915 ➕ 861 ⭕ 727 |
+| `IexEquities.DeepPlus.Feed.emojic` | 7,377 | 42 | ➡️ 1,888 🖍 1,882 ➕ 830 ❗️ 796 ⭕ 438 |
 
 ## Running
 

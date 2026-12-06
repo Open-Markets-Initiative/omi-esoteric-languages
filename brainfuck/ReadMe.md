@@ -27,7 +27,7 @@ python3 demo.py NsmEquities
 A market can be driven rather than replayed. `run.py` builds that venue's own order stream out of steps said in words, runs the market on it, and reads back what the market published field by field:
 
 ```
-python3 run.py brainfuck/exchanges/nsefo/NseFo.Market.bf to Continuous , buy 1 7@9995 , sell 2 4@9995
+python3 run.py brainfuck/exchanges/iexequities/IexEquities.Market.bf to Continuous , buy 1 7@9995 , sell 2 4@9995
 ```
 **Or run one without installing anything.** This repository's own build workflow takes a market and a run of orders when it is dispatched by hand, so the Actions tab will run an engine and print what it published — no clone and no Python. What a person types reaches the script through the environment and quoted, so a dispatch states a run of orders and cannot state a command.
 
@@ -40,7 +40,7 @@ bf brainfuck/dialect.bf < /dev/null
 ```
 That program takes no input and prints one line per claim, saying of each whether this interpreter kept it. All four should say `ok`. One that says `no`, or a line that stops partway through, names what your interpreter does differently — and the claims are listed in the order the programs here lean on them, which was measured rather than guessed.
 
-The one byte wrap is the one that matters most: of 381 frames published here, only 21 still read the same under cells of 32 bits. The spent read matters to the markets alone and matters absolutely — a market reads to the end of its input and stops on a length of nothing, so under either of the other two conventions every market run never stops at all. The tape's length matters least: leaving aside the dialect's own program, which walks to the last cell to ask whether it is there, the highest cell anything here touches is 6,102, so classic Brainfuck's 30,000 would do 4 times over, and the room is asked for because a book over a real price band would want it rather than because anything here does.
+The one byte wrap is the one that matters most: of 441 frames published here, only 16 still read the same under cells of 32 bits. The spent read matters to the markets alone and matters absolutely — a market reads to the end of its input and stops on a length of nothing, so under either of the other two conventions every market run never stops at all. The tape's length matters least: leaving aside the dialect's own program, which walks to the last cell to ask whether it is there, the highest cell anything here touches is 6,102, so classic Brainfuck's 30,000 would do 4 times over, and the room is asked for because a book over a real price band would want it rather than because anything here does.
 
 ## Layout
 
@@ -93,19 +93,19 @@ What it does **not** cost is the size of the number. The amount added costs the 
 
 ## What the programs are made of
 
-Every instruction of the 39 programs here, counted off the files as they are published, by kind of program. A note in a program is not an instruction and is not counted.
+Every instruction of the 34 programs here, counted off the files as they are published, by kind of program. A note in a program is not an instruction and is not counted.
 
 | Instruction | decoder | dialect | session | gateway | market | responder | feed | All | Share |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| `+` | 735,161 | 3,373 | 170,987 | 18,190 | 559,504 | 30,877 | 46,074 | 1,564,166 | 1.8% |
-| `-` | 435,529 | 2,941 | 164,734 | 31,421 | 161,885 | 42,742 | 39,521 | 878,773 | 1.0% |
-| `<` | 15,170,063 | 65,622 | 2,369,707 | 625,001 | 18,749,316 | 3,057,658 | 543,315 | 40,580,682 | 47.8% |
-| `>` | 15,170,747 | 65,628 | 2,369,769 | 625,049 | 18,750,216 | 3,057,728 | 543,745 | 40,582,882 | 47.8% |
-| `[` | 109,018 | 67 | 170,596 | 34,714 | 186,606 | 46,659 | 30,518 | 578,178 | 0.7% |
-| `]` | 109,018 | 67 | 170,596 | 34,714 | 186,606 | 46,659 | 30,518 | 578,178 | 0.7% |
-| `.` | 65,940 | 164 | 2,531 | 83 | 521 | 1,540 | 273 | 71,052 | 0.1% |
-| `,` | 18,974 | 1 | 330 | 641 | 153 | 538 | 221 | 20,858 | 0.0% |
-| All | 31,814,450 | 137,863 | 5,419,250 | 1,369,813 | 38,594,807 | 6,284,401 | 1,234,185 | 84,854,769 | 100.0% |
+| `+` | 662,060 | 3,373 | 164,507 | 71,095 | 1,680,074 | 230,857 | 235,478 | 3,047,444 | 1.8% |
+| `-` | 392,376 | 2,941 | 163,968 | 84,441 | 487,036 | 96,142 | 75,498 | 1,302,402 | 0.8% |
+| `<` | 14,642,975 | 65,622 | 2,366,891 | 2,224,258 | 56,471,982 | 6,290,044 | 1,153,473 | 83,215,245 | 48.1% |
+| `>` | 14,643,553 | 65,628 | 2,366,933 | 2,224,374 | 56,474,691 | 6,290,207 | 1,154,321 | 83,219,707 | 48.1% |
+| `[` | 99,819 | 67 | 169,754 | 90,942 | 559,934 | 106,765 | 71,607 | 1,098,888 | 0.6% |
+| `]` | 99,819 | 67 | 169,754 | 90,942 | 559,934 | 106,765 | 71,607 | 1,098,888 | 0.6% |
+| `.` | 59,224 | 164 | 2,531 | 297 | 1,477 | 1,878 | 1,074 | 66,645 | 0.0% |
+| `,` | 17,304 | 1 | 260 | 822 | 485 | 708 | 600 | 20,180 | 0.0% |
+| All | 30,617,130 | 137,863 | 5,404,598 | 4,787,171 | 116,235,613 | 13,123,366 | 2,763,658 | 173,069,399 | 100.0% |
 
 ## Development
 
@@ -113,25 +113,25 @@ Updates are greatly appreciated; however, this entire repository is source gener
 
 | Kind | Programs | Runs |
 | --- | ---: | ---: |
-| decoder | 29 | 323 |
+| decoder | 19 | 290 |
 | dialect | 1 | 1 |
-| session | 5 | 37 |
-| gateway | 1 | 5 |
-| market | 1 | 10 |
-| responder | 1 | 4 |
-| feed | 1 | 10 |
-| All | 39 | 390 |
+| session | 3 | 37 |
+| gateway | 3 | 16 |
+| market | 3 | 31 |
+| responder | 2 | 9 |
+| feed | 3 | 31 |
+| All | 34 | 415 |
 
 
-- Protocol decoders: 29
-- Instructions in the decoders: 31,814,450
-- Reading every field the model states: 28 of 29
-- Published with a frame they are held to: 28 of 29
-- Frames, of which recorded from the wire: 323, 40
-- Sessions, of which proven on a run: 5, 3
+- Protocol decoders: 19
+- Instructions in the decoders: 30,617,130
+- Reading every field the model states: 19 of 19
+- Published with a frame they are held to: 19 of 19
+- Frames, of which recorded from the wire: 290, 40
+- Sessions, of which proven on a run: 3, 3
 - Runs, and the packets they were answered with: 37, 58
-- Markets, of which proven on a run: 1, 1
-- Orders put to them, the trades those made and the orders refused: 44, 17, 2
+- Markets, of which proven on a run: 3, 3
+- Orders put to them, the trades those made and the orders refused: 133, 51, 6
 
 ## Testing
 

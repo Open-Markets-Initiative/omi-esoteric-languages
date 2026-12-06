@@ -802,6 +802,60 @@
               4 ➡️ 🖍 refused
             🍉
           🍉
+          💭 ouch_rejected_symbol: symbol one of 'ZVZZT'
+          ↪️ refused 🙌 0 🍇
+            position ➕ 13 ➡️ 🖍 began
+            💭 its value, a byte at a time, each masked because a byte here is signed
+            0 ➡️ 🖍 probe
+            began ➕ 0 ➡️ 🖍 cursor
+            🔢 🐽 frame cursor❗️❗️ ➡️ 🖍 raw
+            raw ⭕ 255 ➡️ 🖍 digit
+            probe ✖ 256 ➡️ 🖍 probe
+            probe ➕ digit ➡️ 🖍 probe
+            began ➕ 1 ➡️ 🖍 cursor
+            🔢 🐽 frame cursor❗️❗️ ➡️ 🖍 raw
+            raw ⭕ 255 ➡️ 🖍 digit
+            probe ✖ 256 ➡️ 🖍 probe
+            probe ➕ digit ➡️ 🖍 probe
+            began ➕ 2 ➡️ 🖍 cursor
+            🔢 🐽 frame cursor❗️❗️ ➡️ 🖍 raw
+            raw ⭕ 255 ➡️ 🖍 digit
+            probe ✖ 256 ➡️ 🖍 probe
+            probe ➕ digit ➡️ 🖍 probe
+            began ➕ 3 ➡️ 🖍 cursor
+            🔢 🐽 frame cursor❗️❗️ ➡️ 🖍 raw
+            raw ⭕ 255 ➡️ 🖍 digit
+            probe ✖ 256 ➡️ 🖍 probe
+            probe ➕ digit ➡️ 🖍 probe
+            began ➕ 4 ➡️ 🖍 cursor
+            🔢 🐽 frame cursor❗️❗️ ➡️ 🖍 raw
+            raw ⭕ 255 ➡️ 🖍 digit
+            probe ✖ 256 ➡️ 🖍 probe
+            probe ➕ digit ➡️ 🖍 probe
+            began ➕ 5 ➡️ 🖍 cursor
+            🔢 🐽 frame cursor❗️❗️ ➡️ 🖍 raw
+            raw ⭕ 255 ➡️ 🖍 digit
+            probe ✖ 256 ➡️ 🖍 probe
+            probe ➕ digit ➡️ 🖍 probe
+            began ➕ 6 ➡️ 🖍 cursor
+            🔢 🐽 frame cursor❗️❗️ ➡️ 🖍 raw
+            raw ⭕ 255 ➡️ 🖍 digit
+            probe ✖ 256 ➡️ 🖍 probe
+            probe ➕ digit ➡️ 🖍 probe
+            began ➕ 7 ➡️ 🖍 cursor
+            🔢 🐽 frame cursor❗️❗️ ➡️ 🖍 raw
+            raw ⭕ 255 ➡️ 🖍 digit
+            probe ✖ 256 ➡️ 🖍 probe
+            probe ➕ digit ➡️ 🖍 probe
+
+            0 ➡️ 🖍 hit
+            ↪️ probe 🙌 6509489655415578656 🍇
+              1 ➡️ 🖍 hit
+            🍉
+            ↪️ hit 🙌 0 🍇
+              5 ➡️ 🖍 refused
+            🍉
+          🍉
           ↪️ refused 🙌 1 🍇
             💭 ouch_rejected_quantity: turned away as it arrives
             wrote ➕ 📇 🔤🔤❗️ ➕ 🔪 table 0 1❗️ ➕ 🔪 table 32 1❗️ ➡️ 🖍 wrote
@@ -994,6 +1048,55 @@
             code ⭕ 255 ➡️ 🖍 code
             wrote ➕ 🔪 table code 1❗️ ➡️ 🖍 wrote
             wrote ➕ 📇 🔤🔤❗️ ➕ 🔪 table 0 1❗️ ➕ 🔪 table 9 1❗️ ➡️ 🖍 wrote
+            💭 clordid, from clordid
+            wrote ➕ 🔪 frame position ➕ 34 14❗️ ➡️ 🖍 wrote
+            wrote ➕ 📇 🔤🔤❗️ ➕ 🔪 table 0 1❗️ ➕ 🔪 table 0 1❗️ ➡️ 🖍 wrote
+          🍉
+          ↪️ refused 🙌 5 🍇
+            💭 ouch_rejected_symbol: turned away as it arrives
+            wrote ➕ 📇 🔤🔤❗️ ➕ 🔪 table 0 1❗️ ➕ 🔪 table 32 1❗️ ➡️ 🖍 wrote
+            wrote ➕ 📇 🔤S🔤❗️ ➡️ 🖍 wrote
+            wrote ➕ 📇 🔤J🔤❗️ ➡️ 🖍 wrote
+            wrote ➕ 📇 🔤🔤❗️ ➕ 🔪 table 0 1❗️ ➕ 🔪 table 0 1❗️ ➕ 🔪 table 0 1❗️ ➕ 🔪 table 0 1❗️ ➕ 🔪 table 0 1❗️ ➕ 🔪 table 0 1❗️ ➕ 🔪 table 0 1❗️ ➕ 🔪 table 0 1❗️ ➡️ 🖍 wrote
+            💭 userrefnum, from userrefnum
+            position ➕ 4 ➡️ 🖍 began
+            💭 its value, a byte at a time, each masked because a byte here is signed
+            0 ➡️ 🖍 carried
+            began ➕ 0 ➡️ 🖍 cursor
+            🔢 🐽 frame cursor❗️❗️ ➡️ 🖍 raw
+            raw ⭕ 255 ➡️ 🖍 digit
+            carried ✖ 256 ➡️ 🖍 carried
+            carried ➕ digit ➡️ 🖍 carried
+            began ➕ 1 ➡️ 🖍 cursor
+            🔢 🐽 frame cursor❗️❗️ ➡️ 🖍 raw
+            raw ⭕ 255 ➡️ 🖍 digit
+            carried ✖ 256 ➡️ 🖍 carried
+            carried ➕ digit ➡️ 🖍 carried
+            began ➕ 2 ➡️ 🖍 cursor
+            🔢 🐽 frame cursor❗️❗️ ➡️ 🖍 raw
+            raw ⭕ 255 ➡️ 🖍 digit
+            carried ✖ 256 ➡️ 🖍 carried
+            carried ➕ digit ➡️ 🖍 carried
+            began ➕ 3 ➡️ 🖍 cursor
+            🔢 🐽 frame cursor❗️❗️ ➡️ 🖍 raw
+            raw ⭕ 255 ➡️ 🖍 digit
+            carried ✖ 256 ➡️ 🖍 carried
+            carried ➕ digit ➡️ 🖍 carried
+
+            carried ➡️ 🖍 taken
+            taken 👉 24 ➡️ 🖍 code
+            code ⭕ 255 ➡️ 🖍 code
+            wrote ➕ 🔪 table code 1❗️ ➡️ 🖍 wrote
+            taken 👉 16 ➡️ 🖍 code
+            code ⭕ 255 ➡️ 🖍 code
+            wrote ➕ 🔪 table code 1❗️ ➡️ 🖍 wrote
+            taken 👉 8 ➡️ 🖍 code
+            code ⭕ 255 ➡️ 🖍 code
+            wrote ➕ 🔪 table code 1❗️ ➡️ 🖍 wrote
+            taken ➡️ 🖍 code
+            code ⭕ 255 ➡️ 🖍 code
+            wrote ➕ 🔪 table code 1❗️ ➡️ 🖍 wrote
+            wrote ➕ 📇 🔤🔤❗️ ➕ 🔪 table 0 1❗️ ➕ 🔪 table 23 1❗️ ➡️ 🖍 wrote
             💭 clordid, from clordid
             wrote ➕ 🔪 frame position ➕ 34 14❗️ ➡️ 🖍 wrote
             wrote ➕ 📇 🔤🔤❗️ ➕ 🔪 table 0 1❗️ ➕ 🔪 table 0 1❗️ ➡️ 🖍 wrote

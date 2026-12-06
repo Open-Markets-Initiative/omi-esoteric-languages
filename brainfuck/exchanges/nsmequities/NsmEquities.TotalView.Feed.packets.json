@@ -1,0 +1,875 @@
+{
+  "venue": "NsmEquities",
+  "program": "NsmEquities.TotalView.Feed.packets.json",
+  "feed": "TotalView",
+  "protocol": "Nasdaq.NsmEquities.TotalView.Itch.v5.0.2026",
+  "reads": "Nasdaq.NsmEquities.BasicMatchingEngine.Ipc.v2026",
+  "packets": [
+    {
+      "named": "System Event Message",
+      "from": "phaseannouncedmessage",
+      "bytes": 34,
+      "fields": [
+        {
+          "named": "session",
+          "width": 10,
+          "endian": "little",
+          "text": true,
+          "title": "Session",
+          "header": true,
+          "literal": "4e534d54563030303031"
+        },
+        {
+          "named": "sequencenumber",
+          "width": 8,
+          "endian": "big",
+          "title": "Sequence Number",
+          "header": true
+        },
+        {
+          "named": "messagecount",
+          "width": 2,
+          "endian": "big",
+          "title": "Message Count",
+          "header": true,
+          "literal": "0001"
+        },
+        {
+          "named": "messagelength",
+          "width": 2,
+          "endian": "big",
+          "title": "Message Length",
+          "header": true,
+          "literal": "000c"
+        },
+        {
+          "named": "messagetype",
+          "width": 1,
+          "endian": "little",
+          "text": true,
+          "values": {
+            "System Event Message": 83,
+            "Stock Directory Message": 82,
+            "Stock Trading Action Message": 72,
+            "Market Participant Position Message": 76,
+            "Luld Auction Collar Message": 74,
+            "Add Order No Mpid Attribution Message": 65,
+            "Order Executed Message": 69,
+            "Order Delete Message": 68,
+            "Order Replace Message": 85,
+            "Direct Listing With Capital Raise Price Discovery Message": 79
+          },
+          "title": "Message Type",
+          "header": true,
+          "literal": "53"
+        },
+        {
+          "named": "stocklocate",
+          "width": 2,
+          "endian": "big",
+          "title": "Stock Locate",
+          "literal": "0000"
+        },
+        {
+          "named": "trackingnumber",
+          "width": 2,
+          "endian": "big",
+          "title": "Tracking Number",
+          "literal": "0000"
+        },
+        {
+          "named": "timestamp",
+          "width": 6,
+          "endian": "big",
+          "title": "Timestamp"
+        },
+        {
+          "named": "eventcode",
+          "width": 1,
+          "endian": "little",
+          "text": true,
+          "values": {
+            "Start Of Messages": 79,
+            "Start Of System Hours": 83,
+            "Start Of Market Hours": 81,
+            "End Of Market Hours": 77,
+            "End Of System Hours": 69,
+            "End Of Messages": 67
+          },
+          "title": "Event Code",
+          "literal": "4f"
+        }
+      ]
+    },
+    {
+      "named": "System Event Message",
+      "from": "phaseannouncedmessage",
+      "bytes": 34,
+      "fields": [
+        {
+          "named": "session",
+          "width": 10,
+          "endian": "little",
+          "text": true,
+          "title": "Session",
+          "header": true,
+          "literal": "4e534d54563030303031"
+        },
+        {
+          "named": "sequencenumber",
+          "width": 8,
+          "endian": "big",
+          "title": "Sequence Number",
+          "header": true
+        },
+        {
+          "named": "messagecount",
+          "width": 2,
+          "endian": "big",
+          "title": "Message Count",
+          "header": true,
+          "literal": "0001"
+        },
+        {
+          "named": "messagelength",
+          "width": 2,
+          "endian": "big",
+          "title": "Message Length",
+          "header": true,
+          "literal": "000c"
+        },
+        {
+          "named": "messagetype",
+          "width": 1,
+          "endian": "little",
+          "text": true,
+          "values": {
+            "System Event Message": 83,
+            "Stock Directory Message": 82,
+            "Stock Trading Action Message": 72,
+            "Market Participant Position Message": 76,
+            "Luld Auction Collar Message": 74,
+            "Add Order No Mpid Attribution Message": 65,
+            "Order Executed Message": 69,
+            "Order Delete Message": 68,
+            "Order Replace Message": 85,
+            "Direct Listing With Capital Raise Price Discovery Message": 79
+          },
+          "title": "Message Type",
+          "header": true,
+          "literal": "53"
+        },
+        {
+          "named": "stocklocate",
+          "width": 2,
+          "endian": "big",
+          "title": "Stock Locate",
+          "literal": "0000"
+        },
+        {
+          "named": "trackingnumber",
+          "width": 2,
+          "endian": "big",
+          "title": "Tracking Number",
+          "literal": "0000"
+        },
+        {
+          "named": "timestamp",
+          "width": 6,
+          "endian": "big",
+          "title": "Timestamp"
+        },
+        {
+          "named": "eventcode",
+          "width": 1,
+          "endian": "little",
+          "text": true,
+          "values": {
+            "Start Of Messages": 79,
+            "Start Of System Hours": 83,
+            "Start Of Market Hours": 81,
+            "End Of Market Hours": 77,
+            "End Of System Hours": 69,
+            "End Of Messages": 67
+          },
+          "title": "Event Code",
+          "literal": "53"
+        }
+      ]
+    },
+    {
+      "named": "System Event Message",
+      "from": "phaseannouncedmessage",
+      "bytes": 34,
+      "fields": [
+        {
+          "named": "session",
+          "width": 10,
+          "endian": "little",
+          "text": true,
+          "title": "Session",
+          "header": true,
+          "literal": "4e534d54563030303031"
+        },
+        {
+          "named": "sequencenumber",
+          "width": 8,
+          "endian": "big",
+          "title": "Sequence Number",
+          "header": true
+        },
+        {
+          "named": "messagecount",
+          "width": 2,
+          "endian": "big",
+          "title": "Message Count",
+          "header": true,
+          "literal": "0001"
+        },
+        {
+          "named": "messagelength",
+          "width": 2,
+          "endian": "big",
+          "title": "Message Length",
+          "header": true,
+          "literal": "000c"
+        },
+        {
+          "named": "messagetype",
+          "width": 1,
+          "endian": "little",
+          "text": true,
+          "values": {
+            "System Event Message": 83,
+            "Stock Directory Message": 82,
+            "Stock Trading Action Message": 72,
+            "Market Participant Position Message": 76,
+            "Luld Auction Collar Message": 74,
+            "Add Order No Mpid Attribution Message": 65,
+            "Order Executed Message": 69,
+            "Order Delete Message": 68,
+            "Order Replace Message": 85,
+            "Direct Listing With Capital Raise Price Discovery Message": 79
+          },
+          "title": "Message Type",
+          "header": true,
+          "literal": "53"
+        },
+        {
+          "named": "stocklocate",
+          "width": 2,
+          "endian": "big",
+          "title": "Stock Locate",
+          "literal": "0000"
+        },
+        {
+          "named": "trackingnumber",
+          "width": 2,
+          "endian": "big",
+          "title": "Tracking Number",
+          "literal": "0000"
+        },
+        {
+          "named": "timestamp",
+          "width": 6,
+          "endian": "big",
+          "title": "Timestamp"
+        },
+        {
+          "named": "eventcode",
+          "width": 1,
+          "endian": "little",
+          "text": true,
+          "values": {
+            "Start Of Messages": 79,
+            "Start Of System Hours": 83,
+            "Start Of Market Hours": 81,
+            "End Of Market Hours": 77,
+            "End Of System Hours": 69,
+            "End Of Messages": 67
+          },
+          "title": "Event Code",
+          "literal": "51"
+        }
+      ]
+    },
+    {
+      "named": "Add Order No Mpid Attribution Message",
+      "from": "orderrestedmessage",
+      "bytes": 58,
+      "fields": [
+        {
+          "named": "session",
+          "width": 10,
+          "endian": "little",
+          "text": true,
+          "title": "Session",
+          "header": true,
+          "literal": "4e534d54563030303031"
+        },
+        {
+          "named": "sequencenumber",
+          "width": 8,
+          "endian": "big",
+          "title": "Sequence Number",
+          "header": true
+        },
+        {
+          "named": "messagecount",
+          "width": 2,
+          "endian": "big",
+          "title": "Message Count",
+          "header": true,
+          "literal": "0001"
+        },
+        {
+          "named": "messagelength",
+          "width": 2,
+          "endian": "big",
+          "title": "Message Length",
+          "header": true,
+          "literal": "0024"
+        },
+        {
+          "named": "messagetype",
+          "width": 1,
+          "endian": "little",
+          "text": true,
+          "values": {
+            "System Event Message": 83,
+            "Stock Directory Message": 82,
+            "Stock Trading Action Message": 72,
+            "Market Participant Position Message": 76,
+            "Luld Auction Collar Message": 74,
+            "Add Order No Mpid Attribution Message": 65,
+            "Order Executed Message": 69,
+            "Order Delete Message": 68,
+            "Order Replace Message": 85,
+            "Direct Listing With Capital Raise Price Discovery Message": 79
+          },
+          "title": "Message Type",
+          "header": true,
+          "literal": "41"
+        },
+        {
+          "named": "stocklocate",
+          "width": 2,
+          "endian": "big",
+          "title": "Stock Locate",
+          "literal": "336f"
+        },
+        {
+          "named": "trackingnumber",
+          "width": 2,
+          "endian": "big",
+          "title": "Tracking Number",
+          "literal": "0000"
+        },
+        {
+          "named": "timestamp",
+          "width": 6,
+          "endian": "big",
+          "title": "Timestamp"
+        },
+        {
+          "named": "orderreferencenumber",
+          "width": 8,
+          "endian": "big",
+          "title": "Order Reference Number"
+        },
+        {
+          "named": "buysellindicator",
+          "width": 1,
+          "endian": "little",
+          "text": true,
+          "values": {
+            "Buy": 66,
+            "Sell": 83
+          },
+          "title": "Buy Sell Indicator"
+        },
+        {
+          "named": "shares",
+          "width": 4,
+          "endian": "big",
+          "title": "Shares"
+        },
+        {
+          "named": "stock",
+          "width": 8,
+          "endian": "little",
+          "text": true,
+          "title": "Stock"
+        },
+        {
+          "named": "price",
+          "width": 4,
+          "endian": "big",
+          "scale": "-4",
+          "title": "Price"
+        }
+      ]
+    },
+    {
+      "named": "Order Delete Message",
+      "from": "trademessage",
+      "bytes": 41,
+      "fields": [
+        {
+          "named": "session",
+          "width": 10,
+          "endian": "little",
+          "text": true,
+          "title": "Session",
+          "header": true,
+          "literal": "4e534d54563030303031"
+        },
+        {
+          "named": "sequencenumber",
+          "width": 8,
+          "endian": "big",
+          "title": "Sequence Number",
+          "header": true
+        },
+        {
+          "named": "messagecount",
+          "width": 2,
+          "endian": "big",
+          "title": "Message Count",
+          "header": true,
+          "literal": "0001"
+        },
+        {
+          "named": "messagelength",
+          "width": 2,
+          "endian": "big",
+          "title": "Message Length",
+          "header": true,
+          "literal": "0013"
+        },
+        {
+          "named": "messagetype",
+          "width": 1,
+          "endian": "little",
+          "text": true,
+          "values": {
+            "System Event Message": 83,
+            "Stock Directory Message": 82,
+            "Stock Trading Action Message": 72,
+            "Market Participant Position Message": 76,
+            "Luld Auction Collar Message": 74,
+            "Add Order No Mpid Attribution Message": 65,
+            "Order Executed Message": 69,
+            "Order Delete Message": 68,
+            "Order Replace Message": 85,
+            "Direct Listing With Capital Raise Price Discovery Message": 79
+          },
+          "title": "Message Type",
+          "header": true,
+          "literal": "44"
+        },
+        {
+          "named": "stocklocate",
+          "width": 2,
+          "endian": "big",
+          "title": "Stock Locate",
+          "literal": "336f"
+        },
+        {
+          "named": "trackingnumber",
+          "width": 2,
+          "endian": "big",
+          "title": "Tracking Number",
+          "literal": "0000"
+        },
+        {
+          "named": "timestamp",
+          "width": 6,
+          "endian": "big",
+          "title": "Timestamp"
+        },
+        {
+          "named": "orderreferencenumber",
+          "width": 8,
+          "endian": "big",
+          "title": "Order Reference Number"
+        }
+      ]
+    },
+    {
+      "named": "Order Executed Message",
+      "from": "trademessage",
+      "bytes": 53,
+      "fields": [
+        {
+          "named": "session",
+          "width": 10,
+          "endian": "little",
+          "text": true,
+          "title": "Session",
+          "header": true,
+          "literal": "4e534d54563030303031"
+        },
+        {
+          "named": "sequencenumber",
+          "width": 8,
+          "endian": "big",
+          "title": "Sequence Number",
+          "header": true
+        },
+        {
+          "named": "messagecount",
+          "width": 2,
+          "endian": "big",
+          "title": "Message Count",
+          "header": true,
+          "literal": "0001"
+        },
+        {
+          "named": "messagelength",
+          "width": 2,
+          "endian": "big",
+          "title": "Message Length",
+          "header": true,
+          "literal": "001f"
+        },
+        {
+          "named": "messagetype",
+          "width": 1,
+          "endian": "little",
+          "text": true,
+          "values": {
+            "System Event Message": 83,
+            "Stock Directory Message": 82,
+            "Stock Trading Action Message": 72,
+            "Market Participant Position Message": 76,
+            "Luld Auction Collar Message": 74,
+            "Add Order No Mpid Attribution Message": 65,
+            "Order Executed Message": 69,
+            "Order Delete Message": 68,
+            "Order Replace Message": 85,
+            "Direct Listing With Capital Raise Price Discovery Message": 79
+          },
+          "title": "Message Type",
+          "header": true,
+          "literal": "45"
+        },
+        {
+          "named": "stocklocate",
+          "width": 2,
+          "endian": "big",
+          "title": "Stock Locate",
+          "literal": "336f"
+        },
+        {
+          "named": "trackingnumber",
+          "width": 2,
+          "endian": "big",
+          "title": "Tracking Number",
+          "literal": "0000"
+        },
+        {
+          "named": "timestamp",
+          "width": 6,
+          "endian": "big",
+          "title": "Timestamp"
+        },
+        {
+          "named": "orderreferencenumber",
+          "width": 8,
+          "endian": "big",
+          "title": "Order Reference Number"
+        },
+        {
+          "named": "executedshares",
+          "width": 4,
+          "endian": "big",
+          "title": "Executed Shares"
+        },
+        {
+          "named": "matchnumber",
+          "width": 8,
+          "endian": "big",
+          "title": "Match Number"
+        }
+      ]
+    },
+    {
+      "named": "Order Delete Message",
+      "from": "ordercanceledmessage",
+      "bytes": 41,
+      "fields": [
+        {
+          "named": "session",
+          "width": 10,
+          "endian": "little",
+          "text": true,
+          "title": "Session",
+          "header": true,
+          "literal": "4e534d54563030303031"
+        },
+        {
+          "named": "sequencenumber",
+          "width": 8,
+          "endian": "big",
+          "title": "Sequence Number",
+          "header": true
+        },
+        {
+          "named": "messagecount",
+          "width": 2,
+          "endian": "big",
+          "title": "Message Count",
+          "header": true,
+          "literal": "0001"
+        },
+        {
+          "named": "messagelength",
+          "width": 2,
+          "endian": "big",
+          "title": "Message Length",
+          "header": true,
+          "literal": "0013"
+        },
+        {
+          "named": "messagetype",
+          "width": 1,
+          "endian": "little",
+          "text": true,
+          "values": {
+            "System Event Message": 83,
+            "Stock Directory Message": 82,
+            "Stock Trading Action Message": 72,
+            "Market Participant Position Message": 76,
+            "Luld Auction Collar Message": 74,
+            "Add Order No Mpid Attribution Message": 65,
+            "Order Executed Message": 69,
+            "Order Delete Message": 68,
+            "Order Replace Message": 85,
+            "Direct Listing With Capital Raise Price Discovery Message": 79
+          },
+          "title": "Message Type",
+          "header": true,
+          "literal": "44"
+        },
+        {
+          "named": "stocklocate",
+          "width": 2,
+          "endian": "big",
+          "title": "Stock Locate",
+          "literal": "336f"
+        },
+        {
+          "named": "trackingnumber",
+          "width": 2,
+          "endian": "big",
+          "title": "Tracking Number",
+          "literal": "0000"
+        },
+        {
+          "named": "timestamp",
+          "width": 6,
+          "endian": "big",
+          "title": "Timestamp"
+        },
+        {
+          "named": "orderreferencenumber",
+          "width": 8,
+          "endian": "big",
+          "title": "Order Reference Number"
+        }
+      ]
+    },
+    {
+      "named": "Order Replace Message",
+      "from": "orderreplacedmessage",
+      "bytes": 57,
+      "fields": [
+        {
+          "named": "session",
+          "width": 10,
+          "endian": "little",
+          "text": true,
+          "title": "Session",
+          "header": true,
+          "literal": "4e534d54563030303031"
+        },
+        {
+          "named": "sequencenumber",
+          "width": 8,
+          "endian": "big",
+          "title": "Sequence Number",
+          "header": true
+        },
+        {
+          "named": "messagecount",
+          "width": 2,
+          "endian": "big",
+          "title": "Message Count",
+          "header": true,
+          "literal": "0001"
+        },
+        {
+          "named": "messagelength",
+          "width": 2,
+          "endian": "big",
+          "title": "Message Length",
+          "header": true,
+          "literal": "0023"
+        },
+        {
+          "named": "messagetype",
+          "width": 1,
+          "endian": "little",
+          "text": true,
+          "values": {
+            "System Event Message": 83,
+            "Stock Directory Message": 82,
+            "Stock Trading Action Message": 72,
+            "Market Participant Position Message": 76,
+            "Luld Auction Collar Message": 74,
+            "Add Order No Mpid Attribution Message": 65,
+            "Order Executed Message": 69,
+            "Order Delete Message": 68,
+            "Order Replace Message": 85,
+            "Direct Listing With Capital Raise Price Discovery Message": 79
+          },
+          "title": "Message Type",
+          "header": true,
+          "literal": "55"
+        },
+        {
+          "named": "stocklocate",
+          "width": 2,
+          "endian": "big",
+          "title": "Stock Locate",
+          "literal": "336f"
+        },
+        {
+          "named": "trackingnumber",
+          "width": 2,
+          "endian": "big",
+          "title": "Tracking Number",
+          "literal": "0000"
+        },
+        {
+          "named": "timestamp",
+          "width": 6,
+          "endian": "big",
+          "title": "Timestamp"
+        },
+        {
+          "named": "originalorderreferencenumber",
+          "width": 8,
+          "endian": "big",
+          "title": "Original Order Reference Number"
+        },
+        {
+          "named": "neworderreferencenumber",
+          "width": 8,
+          "endian": "big",
+          "title": "New Order Reference Number"
+        },
+        {
+          "named": "shares",
+          "width": 4,
+          "endian": "big",
+          "title": "Shares"
+        },
+        {
+          "named": "price",
+          "width": 4,
+          "endian": "big",
+          "scale": "-4",
+          "title": "Price"
+        }
+      ]
+    },
+    {
+      "named": "Order Delete Message",
+      "from": "orderreplacedmessage",
+      "bytes": 41,
+      "fields": [
+        {
+          "named": "session",
+          "width": 10,
+          "endian": "little",
+          "text": true,
+          "title": "Session",
+          "header": true,
+          "literal": "4e534d54563030303031"
+        },
+        {
+          "named": "sequencenumber",
+          "width": 8,
+          "endian": "big",
+          "title": "Sequence Number",
+          "header": true
+        },
+        {
+          "named": "messagecount",
+          "width": 2,
+          "endian": "big",
+          "title": "Message Count",
+          "header": true,
+          "literal": "0001"
+        },
+        {
+          "named": "messagelength",
+          "width": 2,
+          "endian": "big",
+          "title": "Message Length",
+          "header": true,
+          "literal": "0013"
+        },
+        {
+          "named": "messagetype",
+          "width": 1,
+          "endian": "little",
+          "text": true,
+          "values": {
+            "System Event Message": 83,
+            "Stock Directory Message": 82,
+            "Stock Trading Action Message": 72,
+            "Market Participant Position Message": 76,
+            "Luld Auction Collar Message": 74,
+            "Add Order No Mpid Attribution Message": 65,
+            "Order Executed Message": 69,
+            "Order Delete Message": 68,
+            "Order Replace Message": 85,
+            "Direct Listing With Capital Raise Price Discovery Message": 79
+          },
+          "title": "Message Type",
+          "header": true,
+          "literal": "44"
+        },
+        {
+          "named": "stocklocate",
+          "width": 2,
+          "endian": "big",
+          "title": "Stock Locate",
+          "literal": "336f"
+        },
+        {
+          "named": "trackingnumber",
+          "width": 2,
+          "endian": "big",
+          "title": "Tracking Number",
+          "literal": "0000"
+        },
+        {
+          "named": "timestamp",
+          "width": 6,
+          "endian": "big",
+          "title": "Timestamp"
+        },
+        {
+          "named": "orderreferencenumber",
+          "width": 8,
+          "endian": "big",
+          "title": "Order Reference Number"
+        }
+      ]
+    }
+  ]
+}

@@ -504,8 +504,8 @@
         carrier ➕ digit ➡️ 🖍 carrier
 
         position ➕ 1 ➡️ 🖍 position
-        💭 priority, 1 of those bits from bit 7
-        carrier 👉 7 ➡️ 🖍 taken
+        💭 priority, 1 of those bits from bit 0
+        carrier ➡️ 🖍 taken
         taken ⭕ 1 ➡️ 🖍 taken
         📇 🔤priority=🔤❗️ ➡️ 🖍 named
         wrote ➕ named ➡️ 🖍 wrote
