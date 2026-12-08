@@ -54,7 +54,6 @@
   0 ➡️ 🖍🆕 took
   0 ➡️ 🖍🆕 resting
   0 ➡️ 🖍🆕 going
-  0 ➡️ 🖍🆕 change
   0 ➡️ 🖍🆕 replaced
   0 ➡️ 🖍🆕 unfilled
   0 ➡️ 🖍🆕 arrived
@@ -2917,62 +2916,6 @@
           0 ➡️ 🖍 unfilled
         🍉
       🍉
-    🍉
-    🙅↪️ kind 🙌 80 🍇
-      💭 phaserequestmessage
-      position ➕ 3 ➡️ 🖍 began
-      💭 its value, a byte at a time, each masked because a byte here is signed
-      0 ➡️ 🖍 stamp
-      began ➕ 7 ➡️ 🖍 cursor
-      🔢 🐽 frame cursor❗️❗️ ➡️ 🖍 raw
-      raw ⭕ 255 ➡️ 🖍 digit
-      stamp ✖ 256 ➡️ 🖍 stamp
-      stamp ➕ digit ➡️ 🖍 stamp
-      began ➕ 6 ➡️ 🖍 cursor
-      🔢 🐽 frame cursor❗️❗️ ➡️ 🖍 raw
-      raw ⭕ 255 ➡️ 🖍 digit
-      stamp ✖ 256 ➡️ 🖍 stamp
-      stamp ➕ digit ➡️ 🖍 stamp
-      began ➕ 5 ➡️ 🖍 cursor
-      🔢 🐽 frame cursor❗️❗️ ➡️ 🖍 raw
-      raw ⭕ 255 ➡️ 🖍 digit
-      stamp ✖ 256 ➡️ 🖍 stamp
-      stamp ➕ digit ➡️ 🖍 stamp
-      began ➕ 4 ➡️ 🖍 cursor
-      🔢 🐽 frame cursor❗️❗️ ➡️ 🖍 raw
-      raw ⭕ 255 ➡️ 🖍 digit
-      stamp ✖ 256 ➡️ 🖍 stamp
-      stamp ➕ digit ➡️ 🖍 stamp
-      began ➕ 3 ➡️ 🖍 cursor
-      🔢 🐽 frame cursor❗️❗️ ➡️ 🖍 raw
-      raw ⭕ 255 ➡️ 🖍 digit
-      stamp ✖ 256 ➡️ 🖍 stamp
-      stamp ➕ digit ➡️ 🖍 stamp
-      began ➕ 2 ➡️ 🖍 cursor
-      🔢 🐽 frame cursor❗️❗️ ➡️ 🖍 raw
-      raw ⭕ 255 ➡️ 🖍 digit
-      stamp ✖ 256 ➡️ 🖍 stamp
-      stamp ➕ digit ➡️ 🖍 stamp
-      began ➕ 1 ➡️ 🖍 cursor
-      🔢 🐽 frame cursor❗️❗️ ➡️ 🖍 raw
-      raw ⭕ 255 ➡️ 🖍 digit
-      stamp ✖ 256 ➡️ 🖍 stamp
-      stamp ➕ digit ➡️ 🖍 stamp
-      began ➕ 0 ➡️ 🖍 cursor
-      🔢 🐽 frame cursor❗️❗️ ➡️ 🖍 raw
-      raw ⭕ 255 ➡️ 🖍 digit
-      stamp ✖ 256 ➡️ 🖍 stamp
-      stamp ➕ digit ➡️ 🖍 stamp
-
-      position ➕ 19 ➡️ 🖍 began
-      💭 its value, a byte at a time, each masked because a byte here is signed
-      0 ➡️ 🖍 change
-      began ➕ 0 ➡️ 🖍 cursor
-      🔢 🐽 frame cursor❗️❗️ ➡️ 🖍 raw
-      raw ⭕ 255 ➡️ 🖍 digit
-      change ✖ 256 ➡️ 🖍 change
-      change ➕ digit ➡️ 🖍 change
-
     🍉
 
     ending ➡️ 🖍 position

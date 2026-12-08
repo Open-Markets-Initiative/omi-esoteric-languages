@@ -9,8 +9,9 @@ The same venue's programs in the repository's other language sit at the same pat
 What the venue says it speaks, read from its own declaration and not kept as a list here:
 
 - Ipc `Nse.NseFo.BasicMatchingEngine.Ipc.v2026.Basic`
-- Engine `Nse.NseFo.FuturesAndOptions.Basic.TradingSession`
+- Engine `Nse.NseFo.FuturesAndOptions.Basic.v20260907.TradingSession`
 - OrderEntry `Nse.NseFo.OrderEntry.Nnf.v9.50`, session `Nse.Nnf`
+- OrderEntry `Nse.NseFo.OrderEntry.NnfDirect.v9.50.Basic`, session `Nse.Nnf`
 - Feed `Nse.NseFo.Mtbt.Tbt.v7.1`
 
 ## The venue, end to end
@@ -198,11 +199,36 @@ One run per way the chart states of answering a packet, named for the state it r
 | `NseFo.Nnf.SignedOn.SessionLogout` | 1 |
 | `NseFo.Nnf.SignedOn.SessionHeartbeat` | 1 |
 
+`NseFo.NnfDirect.emojic` runs the chart `Nse.Nnf` over `Nse.NseFo.OrderEntry.NnfDirect.v9.50.Basic`: it reads the other end's packets out of the file named by its first argument, holds the state the connection is in and the data the chart says it keeps, and writes the venue's own answers to the file named by its second.
+
+**It reads the packet that arrived.** A reply field can be filled from a field of the packet that asked for it, and a guard can be run on one — so where the chart tells two answers apart by what the other end asked for, the program runs that guard rather than having it settled before it started. The runs below are named for the way each one takes, so a chart that states more than one way of answering a packet publishes a run for each.
+
+What was settled when the program was written rather than asked while it ran:
+
+- Authenticating: Handler.Login.Accepted is taken as the chart writes it, so the program never asks
+
+Transitions of the chart no program reading one file and writing another can run, because a Request, an Ask, a Handler or a Timer has nowhere to put a question, nobody to ask it of and no clock to read:
+
+- Ask.Login is put to a handler, and a program reading one file and writing another has nobody to put it to
+- Receive.Payload.Application is the other end's own data rather than one packet this protocol names, so nothing in the frame tells it apart from the session's own packets
+- Handler.Logout is put to a handler, and a program reading one file and writing another has nobody to put it to
+- Request.Message answers something that is not bytes, so no program reading one file and writing another can reach it
+- Request.Logout answers something that is not bytes, so no program reading one file and writing another can reach it
+
+One run per way the chart states of answering a packet, named for the state it rests in, the packet that arrives and the way taken. A run the session answers nothing to is published too, with an empty `.wrote`, because half of what a session does is decline to answer:
+
+| Run | Packets answered |
+| --- | ---: |
+| `NseFo.NnfDirect.NotSignedOn.LoginRequest` | 1 |
+| `NseFo.NnfDirect.SignedOn.SessionLogout` | 1 |
+| `NseFo.NnfDirect.SignedOn.SessionHeartbeat` | 1 |
+
 ## Files
 
 | Program | What it is | Runs published |
 | --- | --- | ---: |
 | `NseFo.Nnf.emojic` | the venue's handshake | 3 |
+| `NseFo.NnfDirect.emojic` | the venue's handshake | 3 |
 | `NseFo.Gateway.emojic` | the venue's order entry, under its session chart | 7 |
 | `NseFo.Market.emojic` | the venue's book and the matching over it | 13 |
 | `NseFo.Responder.emojic` | the venue's answers to a client | 6 |
@@ -215,6 +241,7 @@ Under `runs/`, in a folder named for each program, is a `.frame` per run, holdin
 | Program | Emoji | Different | Most used |
 | --- | ---: | ---: | --- |
 | `NseFo.Nnf.emojic` | 1,051 | 42 | ❗️ 211 ➕ 203 🔪 153 ➡️ 104 🖍 98 |
+| `NseFo.NnfDirect.emojic` | 1,040 | 42 | ❗️ 214 ➕ 206 🔪 161 ➡️ 99 🖍 93 |
 | `NseFo.Gateway.emojic` | 1,847 | 44 | ➡️ 462 🖍 456 ❗️ 175 ➕ 171 ⭕ 91 |
 | `NseFo.Market.emojic` | 11,289 | 45 | ➡️ 3,050 🖍 3,035 ❗️ 1,030 ➕ 977 ⭕ 842 |
 | `NseFo.Responder.emojic` | 10,671 | 46 | ➕ 2,134 ❗️ 2,128 🔪 1,502 ➡️ 1,456 🖍 1,448 |

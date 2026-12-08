@@ -36,8 +36,9 @@ Every such join is stated in `manifest.json` at the root, as two files that hold
 What the venue says it speaks, read from its own declaration and not kept as a list here:
 
 - Ipc `Nse.NseFo.BasicMatchingEngine.Ipc.v2026.Basic`
-- Engine `Nse.NseFo.FuturesAndOptions.Basic.TradingSession`
+- Engine `Nse.NseFo.FuturesAndOptions.Basic.v20260907.TradingSession`
 - OrderEntry `Nse.NseFo.OrderEntry.Nnf.v9.50`, session `Nse.Nnf`
+- OrderEntry `Nse.NseFo.OrderEntry.NnfDirect.v9.50.Basic`, session `Nse.Nnf`
 - Feed `Nse.NseFo.Mtbt.Tbt.v7.1`
 
 ## Gateway
@@ -182,11 +183,33 @@ One run per transition of the chart, named for the state it rests in and the pac
 | `SignedOn.SessionLogout` | 1 |
 | `SignedOn.SessionHeartbeat` | 1 |
 
+`NseFo.NnfDirect.bf` runs the chart `Nse.Nnf` over `Nse.NseFo.OrderEntry.NnfDirect.v9.50.Basic`: it reads the other end's packets from standard input, holds a state, and writes the answers the chart says to write.
+
+What was settled when the program was written rather than asked while it ran:
+
+- Authenticating: Handler.Login.Accepted is taken as the chart writes it, so the program never asks
+
+Transitions of the chart no program with one input and one output can run, because a Request, a Handler or an Ask has nowhere to put a question and nobody to ask it of:
+
+- Request.Message answers something that is not bytes, so no program with one input and one output can reach it
+- Request.Logout answers something that is not bytes, so no program with one input and one output can reach it
+- nothing dispatches to 'Client Direct Packet', so Receive.Payload.Application arrives as a packet this state has no arm for, and is read and dropped like any other
+- entering Authenticating: Send Ask.Login goes somewhere that is not the wire
+
+One run per transition of the chart, named for the state it rests in and the packet that arrives. A run the session answers nothing to is published too, with an empty answer, because half of what a session does is decline to answer:
+
+| Run | Packets answered |
+| --- | ---: |
+| `NotSignedOn.LoginRequest` | 1 |
+| `SignedOn.SessionLogout` | 1 |
+| `SignedOn.SessionHeartbeat` | 1 |
+
 ## Files
 
 | Program | What it is | Runs published |
 | --- | --- | ---: |
 | `NseFo.Nnf.bf` | the venue's handshake | 3 |
+| `NseFo.NnfDirect.bf` | the venue's handshake | 3 |
 | `NseFo.Gateway.bf` | the venue's order entry, under its session chart | 5 |
 | `NseFo.Market.bf` | the venue's book and the matching over it | 10 |
 | `NseFo.Mtbt.Feed.bf` | the venue's Mtbt feed | 10 |
@@ -198,6 +221,7 @@ Under `runs/`, in a folder named for each program, is a `.frame` per run, holdin
 | Program | `+` | `-` | `<` | `>` | `[` | `]` | `.` | `,` | All |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | `NseFo.Nnf.bf` | 2,696 | 1,158 | 2,933 | 2,946 | 718 | 718 | 283 | 99 | 11,551 |
+| `NseFo.NnfDirect.bf` | 2,735 | 1,197 | 2,927 | 2,940 | 718 | 718 | 289 | 67 | 11,591 |
 | `NseFo.Gateway.bf` | 18,190 | 31,421 | 625,001 | 625,049 | 34,714 | 34,714 | 83 | 641 | 1,369,813 |
 | `NseFo.Market.bf` | 559,504 | 161,885 | 18,749,316 | 18,750,216 | 186,606 | 186,606 | 521 | 153 | 38,594,807 |
 | `NseFo.Responder.bf` | 30,877 | 42,742 | 3,057,658 | 3,057,728 | 46,659 | 46,659 | 1,540 | 538 | 6,284,401 |

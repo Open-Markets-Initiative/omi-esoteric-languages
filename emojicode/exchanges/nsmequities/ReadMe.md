@@ -196,6 +196,7 @@ Transitions of the chart no program reading one file and writing another can run
 
 - Timer.Login is armed to fire after a wait, and a program reading one file and writing another has no clock to wait on
 - Ask.Login is put to a handler, and a program reading one file and writing another has nobody to put it to
+- LoggedIn states Replay on its way, which this session states no doing of
 - Timer.Heartbeat is armed to fire after a wait, and a program reading one file and writing another has no clock to wait on
 - Timer.Silence is armed to fire after a wait, and a program reading one file and writing another has no clock to wait on
 - Timer.Login answers something that is not bytes, so no program reading one file and writing another can reach it
@@ -238,7 +239,7 @@ Under `runs/`, in a folder named for each program, is a `.frame` per run, holdin
 | --- | ---: | ---: | --- |
 | `NsmEquities.SoupBin.emojic` | 446 | 42 | ➡️ 90 🖍 82 💭 41 ❗️ 33 ➕ 23 |
 | `NsmEquities.Gateway.emojic` | 2,272 | 45 | ➡️ 563 🖍 557 ➕ 206 ❗️ 202 ⭕ 101 |
-| `NsmEquities.Market.emojic` | 10,780 | 45 | ➡️ 2,907 🖍 2,892 ❗️ 987 ➕ 931 ⭕ 799 |
+| `NsmEquities.Market.emojic` | 10,597 | 45 | ➡️ 2,857 🖍 2,842 ❗️ 969 ➕ 911 ⭕ 790 |
 | `NsmEquities.Responder.emojic` | 7,936 | 47 | ➡️ 1,705 🖍 1,697 ❗️ 1,256 ➕ 751 🐻 522 |
 | `NsmEquities.TotalView.Feed.emojic` | 8,221 | 45 | ➡️ 1,839 🖍 1,833 ❗️ 1,264 ➕ 763 🐻 520 |
 

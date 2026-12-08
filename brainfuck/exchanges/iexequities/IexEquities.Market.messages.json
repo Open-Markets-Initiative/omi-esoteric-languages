@@ -157,39 +157,6 @@
       ]
     },
     {
-      "does": "phase",
-      "way": "in",
-      "named": "phaserequestmessage",
-      "codes": [
-        80
-      ],
-      "fields": [
-        {
-          "named": "timestamp",
-          "width": 8,
-          "endian": "little",
-          "role": "Timestamp"
-        },
-        {
-          "named": "sequence",
-          "width": 8,
-          "endian": "little",
-          "role": "Sequence"
-        },
-        {
-          "named": "phasechange",
-          "width": 1,
-          "endian": "little",
-          "role": "PhaseChange",
-          "text": true,
-          "values": {
-            "Open": 79,
-            "Close": 67
-          }
-        }
-      ]
-    },
-    {
       "does": "replace",
       "way": "in",
       "named": "replaceordermessage",

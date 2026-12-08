@@ -210,7 +210,7 @@ Under `runs/`, in a folder named for each program, is a `.frame` per run, holdin
 | --- | ---: | ---: | --- |
 | `IexEquities.Fix.emojic` | 9,299 | 44 | ➕ 1,611 ❗️ 1,581 🔪 1,175 ➡️ 1,070 🖍 1,063 |
 | `IexEquities.Gateway.emojic` | 2,990 | 46 | ➡️ 577 🖍 570 ❗️ 247 ➕ 233 🍇 195 |
-| `IexEquities.Market.emojic` | 9,901 | 45 | ➡️ 2,680 🖍 2,665 ❗️ 915 ➕ 861 ⭕ 727 |
+| `IexEquities.Market.emojic` | 9,718 | 45 | ➡️ 2,630 🖍 2,615 ❗️ 897 ➕ 841 ⭕ 718 |
 | `IexEquities.DeepPlus.Feed.emojic` | 7,377 | 42 | ➡️ 1,888 🖍 1,882 ➕ 830 ❗️ 796 ⭕ 438 |
 
 ## Running
