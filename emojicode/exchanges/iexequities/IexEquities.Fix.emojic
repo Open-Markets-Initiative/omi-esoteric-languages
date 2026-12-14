@@ -1,14 +1,14 @@
 💭🔜
   Exchange: IexEquities
   Session: Fix
-  Protocol: Iex.IexEquities.OrderEntry.Fix.v2.91
+  Protocol: Iex.IexEquities.OrderEntry.Fix.v3.12
   Generated. It reads the other end's FIX messages and writes the venue's own FIX answers back out. The messages to read are this program's first argument and the file to write is its second, because Emojicode has no standard input. It accepts every logon: there is nobody for a program like this to ask, so that answer was decided when it was written, which makes it a demonstration of a session and never an authenticator.
 🔚💭
 
 📦 files 🏠
 
 🏁 🍇
-  💭 one connection of FIX messages of Iex.IexEquities.OrderEntry.Fix.v2.91: the handshake over it, and FIX messages as IEXG back out
+  💭 one connection of FIX messages of Iex.IexEquities.OrderEntry.Fix.v3.12: the handshake over it, and FIX messages as IEXG back out
 
   🎞 🐇💻❗️ ➡️ arguments
   🐽 arguments 1❗️ ➡️ framePath

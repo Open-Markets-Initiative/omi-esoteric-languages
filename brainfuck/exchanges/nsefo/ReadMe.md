@@ -8,17 +8,9 @@ A venue is declared as components that talk through one internal protocol, and e
 
 | Program | Reads | Writes | What happens |
 | --- | --- | --- | --- |
-| `NseFo.Gateway.bf` | `Nse.NseFo.OrderEntry.Nnf.v9.50` | `Nse.NseFo.BasicMatchingEngine.Ipc.v2026.Basic` | a client's requests become the venue's own orders, under the session chart |
-| `NseFo.Market.bf` | `Nse.NseFo.BasicMatchingEngine.Ipc.v2026.Basic` | `Nse.NseFo.BasicMatchingEngine.Ipc.v2026.Basic` | the venue's own orders become its own events, by the trading chart |
-| `NseFo.Responder.bf` | `Nse.NseFo.OrderEntry.Nnf.v9.50` then `Nse.NseFo.BasicMatchingEngine.Ipc.v2026.Basic` | `Nse.NseFo.OrderEntry.Nnf.v9.50` | the client's requests and the venue's own events become the client's answers, by the transforms |
-| `NseFo.Mtbt.Feed.bf` | `Nse.NseFo.BasicMatchingEngine.Ipc.v2026.Basic` | `Nse.NseFo.Mtbt.Tbt.v7.1` | the venue's own events become market data, by the transforms |
-
-**To watch it happen**, from the root of the repository:
-
-```
-python3 demo.py NseFo
-```
-That runs every program in the table on the venue's `day` run and says in words what each read and wrote, step by step, with the book drawn after every step that changed it. Nothing it shows was recorded: each program is run there and then, by the interpreter `check.py` carries, and what it wrote is held to what is published for the run. It takes some tens of seconds, nearly all of it the market.
+| `NseFo.Gateway.bf` | `NseIndia.NseFo.OrderEntry.Nnf.v9.50` | `NseIndia.NseFo.BasicMatchingEngine.Ipc.v2026.Basic` | a client's requests become the venue's own orders, under the session chart |
+| `NseFo.Market.bf` | `NseIndia.NseFo.BasicMatchingEngine.Ipc.v2026.Basic` | `NseIndia.NseFo.BasicMatchingEngine.Ipc.v2026.Basic` | the venue's own orders become its own events, by the trading chart |
+| `NseFo.Mtbt.Feed.bf` | `NseIndia.NseFo.BasicMatchingEngine.Ipc.v2026.Basic` | `NseIndia.NseFo.Mtbt.Tbt.v7.1` | the venue's own events become market data, by the transforms |
 
 From the root of the repository, one published run through all of it - `xxd` turns the hexadecimal of a published frame into bytes and back:
 
@@ -35,15 +27,15 @@ Every such join is stated in `manifest.json` at the root, as two files that hold
 
 What the venue says it speaks, read from its own declaration and not kept as a list here:
 
-- Ipc `Nse.NseFo.BasicMatchingEngine.Ipc.v2026.Basic`
-- Engine `Nse.NseFo.FuturesAndOptions.Basic.v20260907.TradingSession`
-- OrderEntry `Nse.NseFo.OrderEntry.Nnf.v9.50`, session `Nse.Nnf`
-- OrderEntry `Nse.NseFo.OrderEntry.NnfDirect.v9.50.Basic`, session `Nse.Nnf`
-- Feed `Nse.NseFo.Mtbt.Tbt.v7.1`
+- Ipc `NseIndia.NseFo.BasicMatchingEngine.Ipc.v2026.Basic`
+- Engine `NseIndia.NseFo.FuturesAndOptions.Basic.v20260907.TradingSession`
+- OrderEntry `NseIndia.NseFo.OrderEntry.Nnf.v9.50`, session `NseIndia.Nnf`
+- OrderEntry `NseIndia.NseFo.OrderEntry.NnfDirect.v9.50.Basic`, session `NseIndia.Nnf`
+- Feed `NseIndia.NseFo.Mtbt.Tbt.v7.1`
 
 ## Gateway
 
-`NseFo.Gateway.bf` reads a client's packets in `Nse.NseFo.OrderEntry.Nnf.v9.50` and writes each request the venue's transforms name as one of the venue's own messages, which is what the market reads. It follows the session the venue's chart states, so a request is admitted only where that chart receives one.
+`NseFo.Gateway.bf` reads a client's packets in `NseIndia.NseFo.OrderEntry.Nnf.v9.50` and writes each request the venue's transforms name as one of the venue's own messages, which is what the market reads. It follows the session the venue's chart states, so a request is admitted only where that chart receives one.
 
 What was settled when the program was written rather than asked while it ran:
 
@@ -54,22 +46,15 @@ What was settled when the program was written rather than asked while it ran:
 
 What the venue declares of its order entry that this program does not run, and why:
 
+- nnf_order_entry: order_entry_request_message has no field fields.order_entry_body.st_order_flags.ioc where a program can find it
 - nnf_order_modification: it replaces an order, which needs what the order it replaces has executed and the side and display it was entered with, and the first of those is the engine's to say
 - the 6 responses it declares: each answers a client from an event of the engine and what the gateway remembers of the order, and a program reading one stream and writing one has the client's requests to read and the engine to write to, and neither the engine's events nor the client the other way round
 
-Each run is a client's packets and what the gateway wrote for them. A run nobody logged in for is published with nothing written, because declining is half of what a gate does:
-
-| Run | Requests | Bytes written |
-| --- | ---: | ---: |
-| `crossing` | 3 | 135 |
-| `cancelling` | 3 | 117 |
-| `unadmitted` | 3 | 0 |
-| `day` | 8 | 342 |
-| `immediate` | 3 | 135 |
+No run is published for it. crossing: the order entry binds no request that admits an order
 
 ## Market
 
-`NseFo.Market.bf` reads the internal order stream Nse Futures and Options Basic declares — `Nse.NseFo.BasicMatchingEngine.Ipc.v2026.Basic` — holds a book of price levels on each side, matches them whenever they cross, and writes the venue's own messages back out.
+`NseFo.Market.bf` reads the internal order stream Nse Futures and Options Basic declares — `NseIndia.NseFo.BasicMatchingEngine.Ipc.v2026.Basic` — holds a book of price levels on each side, matches them whenever they cross, and writes the venue's own messages back out.
 
 What was settled when the program was written rather than asked while it ran:
 
@@ -93,50 +78,10 @@ Each run below is published as a `.frame` of the orders put to it and a `.wrote`
 | `eliminating` | 5 | 2 | 0 |
 | `day` | 7 | 4 | 0 |
 | `replacing` | 4 | 1 | 0 |
-| `entered-crossing` | 3 | 1 | 0 |
-| `entered-cancelling` | 3 | 0 | 0 |
-| `entered-day` | 8 | 4 | 0 |
-| `entered-immediate` | 3 | 1 | 0 |
 
-## Responder
-
-`NseFo.Responder.bf` writes what a client is answered with, in `Nse.NseFo.OrderEntry.Nnf.v9.50`: each event of the engine's the venue's transforms declare an answer for, as that answer. An answer is written from two things at once - the engine's event, and what the client entered of the order it is about - and a program reads one input, so its input is the two joined: the client's packets exactly as the gateway read them, a packet stating no length, and then the venue's own events exactly as the market wrote them. A request is answered as it is read only where the venue answers one as it arrives - a reject for an order the gateway turns away, or a confirmation where the venue confirms an order as the gateway takes it. Otherwise the requests are read to remember each order entered, numbered as the gateway numbers them, which is how an event naming an order by its number finds what the client called it and whatever else of what it entered the answer carries back.
-
-What was settled when the program was written rather than asked while it ran:
-
-- serverpacket.servermessage.messageheader.traderid names the user, and is written as the client the venue declares, 10001
-- serverpacket.servermessage.messageheader.errorcode is in every packet and nothing says what it holds, so it is written as the value its model states for a field left unset, No Error
-- serverpacket.servermessage.messageheader.timestamp1 is in every packet and nothing says what it holds, so it is written as the value its model states for a field left unset, No Value
-- serverpacket.servermessage.messageheader.timestamp2 is in every packet and nothing says what it holds, so it is written as the value its model states for a field left unset, No Value
-- serverpacket.servermessage.servermessagepayload.orderconfirmationmessage.orderentrybody.traderid names the user, and is written as the client the venue declares, 10001
-- serverpacket.servermessage.servermessagepayload.ordercancellationconfirmationmessage.cancellationconfirmationbody.orderentrybody.traderid names the user, and is written as the client the venue declares, 10001
-- it reads the client's requests first and the engine's events after them, in one input: the requests end at a packet stating no length, which is where the gateway beside it stops reading too, and everything after that is the engine's
-- an answer is written as what it answers is read: a reject as its request is, and so ahead of every answer to an event, and an answer to an event after the last request; answers to one event are written in the order the venue's transforms declare them
-- it remembers the first 16 orders of a connection, as the gateway beside it does and because a tape cannot grow; an event naming a later order is read and not answered
-
-What the venue declares of its answers that this program does not write, and why:
-
-- nnf_modification_confirmation: it answers order_modification_request_message, which is not the request an order is entered by, and only what was entered of an order is kept
-
-Each run is the gateway's run of the same name and what the market wrote for it, joined, and the answers this wrote:
-
-| Run | Bytes of requests | Bytes of events | Answers | Bytes written |
-| --- | ---: | ---: | ---: | ---: |
-| `crossing` | 1,626 | 275 | 5 | 1,540 |
-| `cancelling` | 1,626 | 180 | 3 | 948 |
-| `day` | 3,206 | 704 | 16 | 4,896 |
-| `immediate` | 1,626 | 276 | 6 | 1,856 |
-
-From the root of the repository, the same join made by hand - the client's requests, the packet stating no length, and what the gateway and the market make of those requests:
-
-```
-xxd -r -p < brainfuck/exchanges/nsefo/runs/gateway/crossing.frame > requests
-( cat requests; printf '\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0'; bf brainfuck/exchanges/nsefo/NseFo.Gateway.bf < requests | bf brainfuck/exchanges/nsefo/NseFo.Market.bf ) \
-  | bf brainfuck/exchanges/nsefo/NseFo.Responder.bf | xxd -p
-```
 ## Feeds
 
-`NseFo.Mtbt.Feed.bf` reads the venue's own events and writes each one the venue's transforms name as a packet of `Nse.NseFo.Mtbt.Tbt.v7.1`, one message to a packet. It writes 7 of the 7 events the venue declares for this feed.
+`NseFo.Mtbt.Feed.bf` reads the venue's own events and writes each one the venue's transforms name as a packet of `NseIndia.NseFo.Mtbt.Tbt.v7.1`, one message to a packet. It writes 7 of the 7 events the venue declares for this feed.
 
 What was settled when the program was written rather than asked while it ran:
 
@@ -155,14 +100,10 @@ Each run is what the market wrote for the run of the same name, and the packets 
 | `eliminating` | 9 |
 | `day` | 12 |
 | `replacing` | 4 |
-| `entered-crossing` | 4 |
-| `entered-cancelling` | 3 |
-| `entered-day` | 12 |
-| `entered-immediate` | 5 |
 
 ## Session
 
-`NseFo.Nnf.bf` runs the chart `Nse.Nnf` over `Nse.NseFo.OrderEntry.Nnf.v9.50`: it reads the other end's packets from standard input, holds a state, and writes the answers the chart says to write.
+`NseFo.Nnf.bf` runs the chart `NseIndia.Nnf` over `NseIndia.NseFo.OrderEntry.Nnf.v9.50`: it reads the other end's packets from standard input, holds a state, and writes the answers the chart says to write.
 
 What was settled when the program was written rather than asked while it ran:
 
@@ -183,7 +124,7 @@ One run per transition of the chart, named for the state it rests in and the pac
 | `SignedOn.SessionLogout` | 1 |
 | `SignedOn.SessionHeartbeat` | 1 |
 
-`NseFo.NnfDirect.bf` runs the chart `Nse.Nnf` over `Nse.NseFo.OrderEntry.NnfDirect.v9.50.Basic`: it reads the other end's packets from standard input, holds a state, and writes the answers the chart says to write.
+`NseFo.NnfDirect.bf` runs the chart `NseIndia.Nnf` over `NseIndia.NseFo.OrderEntry.NnfDirect.v9.50.Basic`: it reads the other end's packets from standard input, holds a state, and writes the answers the chart says to write.
 
 What was settled when the program was written rather than asked while it ran:
 
@@ -210,9 +151,9 @@ One run per transition of the chart, named for the state it rests in and the pac
 | --- | --- | ---: |
 | `NseFo.Nnf.bf` | the venue's handshake | 3 |
 | `NseFo.NnfDirect.bf` | the venue's handshake | 3 |
-| `NseFo.Gateway.bf` | the venue's order entry, under its session chart | 5 |
-| `NseFo.Market.bf` | the venue's book and the matching over it | 10 |
-| `NseFo.Mtbt.Feed.bf` | the venue's Mtbt feed | 10 |
+| `NseFo.Gateway.bf` | the venue's order entry, under its session chart | 0 |
+| `NseFo.Market.bf` | the venue's book and the matching over it | 6 |
+| `NseFo.Mtbt.Feed.bf` | the venue's Mtbt feed | 6 |
 
 Under `runs/`, in a folder named for each program, is a `.frame` per run, holding the bytes it was given as hexadecimal, and a `.wrote` holding what it wrote for them. Those are what `check.py` runs. A market also publishes a `.messages.json`, which is what it reads and writes flattened out of its model — that is what lets `run.py` build an order of your own rather than only replay what shipped.
 
@@ -222,9 +163,8 @@ Under `runs/`, in a folder named for each program, is a `.frame` per run, holdin
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | `NseFo.Nnf.bf` | 2,696 | 1,158 | 2,933 | 2,946 | 718 | 718 | 283 | 99 | 11,551 |
 | `NseFo.NnfDirect.bf` | 2,735 | 1,197 | 2,927 | 2,940 | 718 | 718 | 289 | 67 | 11,591 |
-| `NseFo.Gateway.bf` | 18,190 | 31,421 | 625,001 | 625,049 | 34,714 | 34,714 | 83 | 641 | 1,369,813 |
+| `NseFo.Gateway.bf` | 8,411 | 13,844 | 244,489 | 244,537 | 15,679 | 15,679 | 27 | 194 | 542,860 |
 | `NseFo.Market.bf` | 559,504 | 161,885 | 18,749,316 | 18,750,216 | 186,606 | 186,606 | 521 | 153 | 38,594,807 |
-| `NseFo.Responder.bf` | 30,877 | 42,742 | 3,057,658 | 3,057,728 | 46,659 | 46,659 | 1,540 | 538 | 6,284,401 |
 | `NseFo.Mtbt.Feed.bf` | 46,074 | 39,521 | 543,315 | 543,745 | 30,518 | 30,518 | 273 | 221 | 1,234,185 |
 
 ## Running

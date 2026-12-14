@@ -8,7 +8,7 @@ A venue is declared as components that talk through one internal protocol, and e
 
 | Program | Reads | Writes | What happens |
 | --- | --- | --- | --- |
-| `IexEquities.Gateway.bf` | `Iex.IexEquities.OrderEntry.Fix.v2.91` | `Iex.IexEquities.BasicMatchingEngine.Ipc.v2026` | a client's requests become the venue's own orders, under the session chart |
+| `IexEquities.Gateway.bf` | `Iex.IexEquities.OrderEntry.Fix.v3.12` | `Iex.IexEquities.BasicMatchingEngine.Ipc.v2026` | a client's requests become the venue's own orders, under the session chart |
 | `IexEquities.Market.bf` | `Iex.IexEquities.BasicMatchingEngine.Ipc.v2026` | `Iex.IexEquities.BasicMatchingEngine.Ipc.v2026` | the venue's own orders become its own events, by the trading chart |
 | `IexEquities.DeepPlus.Feed.bf` | `Iex.IexEquities.BasicMatchingEngine.Ipc.v2026` | `Iex.IexEquities.DeepPlus.IexTp.v1.05` | the venue's own events become market data, by the transforms |
 
@@ -36,12 +36,12 @@ What the venue says it speaks, read from its own declaration and not kept as a l
 
 - Ipc `Iex.IexEquities.BasicMatchingEngine.Ipc.v2026`
 - Engine `Iex.IexEquities.Equities.Basic.TradingSession`
-- OrderEntry `Iex.IexEquities.OrderEntry.Fix.v2.91`, session `Fix`
+- OrderEntry `Iex.IexEquities.OrderEntry.Fix.v3.12`, session `Fix`
 - Feed `Iex.IexEquities.DeepPlus.IexTp.v1.05`
 
 ## Gateway
 
-`IexEquities.Gateway.bf` reads a client's packets in `Iex.IexEquities.OrderEntry.Fix.v2.91` and writes each request the venue's transforms name as one of the venue's own messages, which is what the market reads. It follows the session the venue's chart states, so a request is admitted only where that chart receives one.
+`IexEquities.Gateway.bf` reads a client's packets in `Iex.IexEquities.OrderEntry.Fix.v3.12` and writes each request the venue's transforms name as one of the venue's own messages, which is what the market reads. It follows the session the venue's chart states, so a request is admitted only where that chart receives one.
 
 What was settled when the program was written rather than asked while it ran:
 
@@ -136,7 +136,7 @@ Each run is what the market wrote for the run of the same name, and the packets 
 
 ## Session
 
-`IexEquities.Fix.bf` runs the chart `Iex.IexEquities.Fix` over `Iex.IexEquities.OrderEntry.Fix.v2.91`: it reads the other end's FIX messages from standard input, holds a state, and writes the answers the chart says to write.
+`IexEquities.Fix.bf` runs the chart `Iex.IexEquities.Fix` over `Iex.IexEquities.OrderEntry.Fix.v3.12`: it reads the other end's FIX messages from standard input, holds a state, and writes the answers the chart says to write.
 
 What was settled when the program was written rather than asked while it ran:
 

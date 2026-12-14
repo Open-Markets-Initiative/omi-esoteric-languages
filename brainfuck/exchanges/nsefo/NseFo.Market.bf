@@ -1,7 +1,7 @@
 Exchange: NseFo
 Market: internal order book
-Protocol: Nse NseFo BasicMatchingEngine Ipc v2026 Basic
-Nse NseFo BasicMatchingEngine Ipc v2026 Basic: an order book over 32 levels 9984 to 10015
+Protocol: NseIndia NseFo BasicMatchingEngine Ipc v2026 Basic
+NseIndia NseFo BasicMatchingEngine Ipc v2026 Basic: an order book over 32 levels 9984 to 10015
 the book holds the 32 prices from 9984 to 10015 which is the band of the declared reference 10000; a price outside it is refused
 a refusal for a limit of this engine's own a price outside the band a side that remembers no more orders a cancel naming no order it holds is written with the venue's reason for Phase because every reason the protocol states is marked for something else and it states none for anything else: a stated simplification and the nearest of the venue's words rather than one of its own
 a level holds one summed quantity and remembers the identifier of the last order to rest there so orders sharing a price are not held apart; the symbol is read and reported but not held so one security is traded

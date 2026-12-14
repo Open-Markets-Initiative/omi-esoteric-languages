@@ -1,8 +1,8 @@
 Exchange: NseFo
 Feed: Mtbt
-Reads: Nse NseFo BasicMatchingEngine Ipc v2026 Basic
-Writes: Nse NseFo Mtbt Tbt v7 1
-Nse NseFo Mtbt Tbt v7 1: Mtbt written from the events of Nse NseFo BasicMatchingEngine Ipc v2026 Basic
+Reads: NseIndia NseFo BasicMatchingEngine Ipc v2026 Basic
+Writes: NseIndia NseFo Mtbt Tbt v7 1
+NseIndia NseFo Mtbt Tbt v7 1: Mtbt written from the events of NseIndia NseFo BasicMatchingEngine Ipc v2026 Basic
 >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
 >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
 >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>

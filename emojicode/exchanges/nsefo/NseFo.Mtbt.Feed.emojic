@@ -1,15 +1,15 @@
 💭🔜
   Exchange: NseFo
   Feed: Mtbt
-  Reads: Nse.NseFo.BasicMatchingEngine.Ipc.v2026.Basic
-  Writes: Nse.NseFo.Mtbt.Tbt.v7.1
+  Reads: NseIndia.NseFo.BasicMatchingEngine.Ipc.v2026.Basic
+  Writes: NseIndia.NseFo.Mtbt.Tbt.v7.1
   Generated. It reads the venue's own events, as the market beside it writes them, and writes each one the venue's transforms name as a packet of this feed, one message to a packet and one packet after another. The events to read are this program's first argument and the file to write is its second, because Emojicode has no standard input.
 🔚💭
 
 📦 files 🏠
 
 🏁 🍇
-  💭 one stream of packet of Nse.NseFo.BasicMatchingEngine.Ipc.v2026.Basic, a message at a time, and packet of Nse.NseFo.Mtbt.Tbt.v7.1 back out
+  💭 one stream of packet of NseIndia.NseFo.BasicMatchingEngine.Ipc.v2026.Basic, a message at a time, and packet of NseIndia.NseFo.Mtbt.Tbt.v7.1 back out
 
   🎞 🐇💻❗️ ➡️ arguments
   🐽 arguments 1❗️ ➡️ framePath

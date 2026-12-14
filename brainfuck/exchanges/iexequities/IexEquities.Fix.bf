@@ -1,7 +1,7 @@
 Exchange: IexEquities
 Session: Fix
-Protocol: Iex IexEquities OrderEntry Fix v2 91
-Iex IexEquities Fix over Iex IexEquities OrderEntry Fix v2 91 as IEXG: rests in 0=NotLoggedOn 1=Authenticating 2=InStep 3=Behind 4=LoggingOut 5=Disconnected
+Protocol: Iex IexEquities OrderEntry Fix v3 12
+Iex IexEquities Fix over Iex IexEquities OrderEntry Fix v3 12 as IEXG: rests in 0=NotLoggedOn 1=Authenticating 2=InStep 3=Behind 4=LoggingOut 5=Disconnected
 Sent keeps what this side sends when a service asks it to send something and nothing asks: so it is always empty and a resend is answered with one gap fill for the whole run asked for as the chart says a number it did not keep is
 CompId who this side is is 'IEXG': the comp id the venue declares its order entry under
 every message this side sends says it was sent at the venue's open on the day its runs are said to happen since a program reading one stream and writing one has no clock

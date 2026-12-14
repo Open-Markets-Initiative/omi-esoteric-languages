@@ -10,7 +10,7 @@ What the venue says it speaks, read from its own declaration and not kept as a l
 
 - Ipc `Iex.IexEquities.BasicMatchingEngine.Ipc.v2026`
 - Engine `Iex.IexEquities.Equities.Basic.TradingSession`
-- OrderEntry `Iex.IexEquities.OrderEntry.Fix.v2.91`, session `Fix`
+- OrderEntry `Iex.IexEquities.OrderEntry.Fix.v3.12`, session `Fix`
 - Feed `Iex.IexEquities.DeepPlus.IexTp.v1.05`
 
 ## The venue, end to end
@@ -19,7 +19,7 @@ A venue is declared as components that talk through one internal protocol, and e
 
 | Program | Reads | Writes | What happens |
 | --- | --- | --- | --- |
-| `IexEquities.Gateway.emojic` | `Iex.IexEquities.OrderEntry.Fix.v2.91` | `Iex.IexEquities.BasicMatchingEngine.Ipc.v2026` | a client's requests become the venue's own orders, under the session chart |
+| `IexEquities.Gateway.emojic` | `Iex.IexEquities.OrderEntry.Fix.v3.12` | `Iex.IexEquities.BasicMatchingEngine.Ipc.v2026` | a client's requests become the venue's own orders, under the session chart |
 | `IexEquities.Market.emojic` | `Iex.IexEquities.BasicMatchingEngine.Ipc.v2026` | `Iex.IexEquities.BasicMatchingEngine.Ipc.v2026` | the venue's own orders become its own events, by the trading chart |
 | `IexEquities.DeepPlus.Feed.emojic` | `Iex.IexEquities.BasicMatchingEngine.Ipc.v2026` | `Iex.IexEquities.DeepPlus.IexTp.v1.05` | the venue's own events become market data, by the transforms |
 
@@ -42,7 +42,7 @@ Every such join is stated in `manifest.json` at the root, as two files that hold
 
 ## Gateway
 
-`IexEquities.Gateway.emojic` reads a client's packets in `Iex.IexEquities.OrderEntry.Fix.v2.91` and writes each request the venue's transforms name as one of the venue's own messages, which is what the market reads. It follows the session the venue's chart states, so a request is admitted only where that chart receives one.
+`IexEquities.Gateway.emojic` reads a client's packets in `Iex.IexEquities.OrderEntry.Fix.v3.12` and writes each request the venue's transforms name as one of the venue's own messages, which is what the market reads. It follows the session the venue's chart states, so a request is admitted only where that chart receives one.
 
 What was settled when the program was written rather than asked while it ran:
 
@@ -133,7 +133,7 @@ Each run is what the market should write for the run of the same name, and the p
 
 ## Session
 
-`IexEquities.Fix.emojic` runs the chart `Iex.IexEquities.Fix` over `Iex.IexEquities.OrderEntry.Fix.v2.91`: it reads the other end's FIX messages out of the file named by its first argument, holds the state the connection is in and the data the chart says it keeps, and writes the venue's own answers to the file named by its second.
+`IexEquities.Fix.emojic` runs the chart `Iex.IexEquities.Fix` over `Iex.IexEquities.OrderEntry.Fix.v3.12`: it reads the other end's FIX messages out of the file named by its first argument, holds the state the connection is in and the data the chart says it keeps, and writes the venue's own answers to the file named by its second.
 
 **It reads the message that arrived.** A reply field can be filled from a field of the message that asked for it, and a guard can be run on one — so where the chart tells two answers apart by what the other end asked for, the program runs that guard rather than having it settled before it started. The runs below are named for the way each one takes, so a chart that states more than one way of answering a message publishes a run for each.
 

@@ -2,8 +2,8 @@
   "venue": "NseFo",
   "program": "NseFo.Mtbt.Feed.packets.json",
   "feed": "Mtbt",
-  "protocol": "Nse.NseFo.Mtbt.Tbt.v7.1",
-  "reads": "Nse.NseFo.BasicMatchingEngine.Ipc.v2026.Basic",
+  "protocol": "NseIndia.NseFo.Mtbt.Tbt.v7.1",
+  "reads": "NseIndia.NseFo.BasicMatchingEngine.Ipc.v2026.Basic",
   "packets": [
     {
       "named": "New Order Message",

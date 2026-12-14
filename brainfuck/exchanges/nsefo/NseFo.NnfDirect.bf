@@ -1,7 +1,7 @@
 Exchange: NseFo
 Session: Nnf
-Protocol: Nse NseFo OrderEntry NnfDirect v9 50 Basic
-Nse Nnf over Nse NseFo OrderEntry NnfDirect v9 50 Basic server side: reads clientpacket clientdirectpacket writes serverpacket serverdirectpacket
+Protocol: NseIndia NseFo OrderEntry NnfDirect v9 50 Basic
+NseIndia Nnf over NseIndia NseFo OrderEntry NnfDirect v9 50 Basic server side: reads clientpacket clientdirectpacket writes serverpacket serverdirectpacket
 rests in 0=NotSignedOn 1=SignedOn
 Authenticating: Handler Login Accepted is taken as the chart writes it so the program never asks
 [-]>,>,>>>>>>>>>>>[-][-]>[-]>[-]<<<<<<<<<<<<<[->>>>>>>>>>>>+>+<<
