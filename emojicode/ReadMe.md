@@ -100,59 +100,59 @@ The runs cover an order crossing one level and resting the remainder, **an order
 
 ## What the programs are made of
 
-Every emoji of the 29 programs here, 345,051 of them and 49 different, counted off the files as they are published, most used first. Where the generator writes one under a name of its own, the name is given; the rest are written only as part of something longer, or only in the header a program opens with.
+Every emoji of the 31 programs here, 394,213 of them and 49 different, counted off the files as they are published, most used first. Where the generator writes one under a name of its own, the name is given; the rest are written only as part of something longer, or only in the header a program opens with.
 
 | Emoji | The generator's name for it | Count | Share |
 | --- | --- | ---: | ---: |
-| ➡️ | Into | 88,150 | 25.5% |
-| 🖍 | Over | 87,899 | 25.5% |
-| ➕ | Joins | 47,683 | 13.8% |
-| ❗️ | Call | 30,384 | 8.8% |
-| 🔤 | Quote | 20,764 | 6.0% |
-| 🔪 | Slice | 14,588 | 4.2% |
-| 💭 | Note | 13,017 | 3.8% |
-| 📇 | Data, Reads | 10,430 | 3.0% |
-| ⭕ | And | 9,774 | 2.8% |
-| 👉 | Shifted | 4,751 | 1.4% |
-| 🐽 | At | 2,177 | 0.6% |
-| 🍇 | Opens | 1,936 | 0.6% |
-| 🍉 | Closes | 1,936 | 0.6% |
-| 🔢 | Integer | 1,925 | 0.6% |
-| ✖ | Scales | 1,895 | 0.5% |
-| ↪️ | If | 1,475 | 0.4% |
-| 🙌 | Same | 1,120 | 0.3% |
-| 🐻 | Adds | 1,084 | 0.3% |
-| 🆕 | Creates | 987 | 0.3% |
-| 🙅 | Else | 686 | 0.2% |
-| ▶️ | Above | 472 | 0.1% |
-| ➖ | Takes | 309 | 0.1% |
-| 🔁 | Repeat | 192 | 0.1% |
-| ◀️ | Under | 140 | 0.0% |
-| ❓ | Ask | 129 | 0.0% |
-| 📏 | Length | 129 | 0.0% |
-| 🚮 | Remainder | 108 | 0.0% |
-| 🐇 | OfType | 87 | 0.0% |
-| ⏩ | Upto | 84 | 0.0% |
-| 🔂 | Counting | 84 | 0.0% |
-| ➗ | Divides | 77 | 0.0% |
-| 🍺 | Unwrap | 58 | 0.0% |
-| 📄 | File | 58 | 0.0% |
-| 🍆 | Closing | 51 | 0.0% |
-| 🐚 | Opening | 51 | 0.0% |
-| 💧 | Byte | 38 | 0.0% |
-| 🍨 | List | 32 | 0.0% |
-| 🎞 | Arguments | 29 | 0.0% |
-| 🏁 | Start | 29 | 0.0% |
-| 🏠 | Namespace | 29 | 0.0% |
-| 💻 | System | 29 | 0.0% |
-| 📦 | Import | 29 | 0.0% |
-| 📻 | Writes | 29 | 0.0% |
-| 🔚 |  | 29 | 0.0% |
-| 🔜 |  | 29 | 0.0% |
-| ☣️ | Unsafe | 19 | 0.0% |
-| 🧠 | Memory | 19 | 0.0% |
+| ➡️ | Into | 97,309 | 24.7% |
+| 🖍 | Over | 97,038 | 24.6% |
+| ➕ | Joins | 54,588 | 13.8% |
+| ❗️ | Call | 37,109 | 9.4% |
+| 🔤 | Quote | 23,472 | 6.0% |
+| 🔪 | Slice | 17,772 | 4.5% |
+| 💭 | Note | 13,695 | 3.5% |
+| 📇 | Data, Reads | 11,788 | 3.0% |
+| ⭕ | And | 10,694 | 2.7% |
+| 👉 | Shifted | 4,760 | 1.2% |
+| 🐽 | At | 3,359 | 0.9% |
+| 🍇 | Opens | 2,966 | 0.8% |
+| 🍉 | Closes | 2,966 | 0.8% |
+| 🔢 | Integer | 2,858 | 0.7% |
+| ✖ | Scales | 2,834 | 0.7% |
+| ↪️ | If | 2,208 | 0.6% |
+| 🙌 | Same | 1,418 | 0.4% |
+| 🆕 | Creates | 1,291 | 0.3% |
+| 🐻 | Adds | 1,118 | 0.3% |
+| ▶️ | Above | 1,038 | 0.3% |
+| 🙅 | Else | 789 | 0.2% |
+| ➗ | Divides | 426 | 0.1% |
+| 🚮 | Remainder | 398 | 0.1% |
+| ➖ | Takes | 391 | 0.1% |
+| 🔁 | Repeat | 357 | 0.1% |
+| ◀️ | Under | 201 | 0.1% |
+| ❓ | Ask | 172 | 0.0% |
+| 📏 | Length | 172 | 0.0% |
+| ⏩ | Upto | 110 | 0.0% |
+| 🔂 | Counting | 110 | 0.0% |
+| 🐇 | OfType | 93 | 0.0% |
+| 🍆 | Closing | 85 | 0.0% |
+| 🐚 | Opening | 85 | 0.0% |
+| 🍨 | List | 64 | 0.0% |
+| 🍺 | Unwrap | 62 | 0.0% |
+| 📄 | File | 62 | 0.0% |
+| 💧 | Byte | 42 | 0.0% |
+| 🎞 | Arguments | 31 | 0.0% |
+| 🏁 | Start | 31 | 0.0% |
+| 🏠 | Namespace | 31 | 0.0% |
+| 💻 | System | 31 | 0.0% |
+| 📦 | Import | 31 | 0.0% |
+| 📻 | Writes | 31 | 0.0% |
+| 🔚 |  | 31 | 0.0% |
+| 🔜 |  | 31 | 0.0% |
+| ☣️ | Unsafe | 21 | 0.0% |
+| 🧠 | Memory | 21 | 0.0% |
 | ❌ | Escape | 15 | 0.0% |
-| 🤝 | Both | 6 | 0.0% |
+| 🤝 | Both | 8 | 0.0% |
 
 ## Testing
 
@@ -182,17 +182,17 @@ Updates are greatly appreciated; however, this entire repository is source gener
 
 | Kind | Programs | Runs |
 | --- | ---: | ---: |
-| decoder | 15 | 185 |
+| decoder | 15 | 244 |
 | session | 4 | 41 |
-| gateway | 3 | 13 |
-| market | 3 | 32 |
-| responder | 1 | 7 |
-| feed | 3 | 32 |
-| All | 29 | 310 |
+| gateway | 3 | 20 |
+| market | 3 | 38 |
+| responder | 3 | 17 |
+| feed | 3 | 38 |
+| All | 31 | 398 |
 
 | Protocol decoders | Characters in them | Reading every field the model states | Frames | Recorded from the wire |
 | --- | --- | --- | --- | --- |
-| 15 | 2,796,899 | 11 of 15 | 185 | 33 |
+| 15 | 2,934,617 | 15 of 15 | 244 | 33 |
 
 ## Open Markets Initiative
 

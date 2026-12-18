@@ -3408,6 +3408,56 @@
     wrote ➕ newline ➡️ 🖍 wrote
     position ➕ 4 ➡️ 🖍 position
 
+    💭 serverpacket.serverdirectpacket.serverpacketbody.servermessagedata.servermessagepayload.orderconfirmationmessage.orderentrybody.goodtilldate: on its own value, which is Good Till Date Seconds above 32767
+    position ➡️ 🖍 began
+    💭 its value, a byte at a time, each masked because a byte here is signed
+    0 ➡️ 🖍🆕 value6
+    began ➕ 0 ➡️ 🖍 cursor
+    🔢 🐽 frame cursor❗️❗️ ➡️ 🖍 raw
+    raw ⭕ 255 ➡️ 🖍 digit
+    value6 ✖ 256 ➡️ 🖍 value6
+    value6 ➕ digit ➡️ 🖍 value6
+    began ➕ 1 ➡️ 🖍 cursor
+    🔢 🐽 frame cursor❗️❗️ ➡️ 🖍 raw
+    raw ⭕ 255 ➡️ 🖍 digit
+    value6 ✖ 256 ➡️ 🖍 value6
+    value6 ➕ digit ➡️ 🖍 value6
+    began ➕ 2 ➡️ 🖍 cursor
+    🔢 🐽 frame cursor❗️❗️ ➡️ 🖍 raw
+    raw ⭕ 255 ➡️ 🖍 digit
+    value6 ✖ 256 ➡️ 🖍 value6
+    value6 ➕ digit ➡️ 🖍 value6
+    began ➕ 3 ➡️ 🖍 cursor
+    🔢 🐽 frame cursor❗️❗️ ➡️ 🖍 raw
+    raw ⭕ 255 ➡️ 🖍 digit
+    value6 ✖ 256 ➡️ 🖍 value6
+    value6 ➕ digit ➡️ 🖍 value6
+
+    ↪️ value6 ▶️ 2147483647 🍇
+      💭 below nought, and so above nothing
+      0 ➡️ 🖍 value6
+    🍉
+    ↪️ value6 ▶️ 32767 🍇
+      💭 goodtilldateseconds, 4 bytes
+      📇 🔤goodtilldateseconds=🔤❗️ ➡️ 🖍 named
+      wrote ➕ named ➡️ 🖍 wrote
+      🔪 frame position 4❗️ ➡️ 🖍 held
+      wrote ➕ held ➡️ 🖍 wrote
+      wrote ➕ newline ➡️ 🖍 wrote
+      position ➕ 4 ➡️ 🖍 position
+
+    🍉
+    🙅 🍇
+      💭 goodtilldays, 4 bytes
+      📇 🔤goodtilldays=🔤❗️ ➡️ 🖍 named
+      wrote ➕ named ➡️ 🖍 wrote
+      🔪 frame position 4❗️ ➡️ 🖍 held
+      wrote ➕ held ➡️ 🖍 wrote
+      wrote ➕ newline ➡️ 🖍 wrote
+      position ➕ 4 ➡️ 🖍 position
+
+    🍉
+
     💭 entrydatetime, 4 bytes
     📇 🔤entrydatetime=🔤❗️ ➡️ 🖍 named
     wrote ➕ named ➡️ 🖍 wrote
@@ -3978,6 +4028,56 @@
     wrote ➕ held ➡️ 🖍 wrote
     wrote ➕ newline ➡️ 🖍 wrote
     position ➕ 4 ➡️ 🖍 position
+
+    💭 serverpacket.serverdirectpacket.serverpacketbody.servermessagedata.servermessagepayload.ordermodificationconfirmationmessage.orderentrybody.goodtilldate: on its own value, which is Good Till Date Seconds above 32767
+    position ➡️ 🖍 began
+    💭 its value, a byte at a time, each masked because a byte here is signed
+    0 ➡️ 🖍🆕 value7
+    began ➕ 0 ➡️ 🖍 cursor
+    🔢 🐽 frame cursor❗️❗️ ➡️ 🖍 raw
+    raw ⭕ 255 ➡️ 🖍 digit
+    value7 ✖ 256 ➡️ 🖍 value7
+    value7 ➕ digit ➡️ 🖍 value7
+    began ➕ 1 ➡️ 🖍 cursor
+    🔢 🐽 frame cursor❗️❗️ ➡️ 🖍 raw
+    raw ⭕ 255 ➡️ 🖍 digit
+    value7 ✖ 256 ➡️ 🖍 value7
+    value7 ➕ digit ➡️ 🖍 value7
+    began ➕ 2 ➡️ 🖍 cursor
+    🔢 🐽 frame cursor❗️❗️ ➡️ 🖍 raw
+    raw ⭕ 255 ➡️ 🖍 digit
+    value7 ✖ 256 ➡️ 🖍 value7
+    value7 ➕ digit ➡️ 🖍 value7
+    began ➕ 3 ➡️ 🖍 cursor
+    🔢 🐽 frame cursor❗️❗️ ➡️ 🖍 raw
+    raw ⭕ 255 ➡️ 🖍 digit
+    value7 ✖ 256 ➡️ 🖍 value7
+    value7 ➕ digit ➡️ 🖍 value7
+
+    ↪️ value7 ▶️ 2147483647 🍇
+      💭 below nought, and so above nothing
+      0 ➡️ 🖍 value7
+    🍉
+    ↪️ value7 ▶️ 32767 🍇
+      💭 goodtilldateseconds, 4 bytes
+      📇 🔤goodtilldateseconds=🔤❗️ ➡️ 🖍 named
+      wrote ➕ named ➡️ 🖍 wrote
+      🔪 frame position 4❗️ ➡️ 🖍 held
+      wrote ➕ held ➡️ 🖍 wrote
+      wrote ➕ newline ➡️ 🖍 wrote
+      position ➕ 4 ➡️ 🖍 position
+
+    🍉
+    🙅 🍇
+      💭 goodtilldays, 4 bytes
+      📇 🔤goodtilldays=🔤❗️ ➡️ 🖍 named
+      wrote ➕ named ➡️ 🖍 wrote
+      🔪 frame position 4❗️ ➡️ 🖍 held
+      wrote ➕ held ➡️ 🖍 wrote
+      wrote ➕ newline ➡️ 🖍 wrote
+      position ➕ 4 ➡️ 🖍 position
+
+    🍉
 
     💭 entrydatetime, 4 bytes
     📇 🔤entrydatetime=🔤❗️ ➡️ 🖍 named
@@ -4550,6 +4650,56 @@
     wrote ➕ newline ➡️ 🖍 wrote
     position ➕ 4 ➡️ 🖍 position
 
+    💭 serverpacket.serverdirectpacket.serverpacketbody.servermessagedata.servermessagepayload.orderresponsemessage.orderentrybody.goodtilldate: on its own value, which is Good Till Date Seconds above 32767
+    position ➡️ 🖍 began
+    💭 its value, a byte at a time, each masked because a byte here is signed
+    0 ➡️ 🖍🆕 value8
+    began ➕ 0 ➡️ 🖍 cursor
+    🔢 🐽 frame cursor❗️❗️ ➡️ 🖍 raw
+    raw ⭕ 255 ➡️ 🖍 digit
+    value8 ✖ 256 ➡️ 🖍 value8
+    value8 ➕ digit ➡️ 🖍 value8
+    began ➕ 1 ➡️ 🖍 cursor
+    🔢 🐽 frame cursor❗️❗️ ➡️ 🖍 raw
+    raw ⭕ 255 ➡️ 🖍 digit
+    value8 ✖ 256 ➡️ 🖍 value8
+    value8 ➕ digit ➡️ 🖍 value8
+    began ➕ 2 ➡️ 🖍 cursor
+    🔢 🐽 frame cursor❗️❗️ ➡️ 🖍 raw
+    raw ⭕ 255 ➡️ 🖍 digit
+    value8 ✖ 256 ➡️ 🖍 value8
+    value8 ➕ digit ➡️ 🖍 value8
+    began ➕ 3 ➡️ 🖍 cursor
+    🔢 🐽 frame cursor❗️❗️ ➡️ 🖍 raw
+    raw ⭕ 255 ➡️ 🖍 digit
+    value8 ✖ 256 ➡️ 🖍 value8
+    value8 ➕ digit ➡️ 🖍 value8
+
+    ↪️ value8 ▶️ 2147483647 🍇
+      💭 below nought, and so above nothing
+      0 ➡️ 🖍 value8
+    🍉
+    ↪️ value8 ▶️ 32767 🍇
+      💭 goodtilldateseconds, 4 bytes
+      📇 🔤goodtilldateseconds=🔤❗️ ➡️ 🖍 named
+      wrote ➕ named ➡️ 🖍 wrote
+      🔪 frame position 4❗️ ➡️ 🖍 held
+      wrote ➕ held ➡️ 🖍 wrote
+      wrote ➕ newline ➡️ 🖍 wrote
+      position ➕ 4 ➡️ 🖍 position
+
+    🍉
+    🙅 🍇
+      💭 goodtilldays, 4 bytes
+      📇 🔤goodtilldays=🔤❗️ ➡️ 🖍 named
+      wrote ➕ named ➡️ 🖍 wrote
+      🔪 frame position 4❗️ ➡️ 🖍 held
+      wrote ➕ held ➡️ 🖍 wrote
+      wrote ➕ newline ➡️ 🖍 wrote
+      position ➕ 4 ➡️ 🖍 position
+
+    🍉
+
     💭 entrydatetime, 4 bytes
     📇 🔤entrydatetime=🔤❗️ ➡️ 🖍 named
     wrote ➕ named ➡️ 🖍 wrote
@@ -5120,6 +5270,56 @@
     wrote ➕ held ➡️ 🖍 wrote
     wrote ➕ newline ➡️ 🖍 wrote
     position ➕ 4 ➡️ 🖍 position
+
+    💭 serverpacket.serverdirectpacket.serverpacketbody.servermessagedata.servermessagepayload.orderresponsemessage.orderentrybody.goodtilldate: on its own value, which is Good Till Date Seconds above 32767
+    position ➡️ 🖍 began
+    💭 its value, a byte at a time, each masked because a byte here is signed
+    0 ➡️ 🖍🆕 value9
+    began ➕ 0 ➡️ 🖍 cursor
+    🔢 🐽 frame cursor❗️❗️ ➡️ 🖍 raw
+    raw ⭕ 255 ➡️ 🖍 digit
+    value9 ✖ 256 ➡️ 🖍 value9
+    value9 ➕ digit ➡️ 🖍 value9
+    began ➕ 1 ➡️ 🖍 cursor
+    🔢 🐽 frame cursor❗️❗️ ➡️ 🖍 raw
+    raw ⭕ 255 ➡️ 🖍 digit
+    value9 ✖ 256 ➡️ 🖍 value9
+    value9 ➕ digit ➡️ 🖍 value9
+    began ➕ 2 ➡️ 🖍 cursor
+    🔢 🐽 frame cursor❗️❗️ ➡️ 🖍 raw
+    raw ⭕ 255 ➡️ 🖍 digit
+    value9 ✖ 256 ➡️ 🖍 value9
+    value9 ➕ digit ➡️ 🖍 value9
+    began ➕ 3 ➡️ 🖍 cursor
+    🔢 🐽 frame cursor❗️❗️ ➡️ 🖍 raw
+    raw ⭕ 255 ➡️ 🖍 digit
+    value9 ✖ 256 ➡️ 🖍 value9
+    value9 ➕ digit ➡️ 🖍 value9
+
+    ↪️ value9 ▶️ 2147483647 🍇
+      💭 below nought, and so above nothing
+      0 ➡️ 🖍 value9
+    🍉
+    ↪️ value9 ▶️ 32767 🍇
+      💭 goodtilldateseconds, 4 bytes
+      📇 🔤goodtilldateseconds=🔤❗️ ➡️ 🖍 named
+      wrote ➕ named ➡️ 🖍 wrote
+      🔪 frame position 4❗️ ➡️ 🖍 held
+      wrote ➕ held ➡️ 🖍 wrote
+      wrote ➕ newline ➡️ 🖍 wrote
+      position ➕ 4 ➡️ 🖍 position
+
+    🍉
+    🙅 🍇
+      💭 goodtilldays, 4 bytes
+      📇 🔤goodtilldays=🔤❗️ ➡️ 🖍 named
+      wrote ➕ named ➡️ 🖍 wrote
+      🔪 frame position 4❗️ ➡️ 🖍 held
+      wrote ➕ held ➡️ 🖍 wrote
+      wrote ➕ newline ➡️ 🖍 wrote
+      position ➕ 4 ➡️ 🖍 position
+
+    🍉
 
     💭 entrydatetime, 4 bytes
     📇 🔤entrydatetime=🔤❗️ ➡️ 🖍 named
@@ -5692,6 +5892,56 @@
     wrote ➕ newline ➡️ 🖍 wrote
     position ➕ 4 ➡️ 🖍 position
 
+    💭 serverpacket.serverdirectpacket.serverpacketbody.servermessagedata.servermessagepayload.orderresponsemessage.orderentrybody.goodtilldate: on its own value, which is Good Till Date Seconds above 32767
+    position ➡️ 🖍 began
+    💭 its value, a byte at a time, each masked because a byte here is signed
+    0 ➡️ 🖍🆕 value10
+    began ➕ 0 ➡️ 🖍 cursor
+    🔢 🐽 frame cursor❗️❗️ ➡️ 🖍 raw
+    raw ⭕ 255 ➡️ 🖍 digit
+    value10 ✖ 256 ➡️ 🖍 value10
+    value10 ➕ digit ➡️ 🖍 value10
+    began ➕ 1 ➡️ 🖍 cursor
+    🔢 🐽 frame cursor❗️❗️ ➡️ 🖍 raw
+    raw ⭕ 255 ➡️ 🖍 digit
+    value10 ✖ 256 ➡️ 🖍 value10
+    value10 ➕ digit ➡️ 🖍 value10
+    began ➕ 2 ➡️ 🖍 cursor
+    🔢 🐽 frame cursor❗️❗️ ➡️ 🖍 raw
+    raw ⭕ 255 ➡️ 🖍 digit
+    value10 ✖ 256 ➡️ 🖍 value10
+    value10 ➕ digit ➡️ 🖍 value10
+    began ➕ 3 ➡️ 🖍 cursor
+    🔢 🐽 frame cursor❗️❗️ ➡️ 🖍 raw
+    raw ⭕ 255 ➡️ 🖍 digit
+    value10 ✖ 256 ➡️ 🖍 value10
+    value10 ➕ digit ➡️ 🖍 value10
+
+    ↪️ value10 ▶️ 2147483647 🍇
+      💭 below nought, and so above nothing
+      0 ➡️ 🖍 value10
+    🍉
+    ↪️ value10 ▶️ 32767 🍇
+      💭 goodtilldateseconds, 4 bytes
+      📇 🔤goodtilldateseconds=🔤❗️ ➡️ 🖍 named
+      wrote ➕ named ➡️ 🖍 wrote
+      🔪 frame position 4❗️ ➡️ 🖍 held
+      wrote ➕ held ➡️ 🖍 wrote
+      wrote ➕ newline ➡️ 🖍 wrote
+      position ➕ 4 ➡️ 🖍 position
+
+    🍉
+    🙅 🍇
+      💭 goodtilldays, 4 bytes
+      📇 🔤goodtilldays=🔤❗️ ➡️ 🖍 named
+      wrote ➕ named ➡️ 🖍 wrote
+      🔪 frame position 4❗️ ➡️ 🖍 held
+      wrote ➕ held ➡️ 🖍 wrote
+      wrote ➕ newline ➡️ 🖍 wrote
+      position ➕ 4 ➡️ 🖍 position
+
+    🍉
+
     💭 entrydatetime, 4 bytes
     📇 🔤entrydatetime=🔤❗️ ➡️ 🖍 named
     wrote ➕ named ➡️ 🖍 wrote
@@ -6262,6 +6512,56 @@
     wrote ➕ held ➡️ 🖍 wrote
     wrote ➕ newline ➡️ 🖍 wrote
     position ➕ 4 ➡️ 🖍 position
+
+    💭 serverpacket.serverdirectpacket.serverpacketbody.servermessagedata.servermessagepayload.orderresponsemessage.orderentrybody.goodtilldate: on its own value, which is Good Till Date Seconds above 32767
+    position ➡️ 🖍 began
+    💭 its value, a byte at a time, each masked because a byte here is signed
+    0 ➡️ 🖍🆕 value11
+    began ➕ 0 ➡️ 🖍 cursor
+    🔢 🐽 frame cursor❗️❗️ ➡️ 🖍 raw
+    raw ⭕ 255 ➡️ 🖍 digit
+    value11 ✖ 256 ➡️ 🖍 value11
+    value11 ➕ digit ➡️ 🖍 value11
+    began ➕ 1 ➡️ 🖍 cursor
+    🔢 🐽 frame cursor❗️❗️ ➡️ 🖍 raw
+    raw ⭕ 255 ➡️ 🖍 digit
+    value11 ✖ 256 ➡️ 🖍 value11
+    value11 ➕ digit ➡️ 🖍 value11
+    began ➕ 2 ➡️ 🖍 cursor
+    🔢 🐽 frame cursor❗️❗️ ➡️ 🖍 raw
+    raw ⭕ 255 ➡️ 🖍 digit
+    value11 ✖ 256 ➡️ 🖍 value11
+    value11 ➕ digit ➡️ 🖍 value11
+    began ➕ 3 ➡️ 🖍 cursor
+    🔢 🐽 frame cursor❗️❗️ ➡️ 🖍 raw
+    raw ⭕ 255 ➡️ 🖍 digit
+    value11 ✖ 256 ➡️ 🖍 value11
+    value11 ➕ digit ➡️ 🖍 value11
+
+    ↪️ value11 ▶️ 2147483647 🍇
+      💭 below nought, and so above nothing
+      0 ➡️ 🖍 value11
+    🍉
+    ↪️ value11 ▶️ 32767 🍇
+      💭 goodtilldateseconds, 4 bytes
+      📇 🔤goodtilldateseconds=🔤❗️ ➡️ 🖍 named
+      wrote ➕ named ➡️ 🖍 wrote
+      🔪 frame position 4❗️ ➡️ 🖍 held
+      wrote ➕ held ➡️ 🖍 wrote
+      wrote ➕ newline ➡️ 🖍 wrote
+      position ➕ 4 ➡️ 🖍 position
+
+    🍉
+    🙅 🍇
+      💭 goodtilldays, 4 bytes
+      📇 🔤goodtilldays=🔤❗️ ➡️ 🖍 named
+      wrote ➕ named ➡️ 🖍 wrote
+      🔪 frame position 4❗️ ➡️ 🖍 held
+      wrote ➕ held ➡️ 🖍 wrote
+      wrote ➕ newline ➡️ 🖍 wrote
+      position ➕ 4 ➡️ 🖍 position
+
+    🍉
 
     💭 entrydatetime, 4 bytes
     📇 🔤entrydatetime=🔤❗️ ➡️ 🖍 named
@@ -6834,6 +7134,56 @@
     wrote ➕ newline ➡️ 🖍 wrote
     position ➕ 4 ➡️ 🖍 position
 
+    💭 serverpacket.serverdirectpacket.serverpacketbody.servermessagedata.servermessagepayload.orderresponsemessage.orderentrybody.goodtilldate: on its own value, which is Good Till Date Seconds above 32767
+    position ➡️ 🖍 began
+    💭 its value, a byte at a time, each masked because a byte here is signed
+    0 ➡️ 🖍🆕 value12
+    began ➕ 0 ➡️ 🖍 cursor
+    🔢 🐽 frame cursor❗️❗️ ➡️ 🖍 raw
+    raw ⭕ 255 ➡️ 🖍 digit
+    value12 ✖ 256 ➡️ 🖍 value12
+    value12 ➕ digit ➡️ 🖍 value12
+    began ➕ 1 ➡️ 🖍 cursor
+    🔢 🐽 frame cursor❗️❗️ ➡️ 🖍 raw
+    raw ⭕ 255 ➡️ 🖍 digit
+    value12 ✖ 256 ➡️ 🖍 value12
+    value12 ➕ digit ➡️ 🖍 value12
+    began ➕ 2 ➡️ 🖍 cursor
+    🔢 🐽 frame cursor❗️❗️ ➡️ 🖍 raw
+    raw ⭕ 255 ➡️ 🖍 digit
+    value12 ✖ 256 ➡️ 🖍 value12
+    value12 ➕ digit ➡️ 🖍 value12
+    began ➕ 3 ➡️ 🖍 cursor
+    🔢 🐽 frame cursor❗️❗️ ➡️ 🖍 raw
+    raw ⭕ 255 ➡️ 🖍 digit
+    value12 ✖ 256 ➡️ 🖍 value12
+    value12 ➕ digit ➡️ 🖍 value12
+
+    ↪️ value12 ▶️ 2147483647 🍇
+      💭 below nought, and so above nothing
+      0 ➡️ 🖍 value12
+    🍉
+    ↪️ value12 ▶️ 32767 🍇
+      💭 goodtilldateseconds, 4 bytes
+      📇 🔤goodtilldateseconds=🔤❗️ ➡️ 🖍 named
+      wrote ➕ named ➡️ 🖍 wrote
+      🔪 frame position 4❗️ ➡️ 🖍 held
+      wrote ➕ held ➡️ 🖍 wrote
+      wrote ➕ newline ➡️ 🖍 wrote
+      position ➕ 4 ➡️ 🖍 position
+
+    🍉
+    🙅 🍇
+      💭 goodtilldays, 4 bytes
+      📇 🔤goodtilldays=🔤❗️ ➡️ 🖍 named
+      wrote ➕ named ➡️ 🖍 wrote
+      🔪 frame position 4❗️ ➡️ 🖍 held
+      wrote ➕ held ➡️ 🖍 wrote
+      wrote ➕ newline ➡️ 🖍 wrote
+      position ➕ 4 ➡️ 🖍 position
+
+    🍉
+
     💭 entrydatetime, 4 bytes
     📇 🔤entrydatetime=🔤❗️ ➡️ 🖍 named
     wrote ➕ named ➡️ 🖍 wrote
@@ -7404,6 +7754,56 @@
     wrote ➕ held ➡️ 🖍 wrote
     wrote ➕ newline ➡️ 🖍 wrote
     position ➕ 4 ➡️ 🖍 position
+
+    💭 serverpacket.serverdirectpacket.serverpacketbody.servermessagedata.servermessagepayload.orderresponsemessage.orderentrybody.goodtilldate: on its own value, which is Good Till Date Seconds above 32767
+    position ➡️ 🖍 began
+    💭 its value, a byte at a time, each masked because a byte here is signed
+    0 ➡️ 🖍🆕 value13
+    began ➕ 0 ➡️ 🖍 cursor
+    🔢 🐽 frame cursor❗️❗️ ➡️ 🖍 raw
+    raw ⭕ 255 ➡️ 🖍 digit
+    value13 ✖ 256 ➡️ 🖍 value13
+    value13 ➕ digit ➡️ 🖍 value13
+    began ➕ 1 ➡️ 🖍 cursor
+    🔢 🐽 frame cursor❗️❗️ ➡️ 🖍 raw
+    raw ⭕ 255 ➡️ 🖍 digit
+    value13 ✖ 256 ➡️ 🖍 value13
+    value13 ➕ digit ➡️ 🖍 value13
+    began ➕ 2 ➡️ 🖍 cursor
+    🔢 🐽 frame cursor❗️❗️ ➡️ 🖍 raw
+    raw ⭕ 255 ➡️ 🖍 digit
+    value13 ✖ 256 ➡️ 🖍 value13
+    value13 ➕ digit ➡️ 🖍 value13
+    began ➕ 3 ➡️ 🖍 cursor
+    🔢 🐽 frame cursor❗️❗️ ➡️ 🖍 raw
+    raw ⭕ 255 ➡️ 🖍 digit
+    value13 ✖ 256 ➡️ 🖍 value13
+    value13 ➕ digit ➡️ 🖍 value13
+
+    ↪️ value13 ▶️ 2147483647 🍇
+      💭 below nought, and so above nothing
+      0 ➡️ 🖍 value13
+    🍉
+    ↪️ value13 ▶️ 32767 🍇
+      💭 goodtilldateseconds, 4 bytes
+      📇 🔤goodtilldateseconds=🔤❗️ ➡️ 🖍 named
+      wrote ➕ named ➡️ 🖍 wrote
+      🔪 frame position 4❗️ ➡️ 🖍 held
+      wrote ➕ held ➡️ 🖍 wrote
+      wrote ➕ newline ➡️ 🖍 wrote
+      position ➕ 4 ➡️ 🖍 position
+
+    🍉
+    🙅 🍇
+      💭 goodtilldays, 4 bytes
+      📇 🔤goodtilldays=🔤❗️ ➡️ 🖍 named
+      wrote ➕ named ➡️ 🖍 wrote
+      🔪 frame position 4❗️ ➡️ 🖍 held
+      wrote ➕ held ➡️ 🖍 wrote
+      wrote ➕ newline ➡️ 🖍 wrote
+      position ➕ 4 ➡️ 🖍 position
+
+    🍉
 
     💭 entrydatetime, 4 bytes
     📇 🔤entrydatetime=🔤❗️ ➡️ 🖍 named
@@ -7980,6 +8380,56 @@
     wrote ➕ held ➡️ 🖍 wrote
     wrote ➕ newline ➡️ 🖍 wrote
     position ➕ 4 ➡️ 🖍 position
+
+    💭 serverpacket.serverdirectpacket.serverpacketbody.servermessagedata.servermessagepayload.spreadorderresponsemessage.spreadorderbody.goodtilldate1: on its own value, which is Good Till Date Seconds above 32767
+    position ➡️ 🖍 began
+    💭 its value, a byte at a time, each masked because a byte here is signed
+    0 ➡️ 🖍🆕 value14
+    began ➕ 0 ➡️ 🖍 cursor
+    🔢 🐽 frame cursor❗️❗️ ➡️ 🖍 raw
+    raw ⭕ 255 ➡️ 🖍 digit
+    value14 ✖ 256 ➡️ 🖍 value14
+    value14 ➕ digit ➡️ 🖍 value14
+    began ➕ 1 ➡️ 🖍 cursor
+    🔢 🐽 frame cursor❗️❗️ ➡️ 🖍 raw
+    raw ⭕ 255 ➡️ 🖍 digit
+    value14 ✖ 256 ➡️ 🖍 value14
+    value14 ➕ digit ➡️ 🖍 value14
+    began ➕ 2 ➡️ 🖍 cursor
+    🔢 🐽 frame cursor❗️❗️ ➡️ 🖍 raw
+    raw ⭕ 255 ➡️ 🖍 digit
+    value14 ✖ 256 ➡️ 🖍 value14
+    value14 ➕ digit ➡️ 🖍 value14
+    began ➕ 3 ➡️ 🖍 cursor
+    🔢 🐽 frame cursor❗️❗️ ➡️ 🖍 raw
+    raw ⭕ 255 ➡️ 🖍 digit
+    value14 ✖ 256 ➡️ 🖍 value14
+    value14 ➕ digit ➡️ 🖍 value14
+
+    ↪️ value14 ▶️ 2147483647 🍇
+      💭 below nought, and so above nothing
+      0 ➡️ 🖍 value14
+    🍉
+    ↪️ value14 ▶️ 32767 🍇
+      💭 goodtilldateseconds, 4 bytes
+      📇 🔤goodtilldateseconds=🔤❗️ ➡️ 🖍 named
+      wrote ➕ named ➡️ 🖍 wrote
+      🔪 frame position 4❗️ ➡️ 🖍 held
+      wrote ➕ held ➡️ 🖍 wrote
+      wrote ➕ newline ➡️ 🖍 wrote
+      position ➕ 4 ➡️ 🖍 position
+
+    🍉
+    🙅 🍇
+      💭 goodtilldays, 4 bytes
+      📇 🔤goodtilldays=🔤❗️ ➡️ 🖍 named
+      wrote ➕ named ➡️ 🖍 wrote
+      🔪 frame position 4❗️ ➡️ 🖍 held
+      wrote ➕ held ➡️ 🖍 wrote
+      wrote ➕ newline ➡️ 🖍 wrote
+      position ➕ 4 ➡️ 🖍 position
+
+    🍉
 
     💭 entrydatetime1, 4 bytes
     📇 🔤entrydatetime1=🔤❗️ ➡️ 🖍 named
@@ -8929,6 +9379,56 @@
     wrote ➕ newline ➡️ 🖍 wrote
     position ➕ 4 ➡️ 🖍 position
 
+    💭 serverpacket.serverdirectpacket.serverpacketbody.servermessagedata.servermessagepayload.spreadorderresponsemessage.spreadorderbody.goodtilldate1: on its own value, which is Good Till Date Seconds above 32767
+    position ➡️ 🖍 began
+    💭 its value, a byte at a time, each masked because a byte here is signed
+    0 ➡️ 🖍🆕 value15
+    began ➕ 0 ➡️ 🖍 cursor
+    🔢 🐽 frame cursor❗️❗️ ➡️ 🖍 raw
+    raw ⭕ 255 ➡️ 🖍 digit
+    value15 ✖ 256 ➡️ 🖍 value15
+    value15 ➕ digit ➡️ 🖍 value15
+    began ➕ 1 ➡️ 🖍 cursor
+    🔢 🐽 frame cursor❗️❗️ ➡️ 🖍 raw
+    raw ⭕ 255 ➡️ 🖍 digit
+    value15 ✖ 256 ➡️ 🖍 value15
+    value15 ➕ digit ➡️ 🖍 value15
+    began ➕ 2 ➡️ 🖍 cursor
+    🔢 🐽 frame cursor❗️❗️ ➡️ 🖍 raw
+    raw ⭕ 255 ➡️ 🖍 digit
+    value15 ✖ 256 ➡️ 🖍 value15
+    value15 ➕ digit ➡️ 🖍 value15
+    began ➕ 3 ➡️ 🖍 cursor
+    🔢 🐽 frame cursor❗️❗️ ➡️ 🖍 raw
+    raw ⭕ 255 ➡️ 🖍 digit
+    value15 ✖ 256 ➡️ 🖍 value15
+    value15 ➕ digit ➡️ 🖍 value15
+
+    ↪️ value15 ▶️ 2147483647 🍇
+      💭 below nought, and so above nothing
+      0 ➡️ 🖍 value15
+    🍉
+    ↪️ value15 ▶️ 32767 🍇
+      💭 goodtilldateseconds, 4 bytes
+      📇 🔤goodtilldateseconds=🔤❗️ ➡️ 🖍 named
+      wrote ➕ named ➡️ 🖍 wrote
+      🔪 frame position 4❗️ ➡️ 🖍 held
+      wrote ➕ held ➡️ 🖍 wrote
+      wrote ➕ newline ➡️ 🖍 wrote
+      position ➕ 4 ➡️ 🖍 position
+
+    🍉
+    🙅 🍇
+      💭 goodtilldays, 4 bytes
+      📇 🔤goodtilldays=🔤❗️ ➡️ 🖍 named
+      wrote ➕ named ➡️ 🖍 wrote
+      🔪 frame position 4❗️ ➡️ 🖍 held
+      wrote ➕ held ➡️ 🖍 wrote
+      wrote ➕ newline ➡️ 🖍 wrote
+      position ➕ 4 ➡️ 🖍 position
+
+    🍉
+
     💭 entrydatetime1, 4 bytes
     📇 🔤entrydatetime1=🔤❗️ ➡️ 🖍 named
     wrote ➕ named ➡️ 🖍 wrote
@@ -9876,6 +10376,56 @@
     wrote ➕ held ➡️ 🖍 wrote
     wrote ➕ newline ➡️ 🖍 wrote
     position ➕ 4 ➡️ 🖍 position
+
+    💭 serverpacket.serverdirectpacket.serverpacketbody.servermessagedata.servermessagepayload.spreadorderresponsemessage.spreadorderbody.goodtilldate1: on its own value, which is Good Till Date Seconds above 32767
+    position ➡️ 🖍 began
+    💭 its value, a byte at a time, each masked because a byte here is signed
+    0 ➡️ 🖍🆕 value16
+    began ➕ 0 ➡️ 🖍 cursor
+    🔢 🐽 frame cursor❗️❗️ ➡️ 🖍 raw
+    raw ⭕ 255 ➡️ 🖍 digit
+    value16 ✖ 256 ➡️ 🖍 value16
+    value16 ➕ digit ➡️ 🖍 value16
+    began ➕ 1 ➡️ 🖍 cursor
+    🔢 🐽 frame cursor❗️❗️ ➡️ 🖍 raw
+    raw ⭕ 255 ➡️ 🖍 digit
+    value16 ✖ 256 ➡️ 🖍 value16
+    value16 ➕ digit ➡️ 🖍 value16
+    began ➕ 2 ➡️ 🖍 cursor
+    🔢 🐽 frame cursor❗️❗️ ➡️ 🖍 raw
+    raw ⭕ 255 ➡️ 🖍 digit
+    value16 ✖ 256 ➡️ 🖍 value16
+    value16 ➕ digit ➡️ 🖍 value16
+    began ➕ 3 ➡️ 🖍 cursor
+    🔢 🐽 frame cursor❗️❗️ ➡️ 🖍 raw
+    raw ⭕ 255 ➡️ 🖍 digit
+    value16 ✖ 256 ➡️ 🖍 value16
+    value16 ➕ digit ➡️ 🖍 value16
+
+    ↪️ value16 ▶️ 2147483647 🍇
+      💭 below nought, and so above nothing
+      0 ➡️ 🖍 value16
+    🍉
+    ↪️ value16 ▶️ 32767 🍇
+      💭 goodtilldateseconds, 4 bytes
+      📇 🔤goodtilldateseconds=🔤❗️ ➡️ 🖍 named
+      wrote ➕ named ➡️ 🖍 wrote
+      🔪 frame position 4❗️ ➡️ 🖍 held
+      wrote ➕ held ➡️ 🖍 wrote
+      wrote ➕ newline ➡️ 🖍 wrote
+      position ➕ 4 ➡️ 🖍 position
+
+    🍉
+    🙅 🍇
+      💭 goodtilldays, 4 bytes
+      📇 🔤goodtilldays=🔤❗️ ➡️ 🖍 named
+      wrote ➕ named ➡️ 🖍 wrote
+      🔪 frame position 4❗️ ➡️ 🖍 held
+      wrote ➕ held ➡️ 🖍 wrote
+      wrote ➕ newline ➡️ 🖍 wrote
+      position ➕ 4 ➡️ 🖍 position
+
+    🍉
 
     💭 entrydatetime1, 4 bytes
     📇 🔤entrydatetime1=🔤❗️ ➡️ 🖍 named
@@ -10825,6 +11375,56 @@
     wrote ➕ newline ➡️ 🖍 wrote
     position ➕ 4 ➡️ 🖍 position
 
+    💭 serverpacket.serverdirectpacket.serverpacketbody.servermessagedata.servermessagepayload.spreadorderresponsemessage.spreadorderbody.goodtilldate1: on its own value, which is Good Till Date Seconds above 32767
+    position ➡️ 🖍 began
+    💭 its value, a byte at a time, each masked because a byte here is signed
+    0 ➡️ 🖍🆕 value17
+    began ➕ 0 ➡️ 🖍 cursor
+    🔢 🐽 frame cursor❗️❗️ ➡️ 🖍 raw
+    raw ⭕ 255 ➡️ 🖍 digit
+    value17 ✖ 256 ➡️ 🖍 value17
+    value17 ➕ digit ➡️ 🖍 value17
+    began ➕ 1 ➡️ 🖍 cursor
+    🔢 🐽 frame cursor❗️❗️ ➡️ 🖍 raw
+    raw ⭕ 255 ➡️ 🖍 digit
+    value17 ✖ 256 ➡️ 🖍 value17
+    value17 ➕ digit ➡️ 🖍 value17
+    began ➕ 2 ➡️ 🖍 cursor
+    🔢 🐽 frame cursor❗️❗️ ➡️ 🖍 raw
+    raw ⭕ 255 ➡️ 🖍 digit
+    value17 ✖ 256 ➡️ 🖍 value17
+    value17 ➕ digit ➡️ 🖍 value17
+    began ➕ 3 ➡️ 🖍 cursor
+    🔢 🐽 frame cursor❗️❗️ ➡️ 🖍 raw
+    raw ⭕ 255 ➡️ 🖍 digit
+    value17 ✖ 256 ➡️ 🖍 value17
+    value17 ➕ digit ➡️ 🖍 value17
+
+    ↪️ value17 ▶️ 2147483647 🍇
+      💭 below nought, and so above nothing
+      0 ➡️ 🖍 value17
+    🍉
+    ↪️ value17 ▶️ 32767 🍇
+      💭 goodtilldateseconds, 4 bytes
+      📇 🔤goodtilldateseconds=🔤❗️ ➡️ 🖍 named
+      wrote ➕ named ➡️ 🖍 wrote
+      🔪 frame position 4❗️ ➡️ 🖍 held
+      wrote ➕ held ➡️ 🖍 wrote
+      wrote ➕ newline ➡️ 🖍 wrote
+      position ➕ 4 ➡️ 🖍 position
+
+    🍉
+    🙅 🍇
+      💭 goodtilldays, 4 bytes
+      📇 🔤goodtilldays=🔤❗️ ➡️ 🖍 named
+      wrote ➕ named ➡️ 🖍 wrote
+      🔪 frame position 4❗️ ➡️ 🖍 held
+      wrote ➕ held ➡️ 🖍 wrote
+      wrote ➕ newline ➡️ 🖍 wrote
+      position ➕ 4 ➡️ 🖍 position
+
+    🍉
+
     💭 entrydatetime1, 4 bytes
     📇 🔤entrydatetime1=🔤❗️ ➡️ 🖍 named
     wrote ➕ named ➡️ 🖍 wrote
@@ -11772,6 +12372,56 @@
     wrote ➕ held ➡️ 🖍 wrote
     wrote ➕ newline ➡️ 🖍 wrote
     position ➕ 4 ➡️ 🖍 position
+
+    💭 serverpacket.serverdirectpacket.serverpacketbody.servermessagedata.servermessagepayload.spreadorderresponsemessage.spreadorderbody.goodtilldate1: on its own value, which is Good Till Date Seconds above 32767
+    position ➡️ 🖍 began
+    💭 its value, a byte at a time, each masked because a byte here is signed
+    0 ➡️ 🖍🆕 value18
+    began ➕ 0 ➡️ 🖍 cursor
+    🔢 🐽 frame cursor❗️❗️ ➡️ 🖍 raw
+    raw ⭕ 255 ➡️ 🖍 digit
+    value18 ✖ 256 ➡️ 🖍 value18
+    value18 ➕ digit ➡️ 🖍 value18
+    began ➕ 1 ➡️ 🖍 cursor
+    🔢 🐽 frame cursor❗️❗️ ➡️ 🖍 raw
+    raw ⭕ 255 ➡️ 🖍 digit
+    value18 ✖ 256 ➡️ 🖍 value18
+    value18 ➕ digit ➡️ 🖍 value18
+    began ➕ 2 ➡️ 🖍 cursor
+    🔢 🐽 frame cursor❗️❗️ ➡️ 🖍 raw
+    raw ⭕ 255 ➡️ 🖍 digit
+    value18 ✖ 256 ➡️ 🖍 value18
+    value18 ➕ digit ➡️ 🖍 value18
+    began ➕ 3 ➡️ 🖍 cursor
+    🔢 🐽 frame cursor❗️❗️ ➡️ 🖍 raw
+    raw ⭕ 255 ➡️ 🖍 digit
+    value18 ✖ 256 ➡️ 🖍 value18
+    value18 ➕ digit ➡️ 🖍 value18
+
+    ↪️ value18 ▶️ 2147483647 🍇
+      💭 below nought, and so above nothing
+      0 ➡️ 🖍 value18
+    🍉
+    ↪️ value18 ▶️ 32767 🍇
+      💭 goodtilldateseconds, 4 bytes
+      📇 🔤goodtilldateseconds=🔤❗️ ➡️ 🖍 named
+      wrote ➕ named ➡️ 🖍 wrote
+      🔪 frame position 4❗️ ➡️ 🖍 held
+      wrote ➕ held ➡️ 🖍 wrote
+      wrote ➕ newline ➡️ 🖍 wrote
+      position ➕ 4 ➡️ 🖍 position
+
+    🍉
+    🙅 🍇
+      💭 goodtilldays, 4 bytes
+      📇 🔤goodtilldays=🔤❗️ ➡️ 🖍 named
+      wrote ➕ named ➡️ 🖍 wrote
+      🔪 frame position 4❗️ ➡️ 🖍 held
+      wrote ➕ held ➡️ 🖍 wrote
+      wrote ➕ newline ➡️ 🖍 wrote
+      position ➕ 4 ➡️ 🖍 position
+
+    🍉
 
     💭 entrydatetime1, 4 bytes
     📇 🔤entrydatetime1=🔤❗️ ➡️ 🖍 named
@@ -12721,6 +13371,56 @@
     wrote ➕ newline ➡️ 🖍 wrote
     position ➕ 4 ➡️ 🖍 position
 
+    💭 serverpacket.serverdirectpacket.serverpacketbody.servermessagedata.servermessagepayload.spreadorderresponsemessage.spreadorderbody.goodtilldate1: on its own value, which is Good Till Date Seconds above 32767
+    position ➡️ 🖍 began
+    💭 its value, a byte at a time, each masked because a byte here is signed
+    0 ➡️ 🖍🆕 value19
+    began ➕ 0 ➡️ 🖍 cursor
+    🔢 🐽 frame cursor❗️❗️ ➡️ 🖍 raw
+    raw ⭕ 255 ➡️ 🖍 digit
+    value19 ✖ 256 ➡️ 🖍 value19
+    value19 ➕ digit ➡️ 🖍 value19
+    began ➕ 1 ➡️ 🖍 cursor
+    🔢 🐽 frame cursor❗️❗️ ➡️ 🖍 raw
+    raw ⭕ 255 ➡️ 🖍 digit
+    value19 ✖ 256 ➡️ 🖍 value19
+    value19 ➕ digit ➡️ 🖍 value19
+    began ➕ 2 ➡️ 🖍 cursor
+    🔢 🐽 frame cursor❗️❗️ ➡️ 🖍 raw
+    raw ⭕ 255 ➡️ 🖍 digit
+    value19 ✖ 256 ➡️ 🖍 value19
+    value19 ➕ digit ➡️ 🖍 value19
+    began ➕ 3 ➡️ 🖍 cursor
+    🔢 🐽 frame cursor❗️❗️ ➡️ 🖍 raw
+    raw ⭕ 255 ➡️ 🖍 digit
+    value19 ✖ 256 ➡️ 🖍 value19
+    value19 ➕ digit ➡️ 🖍 value19
+
+    ↪️ value19 ▶️ 2147483647 🍇
+      💭 below nought, and so above nothing
+      0 ➡️ 🖍 value19
+    🍉
+    ↪️ value19 ▶️ 32767 🍇
+      💭 goodtilldateseconds, 4 bytes
+      📇 🔤goodtilldateseconds=🔤❗️ ➡️ 🖍 named
+      wrote ➕ named ➡️ 🖍 wrote
+      🔪 frame position 4❗️ ➡️ 🖍 held
+      wrote ➕ held ➡️ 🖍 wrote
+      wrote ➕ newline ➡️ 🖍 wrote
+      position ➕ 4 ➡️ 🖍 position
+
+    🍉
+    🙅 🍇
+      💭 goodtilldays, 4 bytes
+      📇 🔤goodtilldays=🔤❗️ ➡️ 🖍 named
+      wrote ➕ named ➡️ 🖍 wrote
+      🔪 frame position 4❗️ ➡️ 🖍 held
+      wrote ➕ held ➡️ 🖍 wrote
+      wrote ➕ newline ➡️ 🖍 wrote
+      position ➕ 4 ➡️ 🖍 position
+
+    🍉
+
     💭 entrydatetime1, 4 bytes
     📇 🔤entrydatetime1=🔤❗️ ➡️ 🖍 named
     wrote ➕ named ➡️ 🖍 wrote
@@ -13668,6 +14368,56 @@
     wrote ➕ held ➡️ 🖍 wrote
     wrote ➕ newline ➡️ 🖍 wrote
     position ➕ 4 ➡️ 🖍 position
+
+    💭 serverpacket.serverdirectpacket.serverpacketbody.servermessagedata.servermessagepayload.spreadorderresponsemessage.spreadorderbody.goodtilldate1: on its own value, which is Good Till Date Seconds above 32767
+    position ➡️ 🖍 began
+    💭 its value, a byte at a time, each masked because a byte here is signed
+    0 ➡️ 🖍🆕 value20
+    began ➕ 0 ➡️ 🖍 cursor
+    🔢 🐽 frame cursor❗️❗️ ➡️ 🖍 raw
+    raw ⭕ 255 ➡️ 🖍 digit
+    value20 ✖ 256 ➡️ 🖍 value20
+    value20 ➕ digit ➡️ 🖍 value20
+    began ➕ 1 ➡️ 🖍 cursor
+    🔢 🐽 frame cursor❗️❗️ ➡️ 🖍 raw
+    raw ⭕ 255 ➡️ 🖍 digit
+    value20 ✖ 256 ➡️ 🖍 value20
+    value20 ➕ digit ➡️ 🖍 value20
+    began ➕ 2 ➡️ 🖍 cursor
+    🔢 🐽 frame cursor❗️❗️ ➡️ 🖍 raw
+    raw ⭕ 255 ➡️ 🖍 digit
+    value20 ✖ 256 ➡️ 🖍 value20
+    value20 ➕ digit ➡️ 🖍 value20
+    began ➕ 3 ➡️ 🖍 cursor
+    🔢 🐽 frame cursor❗️❗️ ➡️ 🖍 raw
+    raw ⭕ 255 ➡️ 🖍 digit
+    value20 ✖ 256 ➡️ 🖍 value20
+    value20 ➕ digit ➡️ 🖍 value20
+
+    ↪️ value20 ▶️ 2147483647 🍇
+      💭 below nought, and so above nothing
+      0 ➡️ 🖍 value20
+    🍉
+    ↪️ value20 ▶️ 32767 🍇
+      💭 goodtilldateseconds, 4 bytes
+      📇 🔤goodtilldateseconds=🔤❗️ ➡️ 🖍 named
+      wrote ➕ named ➡️ 🖍 wrote
+      🔪 frame position 4❗️ ➡️ 🖍 held
+      wrote ➕ held ➡️ 🖍 wrote
+      wrote ➕ newline ➡️ 🖍 wrote
+      position ➕ 4 ➡️ 🖍 position
+
+    🍉
+    🙅 🍇
+      💭 goodtilldays, 4 bytes
+      📇 🔤goodtilldays=🔤❗️ ➡️ 🖍 named
+      wrote ➕ named ➡️ 🖍 wrote
+      🔪 frame position 4❗️ ➡️ 🖍 held
+      wrote ➕ held ➡️ 🖍 wrote
+      wrote ➕ newline ➡️ 🖍 wrote
+      position ➕ 4 ➡️ 🖍 position
+
+    🍉
 
     💭 entrydatetime1, 4 bytes
     📇 🔤entrydatetime1=🔤❗️ ➡️ 🖍 named
@@ -14617,6 +15367,56 @@
     wrote ➕ newline ➡️ 🖍 wrote
     position ➕ 4 ➡️ 🖍 position
 
+    💭 serverpacket.serverdirectpacket.serverpacketbody.servermessagedata.servermessagepayload.spreadorderresponsemessage.spreadorderbody.goodtilldate1: on its own value, which is Good Till Date Seconds above 32767
+    position ➡️ 🖍 began
+    💭 its value, a byte at a time, each masked because a byte here is signed
+    0 ➡️ 🖍🆕 value21
+    began ➕ 0 ➡️ 🖍 cursor
+    🔢 🐽 frame cursor❗️❗️ ➡️ 🖍 raw
+    raw ⭕ 255 ➡️ 🖍 digit
+    value21 ✖ 256 ➡️ 🖍 value21
+    value21 ➕ digit ➡️ 🖍 value21
+    began ➕ 1 ➡️ 🖍 cursor
+    🔢 🐽 frame cursor❗️❗️ ➡️ 🖍 raw
+    raw ⭕ 255 ➡️ 🖍 digit
+    value21 ✖ 256 ➡️ 🖍 value21
+    value21 ➕ digit ➡️ 🖍 value21
+    began ➕ 2 ➡️ 🖍 cursor
+    🔢 🐽 frame cursor❗️❗️ ➡️ 🖍 raw
+    raw ⭕ 255 ➡️ 🖍 digit
+    value21 ✖ 256 ➡️ 🖍 value21
+    value21 ➕ digit ➡️ 🖍 value21
+    began ➕ 3 ➡️ 🖍 cursor
+    🔢 🐽 frame cursor❗️❗️ ➡️ 🖍 raw
+    raw ⭕ 255 ➡️ 🖍 digit
+    value21 ✖ 256 ➡️ 🖍 value21
+    value21 ➕ digit ➡️ 🖍 value21
+
+    ↪️ value21 ▶️ 2147483647 🍇
+      💭 below nought, and so above nothing
+      0 ➡️ 🖍 value21
+    🍉
+    ↪️ value21 ▶️ 32767 🍇
+      💭 goodtilldateseconds, 4 bytes
+      📇 🔤goodtilldateseconds=🔤❗️ ➡️ 🖍 named
+      wrote ➕ named ➡️ 🖍 wrote
+      🔪 frame position 4❗️ ➡️ 🖍 held
+      wrote ➕ held ➡️ 🖍 wrote
+      wrote ➕ newline ➡️ 🖍 wrote
+      position ➕ 4 ➡️ 🖍 position
+
+    🍉
+    🙅 🍇
+      💭 goodtilldays, 4 bytes
+      📇 🔤goodtilldays=🔤❗️ ➡️ 🖍 named
+      wrote ➕ named ➡️ 🖍 wrote
+      🔪 frame position 4❗️ ➡️ 🖍 held
+      wrote ➕ held ➡️ 🖍 wrote
+      wrote ➕ newline ➡️ 🖍 wrote
+      position ➕ 4 ➡️ 🖍 position
+
+    🍉
+
     💭 entrydatetime1, 4 bytes
     📇 🔤entrydatetime1=🔤❗️ ➡️ 🖍 named
     wrote ➕ named ➡️ 🖍 wrote
@@ -15564,6 +16364,56 @@
     wrote ➕ held ➡️ 🖍 wrote
     wrote ➕ newline ➡️ 🖍 wrote
     position ➕ 4 ➡️ 🖍 position
+
+    💭 serverpacket.serverdirectpacket.serverpacketbody.servermessagedata.servermessagepayload.spreadorderresponsemessage.spreadorderbody.goodtilldate1: on its own value, which is Good Till Date Seconds above 32767
+    position ➡️ 🖍 began
+    💭 its value, a byte at a time, each masked because a byte here is signed
+    0 ➡️ 🖍🆕 value22
+    began ➕ 0 ➡️ 🖍 cursor
+    🔢 🐽 frame cursor❗️❗️ ➡️ 🖍 raw
+    raw ⭕ 255 ➡️ 🖍 digit
+    value22 ✖ 256 ➡️ 🖍 value22
+    value22 ➕ digit ➡️ 🖍 value22
+    began ➕ 1 ➡️ 🖍 cursor
+    🔢 🐽 frame cursor❗️❗️ ➡️ 🖍 raw
+    raw ⭕ 255 ➡️ 🖍 digit
+    value22 ✖ 256 ➡️ 🖍 value22
+    value22 ➕ digit ➡️ 🖍 value22
+    began ➕ 2 ➡️ 🖍 cursor
+    🔢 🐽 frame cursor❗️❗️ ➡️ 🖍 raw
+    raw ⭕ 255 ➡️ 🖍 digit
+    value22 ✖ 256 ➡️ 🖍 value22
+    value22 ➕ digit ➡️ 🖍 value22
+    began ➕ 3 ➡️ 🖍 cursor
+    🔢 🐽 frame cursor❗️❗️ ➡️ 🖍 raw
+    raw ⭕ 255 ➡️ 🖍 digit
+    value22 ✖ 256 ➡️ 🖍 value22
+    value22 ➕ digit ➡️ 🖍 value22
+
+    ↪️ value22 ▶️ 2147483647 🍇
+      💭 below nought, and so above nothing
+      0 ➡️ 🖍 value22
+    🍉
+    ↪️ value22 ▶️ 32767 🍇
+      💭 goodtilldateseconds, 4 bytes
+      📇 🔤goodtilldateseconds=🔤❗️ ➡️ 🖍 named
+      wrote ➕ named ➡️ 🖍 wrote
+      🔪 frame position 4❗️ ➡️ 🖍 held
+      wrote ➕ held ➡️ 🖍 wrote
+      wrote ➕ newline ➡️ 🖍 wrote
+      position ➕ 4 ➡️ 🖍 position
+
+    🍉
+    🙅 🍇
+      💭 goodtilldays, 4 bytes
+      📇 🔤goodtilldays=🔤❗️ ➡️ 🖍 named
+      wrote ➕ named ➡️ 🖍 wrote
+      🔪 frame position 4❗️ ➡️ 🖍 held
+      wrote ➕ held ➡️ 🖍 wrote
+      wrote ➕ newline ➡️ 🖍 wrote
+      position ➕ 4 ➡️ 🖍 position
+
+    🍉
 
     💭 entrydatetime1, 4 bytes
     📇 🔤entrydatetime1=🔤❗️ ➡️ 🖍 named
@@ -16513,6 +17363,56 @@
     wrote ➕ newline ➡️ 🖍 wrote
     position ➕ 4 ➡️ 🖍 position
 
+    💭 serverpacket.serverdirectpacket.serverpacketbody.servermessagedata.servermessagepayload.spreadorderresponsemessage.spreadorderbody.goodtilldate1: on its own value, which is Good Till Date Seconds above 32767
+    position ➡️ 🖍 began
+    💭 its value, a byte at a time, each masked because a byte here is signed
+    0 ➡️ 🖍🆕 value23
+    began ➕ 0 ➡️ 🖍 cursor
+    🔢 🐽 frame cursor❗️❗️ ➡️ 🖍 raw
+    raw ⭕ 255 ➡️ 🖍 digit
+    value23 ✖ 256 ➡️ 🖍 value23
+    value23 ➕ digit ➡️ 🖍 value23
+    began ➕ 1 ➡️ 🖍 cursor
+    🔢 🐽 frame cursor❗️❗️ ➡️ 🖍 raw
+    raw ⭕ 255 ➡️ 🖍 digit
+    value23 ✖ 256 ➡️ 🖍 value23
+    value23 ➕ digit ➡️ 🖍 value23
+    began ➕ 2 ➡️ 🖍 cursor
+    🔢 🐽 frame cursor❗️❗️ ➡️ 🖍 raw
+    raw ⭕ 255 ➡️ 🖍 digit
+    value23 ✖ 256 ➡️ 🖍 value23
+    value23 ➕ digit ➡️ 🖍 value23
+    began ➕ 3 ➡️ 🖍 cursor
+    🔢 🐽 frame cursor❗️❗️ ➡️ 🖍 raw
+    raw ⭕ 255 ➡️ 🖍 digit
+    value23 ✖ 256 ➡️ 🖍 value23
+    value23 ➕ digit ➡️ 🖍 value23
+
+    ↪️ value23 ▶️ 2147483647 🍇
+      💭 below nought, and so above nothing
+      0 ➡️ 🖍 value23
+    🍉
+    ↪️ value23 ▶️ 32767 🍇
+      💭 goodtilldateseconds, 4 bytes
+      📇 🔤goodtilldateseconds=🔤❗️ ➡️ 🖍 named
+      wrote ➕ named ➡️ 🖍 wrote
+      🔪 frame position 4❗️ ➡️ 🖍 held
+      wrote ➕ held ➡️ 🖍 wrote
+      wrote ➕ newline ➡️ 🖍 wrote
+      position ➕ 4 ➡️ 🖍 position
+
+    🍉
+    🙅 🍇
+      💭 goodtilldays, 4 bytes
+      📇 🔤goodtilldays=🔤❗️ ➡️ 🖍 named
+      wrote ➕ named ➡️ 🖍 wrote
+      🔪 frame position 4❗️ ➡️ 🖍 held
+      wrote ➕ held ➡️ 🖍 wrote
+      wrote ➕ newline ➡️ 🖍 wrote
+      position ➕ 4 ➡️ 🖍 position
+
+    🍉
+
     💭 entrydatetime1, 4 bytes
     📇 🔤entrydatetime1=🔤❗️ ➡️ 🖍 named
     wrote ➕ named ➡️ 🖍 wrote
@@ -17460,6 +18360,56 @@
     wrote ➕ held ➡️ 🖍 wrote
     wrote ➕ newline ➡️ 🖍 wrote
     position ➕ 4 ➡️ 🖍 position
+
+    💭 serverpacket.serverdirectpacket.serverpacketbody.servermessagedata.servermessagepayload.spreadorderresponsemessage.spreadorderbody.goodtilldate1: on its own value, which is Good Till Date Seconds above 32767
+    position ➡️ 🖍 began
+    💭 its value, a byte at a time, each masked because a byte here is signed
+    0 ➡️ 🖍🆕 value24
+    began ➕ 0 ➡️ 🖍 cursor
+    🔢 🐽 frame cursor❗️❗️ ➡️ 🖍 raw
+    raw ⭕ 255 ➡️ 🖍 digit
+    value24 ✖ 256 ➡️ 🖍 value24
+    value24 ➕ digit ➡️ 🖍 value24
+    began ➕ 1 ➡️ 🖍 cursor
+    🔢 🐽 frame cursor❗️❗️ ➡️ 🖍 raw
+    raw ⭕ 255 ➡️ 🖍 digit
+    value24 ✖ 256 ➡️ 🖍 value24
+    value24 ➕ digit ➡️ 🖍 value24
+    began ➕ 2 ➡️ 🖍 cursor
+    🔢 🐽 frame cursor❗️❗️ ➡️ 🖍 raw
+    raw ⭕ 255 ➡️ 🖍 digit
+    value24 ✖ 256 ➡️ 🖍 value24
+    value24 ➕ digit ➡️ 🖍 value24
+    began ➕ 3 ➡️ 🖍 cursor
+    🔢 🐽 frame cursor❗️❗️ ➡️ 🖍 raw
+    raw ⭕ 255 ➡️ 🖍 digit
+    value24 ✖ 256 ➡️ 🖍 value24
+    value24 ➕ digit ➡️ 🖍 value24
+
+    ↪️ value24 ▶️ 2147483647 🍇
+      💭 below nought, and so above nothing
+      0 ➡️ 🖍 value24
+    🍉
+    ↪️ value24 ▶️ 32767 🍇
+      💭 goodtilldateseconds, 4 bytes
+      📇 🔤goodtilldateseconds=🔤❗️ ➡️ 🖍 named
+      wrote ➕ named ➡️ 🖍 wrote
+      🔪 frame position 4❗️ ➡️ 🖍 held
+      wrote ➕ held ➡️ 🖍 wrote
+      wrote ➕ newline ➡️ 🖍 wrote
+      position ➕ 4 ➡️ 🖍 position
+
+    🍉
+    🙅 🍇
+      💭 goodtilldays, 4 bytes
+      📇 🔤goodtilldays=🔤❗️ ➡️ 🖍 named
+      wrote ➕ named ➡️ 🖍 wrote
+      🔪 frame position 4❗️ ➡️ 🖍 held
+      wrote ➕ held ➡️ 🖍 wrote
+      wrote ➕ newline ➡️ 🖍 wrote
+      position ➕ 4 ➡️ 🖍 position
+
+    🍉
 
     💭 entrydatetime1, 4 bytes
     📇 🔤entrydatetime1=🔤❗️ ➡️ 🖍 named
@@ -18409,6 +19359,56 @@
     wrote ➕ newline ➡️ 🖍 wrote
     position ➕ 4 ➡️ 🖍 position
 
+    💭 serverpacket.serverdirectpacket.serverpacketbody.servermessagedata.servermessagepayload.spreadorderresponsemessage.spreadorderbody.goodtilldate1: on its own value, which is Good Till Date Seconds above 32767
+    position ➡️ 🖍 began
+    💭 its value, a byte at a time, each masked because a byte here is signed
+    0 ➡️ 🖍🆕 value25
+    began ➕ 0 ➡️ 🖍 cursor
+    🔢 🐽 frame cursor❗️❗️ ➡️ 🖍 raw
+    raw ⭕ 255 ➡️ 🖍 digit
+    value25 ✖ 256 ➡️ 🖍 value25
+    value25 ➕ digit ➡️ 🖍 value25
+    began ➕ 1 ➡️ 🖍 cursor
+    🔢 🐽 frame cursor❗️❗️ ➡️ 🖍 raw
+    raw ⭕ 255 ➡️ 🖍 digit
+    value25 ✖ 256 ➡️ 🖍 value25
+    value25 ➕ digit ➡️ 🖍 value25
+    began ➕ 2 ➡️ 🖍 cursor
+    🔢 🐽 frame cursor❗️❗️ ➡️ 🖍 raw
+    raw ⭕ 255 ➡️ 🖍 digit
+    value25 ✖ 256 ➡️ 🖍 value25
+    value25 ➕ digit ➡️ 🖍 value25
+    began ➕ 3 ➡️ 🖍 cursor
+    🔢 🐽 frame cursor❗️❗️ ➡️ 🖍 raw
+    raw ⭕ 255 ➡️ 🖍 digit
+    value25 ✖ 256 ➡️ 🖍 value25
+    value25 ➕ digit ➡️ 🖍 value25
+
+    ↪️ value25 ▶️ 2147483647 🍇
+      💭 below nought, and so above nothing
+      0 ➡️ 🖍 value25
+    🍉
+    ↪️ value25 ▶️ 32767 🍇
+      💭 goodtilldateseconds, 4 bytes
+      📇 🔤goodtilldateseconds=🔤❗️ ➡️ 🖍 named
+      wrote ➕ named ➡️ 🖍 wrote
+      🔪 frame position 4❗️ ➡️ 🖍 held
+      wrote ➕ held ➡️ 🖍 wrote
+      wrote ➕ newline ➡️ 🖍 wrote
+      position ➕ 4 ➡️ 🖍 position
+
+    🍉
+    🙅 🍇
+      💭 goodtilldays, 4 bytes
+      📇 🔤goodtilldays=🔤❗️ ➡️ 🖍 named
+      wrote ➕ named ➡️ 🖍 wrote
+      🔪 frame position 4❗️ ➡️ 🖍 held
+      wrote ➕ held ➡️ 🖍 wrote
+      wrote ➕ newline ➡️ 🖍 wrote
+      position ➕ 4 ➡️ 🖍 position
+
+    🍉
+
     💭 entrydatetime1, 4 bytes
     📇 🔤entrydatetime1=🔤❗️ ➡️ 🖍 named
     wrote ➕ named ➡️ 🖍 wrote
@@ -19356,6 +20356,56 @@
     wrote ➕ held ➡️ 🖍 wrote
     wrote ➕ newline ➡️ 🖍 wrote
     position ➕ 4 ➡️ 🖍 position
+
+    💭 serverpacket.serverdirectpacket.serverpacketbody.servermessagedata.servermessagepayload.spreadorderresponsemessage.spreadorderbody.goodtilldate1: on its own value, which is Good Till Date Seconds above 32767
+    position ➡️ 🖍 began
+    💭 its value, a byte at a time, each masked because a byte here is signed
+    0 ➡️ 🖍🆕 value26
+    began ➕ 0 ➡️ 🖍 cursor
+    🔢 🐽 frame cursor❗️❗️ ➡️ 🖍 raw
+    raw ⭕ 255 ➡️ 🖍 digit
+    value26 ✖ 256 ➡️ 🖍 value26
+    value26 ➕ digit ➡️ 🖍 value26
+    began ➕ 1 ➡️ 🖍 cursor
+    🔢 🐽 frame cursor❗️❗️ ➡️ 🖍 raw
+    raw ⭕ 255 ➡️ 🖍 digit
+    value26 ✖ 256 ➡️ 🖍 value26
+    value26 ➕ digit ➡️ 🖍 value26
+    began ➕ 2 ➡️ 🖍 cursor
+    🔢 🐽 frame cursor❗️❗️ ➡️ 🖍 raw
+    raw ⭕ 255 ➡️ 🖍 digit
+    value26 ✖ 256 ➡️ 🖍 value26
+    value26 ➕ digit ➡️ 🖍 value26
+    began ➕ 3 ➡️ 🖍 cursor
+    🔢 🐽 frame cursor❗️❗️ ➡️ 🖍 raw
+    raw ⭕ 255 ➡️ 🖍 digit
+    value26 ✖ 256 ➡️ 🖍 value26
+    value26 ➕ digit ➡️ 🖍 value26
+
+    ↪️ value26 ▶️ 2147483647 🍇
+      💭 below nought, and so above nothing
+      0 ➡️ 🖍 value26
+    🍉
+    ↪️ value26 ▶️ 32767 🍇
+      💭 goodtilldateseconds, 4 bytes
+      📇 🔤goodtilldateseconds=🔤❗️ ➡️ 🖍 named
+      wrote ➕ named ➡️ 🖍 wrote
+      🔪 frame position 4❗️ ➡️ 🖍 held
+      wrote ➕ held ➡️ 🖍 wrote
+      wrote ➕ newline ➡️ 🖍 wrote
+      position ➕ 4 ➡️ 🖍 position
+
+    🍉
+    🙅 🍇
+      💭 goodtilldays, 4 bytes
+      📇 🔤goodtilldays=🔤❗️ ➡️ 🖍 named
+      wrote ➕ named ➡️ 🖍 wrote
+      🔪 frame position 4❗️ ➡️ 🖍 held
+      wrote ➕ held ➡️ 🖍 wrote
+      wrote ➕ newline ➡️ 🖍 wrote
+      position ➕ 4 ➡️ 🖍 position
+
+    🍉
 
     💭 entrydatetime1, 4 bytes
     📇 🔤entrydatetime1=🔤❗️ ➡️ 🖍 named
@@ -20313,6 +21363,56 @@
     wrote ➕ 🔪 table code 1❗️ ➡️ 🖍 wrote
     wrote ➕ newline ➡️ 🖍 wrote
 
+    💭 serverpacket.serverdirectpacket.serverpacketbody.servermessagedata.servermessagepayload.tradeconfirmationmessage.goodtilldate: on its own value, which is Good Till Date Seconds above 32767
+    position ➡️ 🖍 began
+    💭 its value, a byte at a time, each masked because a byte here is signed
+    0 ➡️ 🖍🆕 value27
+    began ➕ 0 ➡️ 🖍 cursor
+    🔢 🐽 frame cursor❗️❗️ ➡️ 🖍 raw
+    raw ⭕ 255 ➡️ 🖍 digit
+    value27 ✖ 256 ➡️ 🖍 value27
+    value27 ➕ digit ➡️ 🖍 value27
+    began ➕ 1 ➡️ 🖍 cursor
+    🔢 🐽 frame cursor❗️❗️ ➡️ 🖍 raw
+    raw ⭕ 255 ➡️ 🖍 digit
+    value27 ✖ 256 ➡️ 🖍 value27
+    value27 ➕ digit ➡️ 🖍 value27
+    began ➕ 2 ➡️ 🖍 cursor
+    🔢 🐽 frame cursor❗️❗️ ➡️ 🖍 raw
+    raw ⭕ 255 ➡️ 🖍 digit
+    value27 ✖ 256 ➡️ 🖍 value27
+    value27 ➕ digit ➡️ 🖍 value27
+    began ➕ 3 ➡️ 🖍 cursor
+    🔢 🐽 frame cursor❗️❗️ ➡️ 🖍 raw
+    raw ⭕ 255 ➡️ 🖍 digit
+    value27 ✖ 256 ➡️ 🖍 value27
+    value27 ➕ digit ➡️ 🖍 value27
+
+    ↪️ value27 ▶️ 2147483647 🍇
+      💭 below nought, and so above nothing
+      0 ➡️ 🖍 value27
+    🍉
+    ↪️ value27 ▶️ 32767 🍇
+      💭 goodtilldateseconds, 4 bytes
+      📇 🔤goodtilldateseconds=🔤❗️ ➡️ 🖍 named
+      wrote ➕ named ➡️ 🖍 wrote
+      🔪 frame position 4❗️ ➡️ 🖍 held
+      wrote ➕ held ➡️ 🖍 wrote
+      wrote ➕ newline ➡️ 🖍 wrote
+      position ➕ 4 ➡️ 🖍 position
+
+    🍉
+    🙅 🍇
+      💭 goodtilldays, 4 bytes
+      📇 🔤goodtilldays=🔤❗️ ➡️ 🖍 named
+      wrote ➕ named ➡️ 🖍 wrote
+      🔪 frame position 4❗️ ➡️ 🖍 held
+      wrote ➕ held ➡️ 🖍 wrote
+      wrote ➕ newline ➡️ 🖍 wrote
+      position ➕ 4 ➡️ 🖍 position
+
+    🍉
+
     💭 fillnumber, 4 bytes
     📇 🔤fillnumber=🔤❗️ ➡️ 🖍 named
     wrote ➕ named ➡️ 🖍 wrote
@@ -20818,6 +21918,56 @@
     code ⭕ 255 ➡️ 🖍 code
     wrote ➕ 🔪 table code 1❗️ ➡️ 🖍 wrote
     wrote ➕ newline ➡️ 🖍 wrote
+
+    💭 serverpacket.serverdirectpacket.serverpacketbody.servermessagedata.servermessagepayload.tradeconfirmationmessage.goodtilldate: on its own value, which is Good Till Date Seconds above 32767
+    position ➡️ 🖍 began
+    💭 its value, a byte at a time, each masked because a byte here is signed
+    0 ➡️ 🖍🆕 value28
+    began ➕ 0 ➡️ 🖍 cursor
+    🔢 🐽 frame cursor❗️❗️ ➡️ 🖍 raw
+    raw ⭕ 255 ➡️ 🖍 digit
+    value28 ✖ 256 ➡️ 🖍 value28
+    value28 ➕ digit ➡️ 🖍 value28
+    began ➕ 1 ➡️ 🖍 cursor
+    🔢 🐽 frame cursor❗️❗️ ➡️ 🖍 raw
+    raw ⭕ 255 ➡️ 🖍 digit
+    value28 ✖ 256 ➡️ 🖍 value28
+    value28 ➕ digit ➡️ 🖍 value28
+    began ➕ 2 ➡️ 🖍 cursor
+    🔢 🐽 frame cursor❗️❗️ ➡️ 🖍 raw
+    raw ⭕ 255 ➡️ 🖍 digit
+    value28 ✖ 256 ➡️ 🖍 value28
+    value28 ➕ digit ➡️ 🖍 value28
+    began ➕ 3 ➡️ 🖍 cursor
+    🔢 🐽 frame cursor❗️❗️ ➡️ 🖍 raw
+    raw ⭕ 255 ➡️ 🖍 digit
+    value28 ✖ 256 ➡️ 🖍 value28
+    value28 ➕ digit ➡️ 🖍 value28
+
+    ↪️ value28 ▶️ 2147483647 🍇
+      💭 below nought, and so above nothing
+      0 ➡️ 🖍 value28
+    🍉
+    ↪️ value28 ▶️ 32767 🍇
+      💭 goodtilldateseconds, 4 bytes
+      📇 🔤goodtilldateseconds=🔤❗️ ➡️ 🖍 named
+      wrote ➕ named ➡️ 🖍 wrote
+      🔪 frame position 4❗️ ➡️ 🖍 held
+      wrote ➕ held ➡️ 🖍 wrote
+      wrote ➕ newline ➡️ 🖍 wrote
+      position ➕ 4 ➡️ 🖍 position
+
+    🍉
+    🙅 🍇
+      💭 goodtilldays, 4 bytes
+      📇 🔤goodtilldays=🔤❗️ ➡️ 🖍 named
+      wrote ➕ named ➡️ 🖍 wrote
+      🔪 frame position 4❗️ ➡️ 🖍 held
+      wrote ➕ held ➡️ 🖍 wrote
+      wrote ➕ newline ➡️ 🖍 wrote
+      position ➕ 4 ➡️ 🖍 position
+
+    🍉
 
     💭 fillnumber, 4 bytes
     📇 🔤fillnumber=🔤❗️ ➡️ 🖍 named
@@ -21325,6 +22475,56 @@
     wrote ➕ 🔪 table code 1❗️ ➡️ 🖍 wrote
     wrote ➕ newline ➡️ 🖍 wrote
 
+    💭 serverpacket.serverdirectpacket.serverpacketbody.servermessagedata.servermessagepayload.tradeconfirmationmessage.goodtilldate: on its own value, which is Good Till Date Seconds above 32767
+    position ➡️ 🖍 began
+    💭 its value, a byte at a time, each masked because a byte here is signed
+    0 ➡️ 🖍🆕 value29
+    began ➕ 0 ➡️ 🖍 cursor
+    🔢 🐽 frame cursor❗️❗️ ➡️ 🖍 raw
+    raw ⭕ 255 ➡️ 🖍 digit
+    value29 ✖ 256 ➡️ 🖍 value29
+    value29 ➕ digit ➡️ 🖍 value29
+    began ➕ 1 ➡️ 🖍 cursor
+    🔢 🐽 frame cursor❗️❗️ ➡️ 🖍 raw
+    raw ⭕ 255 ➡️ 🖍 digit
+    value29 ✖ 256 ➡️ 🖍 value29
+    value29 ➕ digit ➡️ 🖍 value29
+    began ➕ 2 ➡️ 🖍 cursor
+    🔢 🐽 frame cursor❗️❗️ ➡️ 🖍 raw
+    raw ⭕ 255 ➡️ 🖍 digit
+    value29 ✖ 256 ➡️ 🖍 value29
+    value29 ➕ digit ➡️ 🖍 value29
+    began ➕ 3 ➡️ 🖍 cursor
+    🔢 🐽 frame cursor❗️❗️ ➡️ 🖍 raw
+    raw ⭕ 255 ➡️ 🖍 digit
+    value29 ✖ 256 ➡️ 🖍 value29
+    value29 ➕ digit ➡️ 🖍 value29
+
+    ↪️ value29 ▶️ 2147483647 🍇
+      💭 below nought, and so above nothing
+      0 ➡️ 🖍 value29
+    🍉
+    ↪️ value29 ▶️ 32767 🍇
+      💭 goodtilldateseconds, 4 bytes
+      📇 🔤goodtilldateseconds=🔤❗️ ➡️ 🖍 named
+      wrote ➕ named ➡️ 🖍 wrote
+      🔪 frame position 4❗️ ➡️ 🖍 held
+      wrote ➕ held ➡️ 🖍 wrote
+      wrote ➕ newline ➡️ 🖍 wrote
+      position ➕ 4 ➡️ 🖍 position
+
+    🍉
+    🙅 🍇
+      💭 goodtilldays, 4 bytes
+      📇 🔤goodtilldays=🔤❗️ ➡️ 🖍 named
+      wrote ➕ named ➡️ 🖍 wrote
+      🔪 frame position 4❗️ ➡️ 🖍 held
+      wrote ➕ held ➡️ 🖍 wrote
+      wrote ➕ newline ➡️ 🖍 wrote
+      position ➕ 4 ➡️ 🖍 position
+
+    🍉
+
     💭 fillnumber, 4 bytes
     📇 🔤fillnumber=🔤❗️ ➡️ 🖍 named
     wrote ➕ named ➡️ 🖍 wrote
@@ -21830,6 +23030,56 @@
     code ⭕ 255 ➡️ 🖍 code
     wrote ➕ 🔪 table code 1❗️ ➡️ 🖍 wrote
     wrote ➕ newline ➡️ 🖍 wrote
+
+    💭 serverpacket.serverdirectpacket.serverpacketbody.servermessagedata.servermessagepayload.tradeconfirmationmessage.goodtilldate: on its own value, which is Good Till Date Seconds above 32767
+    position ➡️ 🖍 began
+    💭 its value, a byte at a time, each masked because a byte here is signed
+    0 ➡️ 🖍🆕 value30
+    began ➕ 0 ➡️ 🖍 cursor
+    🔢 🐽 frame cursor❗️❗️ ➡️ 🖍 raw
+    raw ⭕ 255 ➡️ 🖍 digit
+    value30 ✖ 256 ➡️ 🖍 value30
+    value30 ➕ digit ➡️ 🖍 value30
+    began ➕ 1 ➡️ 🖍 cursor
+    🔢 🐽 frame cursor❗️❗️ ➡️ 🖍 raw
+    raw ⭕ 255 ➡️ 🖍 digit
+    value30 ✖ 256 ➡️ 🖍 value30
+    value30 ➕ digit ➡️ 🖍 value30
+    began ➕ 2 ➡️ 🖍 cursor
+    🔢 🐽 frame cursor❗️❗️ ➡️ 🖍 raw
+    raw ⭕ 255 ➡️ 🖍 digit
+    value30 ✖ 256 ➡️ 🖍 value30
+    value30 ➕ digit ➡️ 🖍 value30
+    began ➕ 3 ➡️ 🖍 cursor
+    🔢 🐽 frame cursor❗️❗️ ➡️ 🖍 raw
+    raw ⭕ 255 ➡️ 🖍 digit
+    value30 ✖ 256 ➡️ 🖍 value30
+    value30 ➕ digit ➡️ 🖍 value30
+
+    ↪️ value30 ▶️ 2147483647 🍇
+      💭 below nought, and so above nothing
+      0 ➡️ 🖍 value30
+    🍉
+    ↪️ value30 ▶️ 32767 🍇
+      💭 goodtilldateseconds, 4 bytes
+      📇 🔤goodtilldateseconds=🔤❗️ ➡️ 🖍 named
+      wrote ➕ named ➡️ 🖍 wrote
+      🔪 frame position 4❗️ ➡️ 🖍 held
+      wrote ➕ held ➡️ 🖍 wrote
+      wrote ➕ newline ➡️ 🖍 wrote
+      position ➕ 4 ➡️ 🖍 position
+
+    🍉
+    🙅 🍇
+      💭 goodtilldays, 4 bytes
+      📇 🔤goodtilldays=🔤❗️ ➡️ 🖍 named
+      wrote ➕ named ➡️ 🖍 wrote
+      🔪 frame position 4❗️ ➡️ 🖍 held
+      wrote ➕ held ➡️ 🖍 wrote
+      wrote ➕ newline ➡️ 🖍 wrote
+      position ➕ 4 ➡️ 🖍 position
+
+    🍉
 
     💭 fillnumber, 4 bytes
     📇 🔤fillnumber=🔤❗️ ➡️ 🖍 named
@@ -22337,6 +23587,56 @@
     wrote ➕ 🔪 table code 1❗️ ➡️ 🖍 wrote
     wrote ➕ newline ➡️ 🖍 wrote
 
+    💭 serverpacket.serverdirectpacket.serverpacketbody.servermessagedata.servermessagepayload.tradeconfirmationmessage.goodtilldate: on its own value, which is Good Till Date Seconds above 32767
+    position ➡️ 🖍 began
+    💭 its value, a byte at a time, each masked because a byte here is signed
+    0 ➡️ 🖍🆕 value31
+    began ➕ 0 ➡️ 🖍 cursor
+    🔢 🐽 frame cursor❗️❗️ ➡️ 🖍 raw
+    raw ⭕ 255 ➡️ 🖍 digit
+    value31 ✖ 256 ➡️ 🖍 value31
+    value31 ➕ digit ➡️ 🖍 value31
+    began ➕ 1 ➡️ 🖍 cursor
+    🔢 🐽 frame cursor❗️❗️ ➡️ 🖍 raw
+    raw ⭕ 255 ➡️ 🖍 digit
+    value31 ✖ 256 ➡️ 🖍 value31
+    value31 ➕ digit ➡️ 🖍 value31
+    began ➕ 2 ➡️ 🖍 cursor
+    🔢 🐽 frame cursor❗️❗️ ➡️ 🖍 raw
+    raw ⭕ 255 ➡️ 🖍 digit
+    value31 ✖ 256 ➡️ 🖍 value31
+    value31 ➕ digit ➡️ 🖍 value31
+    began ➕ 3 ➡️ 🖍 cursor
+    🔢 🐽 frame cursor❗️❗️ ➡️ 🖍 raw
+    raw ⭕ 255 ➡️ 🖍 digit
+    value31 ✖ 256 ➡️ 🖍 value31
+    value31 ➕ digit ➡️ 🖍 value31
+
+    ↪️ value31 ▶️ 2147483647 🍇
+      💭 below nought, and so above nothing
+      0 ➡️ 🖍 value31
+    🍉
+    ↪️ value31 ▶️ 32767 🍇
+      💭 goodtilldateseconds, 4 bytes
+      📇 🔤goodtilldateseconds=🔤❗️ ➡️ 🖍 named
+      wrote ➕ named ➡️ 🖍 wrote
+      🔪 frame position 4❗️ ➡️ 🖍 held
+      wrote ➕ held ➡️ 🖍 wrote
+      wrote ➕ newline ➡️ 🖍 wrote
+      position ➕ 4 ➡️ 🖍 position
+
+    🍉
+    🙅 🍇
+      💭 goodtilldays, 4 bytes
+      📇 🔤goodtilldays=🔤❗️ ➡️ 🖍 named
+      wrote ➕ named ➡️ 🖍 wrote
+      🔪 frame position 4❗️ ➡️ 🖍 held
+      wrote ➕ held ➡️ 🖍 wrote
+      wrote ➕ newline ➡️ 🖍 wrote
+      position ➕ 4 ➡️ 🖍 position
+
+    🍉
+
     💭 fillnumber, 4 bytes
     📇 🔤fillnumber=🔤❗️ ➡️ 🖍 named
     wrote ➕ named ➡️ 🖍 wrote
@@ -22843,6 +24143,56 @@
     wrote ➕ 🔪 table code 1❗️ ➡️ 🖍 wrote
     wrote ➕ newline ➡️ 🖍 wrote
 
+    💭 serverpacket.serverdirectpacket.serverpacketbody.servermessagedata.servermessagepayload.tradeconfirmationmessage.goodtilldate: on its own value, which is Good Till Date Seconds above 32767
+    position ➡️ 🖍 began
+    💭 its value, a byte at a time, each masked because a byte here is signed
+    0 ➡️ 🖍🆕 value32
+    began ➕ 0 ➡️ 🖍 cursor
+    🔢 🐽 frame cursor❗️❗️ ➡️ 🖍 raw
+    raw ⭕ 255 ➡️ 🖍 digit
+    value32 ✖ 256 ➡️ 🖍 value32
+    value32 ➕ digit ➡️ 🖍 value32
+    began ➕ 1 ➡️ 🖍 cursor
+    🔢 🐽 frame cursor❗️❗️ ➡️ 🖍 raw
+    raw ⭕ 255 ➡️ 🖍 digit
+    value32 ✖ 256 ➡️ 🖍 value32
+    value32 ➕ digit ➡️ 🖍 value32
+    began ➕ 2 ➡️ 🖍 cursor
+    🔢 🐽 frame cursor❗️❗️ ➡️ 🖍 raw
+    raw ⭕ 255 ➡️ 🖍 digit
+    value32 ✖ 256 ➡️ 🖍 value32
+    value32 ➕ digit ➡️ 🖍 value32
+    began ➕ 3 ➡️ 🖍 cursor
+    🔢 🐽 frame cursor❗️❗️ ➡️ 🖍 raw
+    raw ⭕ 255 ➡️ 🖍 digit
+    value32 ✖ 256 ➡️ 🖍 value32
+    value32 ➕ digit ➡️ 🖍 value32
+
+    ↪️ value32 ▶️ 2147483647 🍇
+      💭 below nought, and so above nothing
+      0 ➡️ 🖍 value32
+    🍉
+    ↪️ value32 ▶️ 32767 🍇
+      💭 goodtilldateseconds, 4 bytes
+      📇 🔤goodtilldateseconds=🔤❗️ ➡️ 🖍 named
+      wrote ➕ named ➡️ 🖍 wrote
+      🔪 frame position 4❗️ ➡️ 🖍 held
+      wrote ➕ held ➡️ 🖍 wrote
+      wrote ➕ newline ➡️ 🖍 wrote
+      position ➕ 4 ➡️ 🖍 position
+
+    🍉
+    🙅 🍇
+      💭 goodtilldays, 4 bytes
+      📇 🔤goodtilldays=🔤❗️ ➡️ 🖍 named
+      wrote ➕ named ➡️ 🖍 wrote
+      🔪 frame position 4❗️ ➡️ 🖍 held
+      wrote ➕ held ➡️ 🖍 wrote
+      wrote ➕ newline ➡️ 🖍 wrote
+      position ➕ 4 ➡️ 🖍 position
+
+    🍉
+
     💭 fillnumber, 4 bytes
     📇 🔤fillnumber=🔤❗️ ➡️ 🖍 named
     wrote ➕ named ➡️ 🖍 wrote
@@ -23337,15 +24687,15 @@
     position ➕ 1 ➡️ 🖍 position
 
     💭 its value, a byte at a time, each masked because a byte here is signed
-    0 ➡️ 🖍🆕 value6
+    0 ➡️ 🖍🆕 value33
     began ➕ 0 ➡️ 🖍 cursor
     🔢 🐽 frame cursor❗️❗️ ➡️ 🖍 raw
     raw ⭕ 255 ➡️ 🖍 digit
-    value6 ✖ 256 ➡️ 🖍 value6
-    value6 ➕ digit ➡️ 🖍 value6
+    value33 ✖ 256 ➡️ 🖍 value33
+    value33 ➕ digit ➡️ 🖍 value33
 
     💭 serverpacket.serverdirectpacket.serverpacketbody.servermessagedata.servermessagepayload.marketstatisticsreportmessage.reportbody: on serverpacket.serverdirectpacket.serverpacketbody.servermessagedata.servermessagepayload.marketstatisticsreportmessage.messagetype, one arm of which runs
-    ↪️ value6 🙌 72 🍇
+    ↪️ value33 🙌 72 🍇
       💭 orgscope, 1 byte
       📇 🔤orgscope=🔤❗️ ➡️ 🖍 named
       wrote ➕ named ➡️ 🖍 wrote
@@ -23403,7 +24753,7 @@
       position ➕ 26 ➡️ 🖍 position
 
     🍉
-    🙅↪️ value6 🙌 88 🍇
+    🙅↪️ value33 🙌 88 🍇
       💭 orgscope, 1 byte
       📇 🔤orgscope=🔤❗️ ➡️ 🖍 named
       wrote ➕ named ➡️ 🖍 wrote
@@ -23461,7 +24811,7 @@
       position ➕ 26 ➡️ 🖍 position
 
     🍉
-    🙅↪️ value6 🙌 76 🍇
+    🙅↪️ value33 🙌 76 🍇
       💭 orgscope, 1 byte
       📇 🔤orgscope=🔤❗️ ➡️ 🖍 named
       wrote ➕ named ➡️ 🖍 wrote
@@ -23519,7 +24869,7 @@
       position ➕ 26 ➡️ 🖍 position
 
     🍉
-    🙅↪️ value6 🙌 82 🍇
+    🙅↪️ value33 🙌 82 🍇
       💭 reserved1, 1 byte of padding, stepped over and not reported
       position ➕ 1 ➡️ 🖍 position
 
@@ -23674,7 +25024,7 @@
       🍉
 
     🍉
-    🙅↪️ value6 🙌 89 🍇
+    🙅↪️ value33 🙌 89 🍇
       💭 reserved1, 1 byte of padding, stepped over and not reported
       position ➕ 1 ➡️ 🖍 position
 
@@ -23829,7 +25179,7 @@
       🍉
 
     🍉
-    🙅↪️ value6 🙌 77 🍇
+    🙅↪️ value33 🙌 77 🍇
       💭 reserved1, 1 byte of padding, stepped over and not reported
       position ➕ 1 ➡️ 🖍 position
 
@@ -23984,7 +25334,7 @@
       🍉
 
     🍉
-    🙅↪️ value6 🙌 84 🍇
+    🙅↪️ value33 🙌 84 🍇
       💭 numberofpackets, 4 bytes
       📇 🔤numberofpackets=🔤❗️ ➡️ 🖍 named
       wrote ➕ named ➡️ 🖍 wrote
@@ -23997,7 +25347,7 @@
       position ➕ 1 ➡️ 🖍 position
 
     🍉
-    🙅↪️ value6 🙌 90 🍇
+    🙅↪️ value33 🙌 90 🍇
       💭 numberofpackets, 4 bytes
       📇 🔤numberofpackets=🔤❗️ ➡️ 🖍 named
       wrote ➕ named ➡️ 🖍 wrote
@@ -24010,7 +25360,7 @@
       position ➕ 1 ➡️ 🖍 position
 
     🍉
-    🙅↪️ value6 🙌 78 🍇
+    🙅↪️ value33 🙌 78 🍇
       💭 numberofpackets, 4 bytes
       📇 🔤numberofpackets=🔤❗️ ➡️ 🖍 named
       wrote ➕ named ➡️ 🖍 wrote
@@ -24380,15 +25730,15 @@
     position ➕ 1 ➡️ 🖍 position
 
     💭 its value, a byte at a time, each masked because a byte here is signed
-    0 ➡️ 🖍🆕 value7
+    0 ➡️ 🖍🆕 value34
     began ➕ 0 ➡️ 🖍 cursor
     🔢 🐽 frame cursor❗️❗️ ➡️ 🖍 raw
     raw ⭕ 255 ➡️ 🖍 digit
-    value7 ✖ 256 ➡️ 🖍 value7
-    value7 ➕ digit ➡️ 🖍 value7
+    value34 ✖ 256 ➡️ 🖍 value34
+    value34 ➕ digit ➡️ 🖍 value34
 
     💭 serverpacket.serverdirectpacket.serverpacketbody.servermessagedata.servermessagepayload.spreadbhavcopymessage.spreadreportbody: on serverpacket.serverdirectpacket.serverpacketbody.servermessagedata.servermessagepayload.spreadbhavcopymessage.messagetype, one arm of which runs
-    ↪️ value7 🙌 72 🍇
+    ↪️ value34 🙌 72 🍇
       💭 orgscope, 1 byte
       📇 🔤orgscope=🔤❗️ ➡️ 🖍 named
       wrote ➕ named ➡️ 🖍 wrote
@@ -24446,7 +25796,7 @@
       position ➕ 26 ➡️ 🖍 position
 
     🍉
-    🙅↪️ value7 🙌 88 🍇
+    🙅↪️ value34 🙌 88 🍇
       💭 orgscope, 1 byte
       📇 🔤orgscope=🔤❗️ ➡️ 🖍 named
       wrote ➕ named ➡️ 🖍 wrote
@@ -24504,7 +25854,7 @@
       position ➕ 26 ➡️ 🖍 position
 
     🍉
-    🙅↪️ value7 🙌 76 🍇
+    🙅↪️ value34 🙌 76 🍇
       💭 orgscope, 1 byte
       📇 🔤orgscope=🔤❗️ ➡️ 🖍 named
       wrote ➕ named ➡️ 🖍 wrote
@@ -24562,7 +25912,7 @@
       position ➕ 26 ➡️ 🖍 position
 
     🍉
-    🙅↪️ value7 🙌 82 🍇
+    🙅↪️ value34 🙌 82 🍇
       💭 reserved1, 1 byte of padding, stepped over and not reported
       position ➕ 1 ➡️ 🖍 position
 
@@ -24725,7 +26075,7 @@
       🍉
 
     🍉
-    🙅↪️ value7 🙌 89 🍇
+    🙅↪️ value34 🙌 89 🍇
       💭 reserved1, 1 byte of padding, stepped over and not reported
       position ➕ 1 ➡️ 🖍 position
 
@@ -24888,7 +26238,7 @@
       🍉
 
     🍉
-    🙅↪️ value7 🙌 77 🍇
+    🙅↪️ value34 🙌 77 🍇
       💭 reserved1, 1 byte of padding, stepped over and not reported
       position ➕ 1 ➡️ 🖍 position
 
@@ -25051,7 +26401,7 @@
       🍉
 
     🍉
-    🙅↪️ value7 🙌 84 🍇
+    🙅↪️ value34 🙌 84 🍇
       💭 numberofpackets, 4 bytes
       📇 🔤numberofpackets=🔤❗️ ➡️ 🖍 named
       wrote ➕ named ➡️ 🖍 wrote
@@ -25064,7 +26414,7 @@
       position ➕ 1 ➡️ 🖍 position
 
     🍉
-    🙅↪️ value7 🙌 90 🍇
+    🙅↪️ value34 🙌 90 🍇
       💭 numberofpackets, 4 bytes
       📇 🔤numberofpackets=🔤❗️ ➡️ 🖍 named
       wrote ➕ named ➡️ 🖍 wrote
@@ -25077,7 +26427,7 @@
       position ➕ 1 ➡️ 🖍 position
 
     🍉
-    🙅↪️ value7 🙌 78 🍇
+    🙅↪️ value34 🙌 78 🍇
       💭 numberofpackets, 4 bytes
       📇 🔤numberofpackets=🔤❗️ ➡️ 🖍 named
       wrote ➕ named ➡️ 🖍 wrote
@@ -26052,6 +27402,56 @@
       wrote ➕ newline ➡️ 🖍 wrote
       position ➕ 4 ➡️ 🖍 position
 
+      💭 serverpacket.serverdirectpacket.serverpacketbody.servermessagedata.servermessagepayload.ordercancellationconfirmationmessage.cancellationconfirmationbody.orderentrybody.goodtilldate: on its own value, which is Good Till Date Seconds above 32767
+      position ➡️ 🖍 began
+      💭 its value, a byte at a time, each masked because a byte here is signed
+      0 ➡️ 🖍🆕 value35
+      began ➕ 0 ➡️ 🖍 cursor
+      🔢 🐽 frame cursor❗️❗️ ➡️ 🖍 raw
+      raw ⭕ 255 ➡️ 🖍 digit
+      value35 ✖ 256 ➡️ 🖍 value35
+      value35 ➕ digit ➡️ 🖍 value35
+      began ➕ 1 ➡️ 🖍 cursor
+      🔢 🐽 frame cursor❗️❗️ ➡️ 🖍 raw
+      raw ⭕ 255 ➡️ 🖍 digit
+      value35 ✖ 256 ➡️ 🖍 value35
+      value35 ➕ digit ➡️ 🖍 value35
+      began ➕ 2 ➡️ 🖍 cursor
+      🔢 🐽 frame cursor❗️❗️ ➡️ 🖍 raw
+      raw ⭕ 255 ➡️ 🖍 digit
+      value35 ✖ 256 ➡️ 🖍 value35
+      value35 ➕ digit ➡️ 🖍 value35
+      began ➕ 3 ➡️ 🖍 cursor
+      🔢 🐽 frame cursor❗️❗️ ➡️ 🖍 raw
+      raw ⭕ 255 ➡️ 🖍 digit
+      value35 ✖ 256 ➡️ 🖍 value35
+      value35 ➕ digit ➡️ 🖍 value35
+
+      ↪️ value35 ▶️ 2147483647 🍇
+        💭 below nought, and so above nothing
+        0 ➡️ 🖍 value35
+      🍉
+      ↪️ value35 ▶️ 32767 🍇
+        💭 goodtilldateseconds, 4 bytes
+        📇 🔤goodtilldateseconds=🔤❗️ ➡️ 🖍 named
+        wrote ➕ named ➡️ 🖍 wrote
+        🔪 frame position 4❗️ ➡️ 🖍 held
+        wrote ➕ held ➡️ 🖍 wrote
+        wrote ➕ newline ➡️ 🖍 wrote
+        position ➕ 4 ➡️ 🖍 position
+
+      🍉
+      🙅 🍇
+        💭 goodtilldays, 4 bytes
+        📇 🔤goodtilldays=🔤❗️ ➡️ 🖍 named
+        wrote ➕ named ➡️ 🖍 wrote
+        🔪 frame position 4❗️ ➡️ 🖍 held
+        wrote ➕ held ➡️ 🖍 wrote
+        wrote ➕ newline ➡️ 🖍 wrote
+        position ➕ 4 ➡️ 🖍 position
+
+      🍉
+
       💭 entrydatetime, 4 bytes
       📇 🔤entrydatetime=🔤❗️ ➡️ 🖍 named
       wrote ➕ named ➡️ 🖍 wrote
@@ -26627,6 +28027,56 @@
       wrote ➕ held ➡️ 🖍 wrote
       wrote ➕ newline ➡️ 🖍 wrote
       position ➕ 4 ➡️ 🖍 position
+
+      💭 serverpacket.serverdirectpacket.serverpacketbody.servermessagedata.servermessagepayload.ordercancellationconfirmationmessage.cancellationconfirmationbody.spreadorderbody.goodtilldate1: on its own value, which is Good Till Date Seconds above 32767
+      position ➡️ 🖍 began
+      💭 its value, a byte at a time, each masked because a byte here is signed
+      0 ➡️ 🖍🆕 value36
+      began ➕ 0 ➡️ 🖍 cursor
+      🔢 🐽 frame cursor❗️❗️ ➡️ 🖍 raw
+      raw ⭕ 255 ➡️ 🖍 digit
+      value36 ✖ 256 ➡️ 🖍 value36
+      value36 ➕ digit ➡️ 🖍 value36
+      began ➕ 1 ➡️ 🖍 cursor
+      🔢 🐽 frame cursor❗️❗️ ➡️ 🖍 raw
+      raw ⭕ 255 ➡️ 🖍 digit
+      value36 ✖ 256 ➡️ 🖍 value36
+      value36 ➕ digit ➡️ 🖍 value36
+      began ➕ 2 ➡️ 🖍 cursor
+      🔢 🐽 frame cursor❗️❗️ ➡️ 🖍 raw
+      raw ⭕ 255 ➡️ 🖍 digit
+      value36 ✖ 256 ➡️ 🖍 value36
+      value36 ➕ digit ➡️ 🖍 value36
+      began ➕ 3 ➡️ 🖍 cursor
+      🔢 🐽 frame cursor❗️❗️ ➡️ 🖍 raw
+      raw ⭕ 255 ➡️ 🖍 digit
+      value36 ✖ 256 ➡️ 🖍 value36
+      value36 ➕ digit ➡️ 🖍 value36
+
+      ↪️ value36 ▶️ 2147483647 🍇
+        💭 below nought, and so above nothing
+        0 ➡️ 🖍 value36
+      🍉
+      ↪️ value36 ▶️ 32767 🍇
+        💭 goodtilldateseconds, 4 bytes
+        📇 🔤goodtilldateseconds=🔤❗️ ➡️ 🖍 named
+        wrote ➕ named ➡️ 🖍 wrote
+        🔪 frame position 4❗️ ➡️ 🖍 held
+        wrote ➕ held ➡️ 🖍 wrote
+        wrote ➕ newline ➡️ 🖍 wrote
+        position ➕ 4 ➡️ 🖍 position
+
+      🍉
+      🙅 🍇
+        💭 goodtilldays, 4 bytes
+        📇 🔤goodtilldays=🔤❗️ ➡️ 🖍 named
+        wrote ➕ named ➡️ 🖍 wrote
+        🔪 frame position 4❗️ ➡️ 🖍 held
+        wrote ➕ held ➡️ 🖍 wrote
+        wrote ➕ newline ➡️ 🖍 wrote
+        position ➕ 4 ➡️ 🖍 position
+
+      🍉
 
       💭 entrydatetime1, 4 bytes
       📇 🔤entrydatetime1=🔤❗️ ➡️ 🖍 named

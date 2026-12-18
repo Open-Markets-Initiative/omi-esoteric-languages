@@ -10,6 +10,7 @@ A venue is declared as components that talk through one internal protocol, and e
 | --- | --- | --- | --- |
 | `IexEquities.Gateway.bf` | `Iex.IexEquities.OrderEntry.Fix.v3.12` | `Iex.IexEquities.BasicMatchingEngine.Ipc.v2026` | a client's requests become the venue's own orders, under the session chart |
 | `IexEquities.Market.bf` | `Iex.IexEquities.BasicMatchingEngine.Ipc.v2026` | `Iex.IexEquities.BasicMatchingEngine.Ipc.v2026` | the venue's own orders become its own events, by the trading chart |
+| `IexEquities.Responder.bf` | `Iex.IexEquities.OrderEntry.Fix.v3.12` then `Iex.IexEquities.BasicMatchingEngine.Ipc.v2026` | `Iex.IexEquities.OrderEntry.Fix.v3.12` | the client's requests and the venue's own events become the client's answers, by the transforms |
 | `IexEquities.DeepPlus.Feed.bf` | `Iex.IexEquities.BasicMatchingEngine.Ipc.v2026` | `Iex.IexEquities.DeepPlus.IexTp.v1.05` | the venue's own events become market data, by the transforms |
 
 **To watch it happen**, from the root of the repository:
@@ -99,9 +100,58 @@ Each run below is published as a `.frame` of the orders put to it and a `.wrote`
 | `entered-day` | 8 | 4 | 0 |
 | `entered-immediate` | 3 | 1 | 0 |
 
+## Responder
+
+`IexEquities.Responder.bf` writes what a client is told of its orders, in `Iex.IexEquities.OrderEntry.Fix.v3.12`: each event of the engine's that the venue's transforms declare a report for, as that FIX execution report, framed, numbered and summed as the venue's session sends a message. A report is written from two things at once - the engine's event, and what the client entered of the order it is about - and a program reads one input, so its input is the two joined: the client's messages exactly as the gateway read them, a byte of nought, which no FIX message holds, and then the venue's own events exactly as the market wrote them. Nothing is written for the messages themselves. They are read to remember each order entered, numbered as the gateway numbers them, which is how an event naming an order by its number finds what the client called it and whatever else of what it entered the report carries back.
+
+What was settled when the program was written rather than asked while it ran:
+
+- TransactTime is when a report is sent where the engine's event does not say, and is the venue's open, as when every message says it was sent is
+- it reads the client's FIX messages first and the engine's events after them, in one input: a byte of nought, which no FIX message holds, is where the messages end, and everything after it is the engine's
+- nothing is written for the messages themselves: every report is written after the last of them, in the order the engine said what it reports
+- the first report goes out under MsgSeqNum 2, the session beside this having answered the client's logon under 1, and each after it under the next; a client drawing more from its session than that one answer would be told a number higher, which a program apart from the session cannot know
+- every report says it was sent at the venue's open on the day its runs are said to happen, since a program reading one stream and writing one has no clock
+- every price the engine trades at is taken to be no less than nought, and what it executes of an order to be no more than the order was entered for
+- an average price is kept to four places past the price's own and the rest let go, as the venue's gateway states it
+- a cancel's own reference is the one the first cancel naming the order was sent under, and the order's own where the engine took it away unasked
+- a field carried back from the client is kept to 20 characters, 21 of a time and one of a code, and a longer one is reported as far as that
+- when an event happened is reckoned a date for any time from the first of March 2000 to the end of February 2100
+- it remembers the first 16 orders of a connection, as the gateway beside it does and because a tape cannot grow; an event naming a later order is read and not answered
+
+What the venue declares of its answers that this program does not write, and why:
+
+- fix_invalid_clordid: the gateway beside this hands every order on, and turns none away as it arrives
+- fix_invalid_quantity: the gateway beside this hands every order on, and turns none away as it arrives
+- fix_invalid_side: the gateway beside this hands every order on, and turns none away as it arrives
+- fix_invalid_symbol: the gateway beside this hands every order on, and turns none away as it arrives
+- fix_invalid_price: the gateway beside this hands every order on, and turns none away as it arrives
+- fix_replaced: it is of one order replacing another, and the gateway beside this takes no replace
+- fix_cancel_unknown: it answers a request naming an order that is not open, which the gateway beside this hands on or passes over without saying so
+- fix_cancel_too_late: it answers a request naming an order that is not open, which the gateway beside this hands on or passes over without saying so
+- fix_replace_unknown: it answers a request naming an order that is not open, which the gateway beside this hands on or passes over without saying so
+- fix_replace_too_late: it answers a request naming an order that is not open, which the gateway beside this hands on or passes over without saying so
+- fix_replace_unmatched: it answers OrderCancelReplaceRequest, and only what was entered of an order is kept
+- fix_unhandled_message: it answers a message no request maps, which the gateway beside this reads past
+
+Each run is the gateway's run of the same name and what the market wrote for it, joined, and the answers this wrote:
+
+| Run | Bytes of requests | Bytes of events | Answers | Bytes written |
+| --- | ---: | ---: | ---: | ---: |
+| `crossing` | 591 | 264 | 5 | 1,009 |
+| `cancelling` | 579 | 161 | 3 | 570 |
+| `day` | 1,320 | 668 | 16 | 3,427 |
+| `immediate` | 596 | 256 | 6 | 1,206 |
+
+From the root of the repository, the same join made by hand - the client's requests, the byte of nought, and what the gateway and the market make of those requests:
+
+```
+xxd -r -p < brainfuck/exchanges/iexequities/runs/gateway/crossing.frame > requests
+( cat requests; printf '\0'; bf brainfuck/exchanges/iexequities/IexEquities.Gateway.bf < requests | bf brainfuck/exchanges/iexequities/IexEquities.Market.bf ) \
+  | bf brainfuck/exchanges/iexequities/IexEquities.Responder.bf | xxd -p
+```
 ## Feeds
 
-`IexEquities.DeepPlus.Feed.bf` reads the venue's own events and writes each one the venue's transforms name as a packet of `Iex.IexEquities.DeepPlus.IexTp.v1.05`, one message to a packet. It writes 6 of the 14 events the venue declares for this feed.
+`IexEquities.DeepPlus.Feed.bf` reads the venue's own events and writes each one the venue's transforms name as a packet of `Iex.IexEquities.DeepPlus.IexTp.v1.05`, one message to a packet. It writes 9 of the 14 events the venue declares for this feed.
 
 What was settled when the program was written rather than asked while it ran:
 
@@ -115,23 +165,20 @@ Events the venue declares for it that the program does not write, and why:
 - deepplus_operational_halt_spin: it publishes a message for each Instrument, which a start of day does and an event read off a stream does not
 - deepplus_trading_status: it publishes a message for each Instrument, which a start of day does and an event read off a stream does not
 - deepplus_retail_liquidity_spin: it publishes a message for each Instrument, which a start of day does and an event read off a stream does not
-- deepplus_replaced_traded: fields.reserved_1 is set to ' ', which is not something packet.messages.message.messagedata.orderdeletemessage.reserved1 can be written as
-- deepplus_order_delete: fields.reserved_1 is set to ' ', which is not something packet.messages.message.messagedata.orderdeletemessage.reserved1 can be written as
-- deepplus_replaced_delete: fields.reserved_1 is set to ' ', which is not something packet.messages.message.messagedata.orderdeletemessage.reserved1 can be written as
 
 Each run is what the market wrote for the run of the same name, and the packets this wrote for it:
 
 | Run | Packets |
 | --- | ---: |
 | `crossing` | 5 |
-| `cancelling` | 2 |
-| `sharing` | 5 |
+| `cancelling` | 3 |
+| `sharing` | 6 |
 | `eliminating` | 3 |
-| `day` | 9 |
-| `replacing` | 5 |
+| `day` | 10 |
+| `replacing` | 6 |
 | `entered-crossing` | 4 |
-| `entered-cancelling` | 2 |
-| `entered-day` | 9 |
+| `entered-cancelling` | 3 |
+| `entered-day` | 10 |
 | `entered-immediate` | 3 |
 
 ## Session
@@ -212,7 +259,8 @@ Under `runs/`, in a folder named for each program, is a `.frame` per run, holdin
 | `IexEquities.Fix.bf` | 159,069 | 162,273 | 2,362,122 | 2,362,143 | 168,472 | 168,472 | 2,215 | 132 | 5,384,898 |
 | `IexEquities.Gateway.bf` | 40,803 | 40,576 | 1,398,708 | 1,398,729 | 43,312 | 43,312 | 120 | 107 | 2,965,667 |
 | `IexEquities.Market.bf` | 558,554 | 161,480 | 18,494,596 | 18,495,500 | 186,162 | 186,162 | 466 | 151 | 38,083,071 |
-| `IexEquities.DeepPlus.Feed.bf` | 9,473 | 11,004 | 100,767 | 100,785 | 12,291 | 12,291 | 408 | 180 | 247,199 |
+| `IexEquities.Responder.bf` | 150,423 | 139,278 | 2,923,890 | 2,924,006 | 111,351 | 111,351 | 807 | 427 | 6,361,533 |
+| `IexEquities.DeepPlus.Feed.bf` | 12,519 | 14,608 | 140,296 | 140,314 | 16,311 | 16,311 | 612 | 207 | 341,178 |
 
 ## Running
 

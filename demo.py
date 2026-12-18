@@ -360,6 +360,76 @@ def packets(layout, data, start, end):
     return lines
 
 
+# --- fix, which states its own fields ----------------------------------------------------------------
+
+
+SOH = b"\x01"
+
+# what every message opens and closes with, which says who is talking and not what was said
+ENVELOPE = {"8", "9", "10", "34", "35", "49", "52", "56"}
+
+TYPES = {"0": "Heartbeat", "1": "TestRequest", "2": "ResendRequest", "3": "Reject", "4": "SequenceReset",
+         "5": "Logout", "8": "ExecutionReport", "9": "OrderCancelReject", "A": "Logon",
+         "D": "NewOrderSingle", "F": "OrderCancelRequest", "G": "OrderCancelReplaceRequest"}
+
+TAGS = {"6": "AvgPx", "11": "ClOrdID", "14": "CumQty", "17": "ExecID", "20": "ExecTransType", "31": "LastPx",
+        "32": "LastShares", "37": "OrderID", "38": "OrderQty", "39": "OrdStatus", "40": "OrdType",
+        "41": "OrigClOrdID", "44": "Price", "54": "Side", "55": "Symbol", "58": "Text", "59": "TimeInForce",
+        "60": "TransactTime", "108": "HeartBtInt", "150": "ExecType", "151": "LeavesQty"}
+
+
+def fixed(data, start, end):
+    """Where each FIX message of a stretch of bytes starts and ends, by the length each one states."""
+    parts = []
+    at = start
+
+    while at < end:
+        opened = data.find(SOH, at, end)
+        stated_to = data.find(SOH, opened + 1, end) if opened >= 0 else -1
+        length = data[opened + 1:stated_to]
+
+        if stated_to < 0 or not data.startswith(b"8=FIX", at) or not length.startswith(b"9=") or not length[2:].isdigit():
+            raise Refused(f"a stream stops making sense as FIX at byte {at} of {len(data)}")
+
+        # the trailer is the checksum and is always as long: 10=, three digits and the delimiter
+        trailer = stated_to + 1 + int(length[2:])
+
+        if trailer + 7 > end or not data.startswith(b"10=", trailer) or data[trailer + 6:trailer + 7] != SOH:
+            raise Refused(f"a FIX message at byte {at} does not end where it says it does")
+
+        parts.append((at, trailer + 7))
+        at = trailer + 7
+
+    return parts
+
+
+def spoken(data, start, end):
+    """One FIX message in a line: what it is, and everything it says but its envelope."""
+    fields = [field.partition("=")[::2] for field in data[start:end].decode("latin-1").split("\x01") if field]
+    kind = next((value for tag, value in fields if tag == "35"), "")
+    shown = "  ".join(f"{TAGS.get(tag, tag)}={value}" for tag, value in fields if tag not in ENVELOPE)
+
+    return TYPES.get(kind, f"a message typed {kind}") + (f": {shown}" if shown else "")
+
+
+def requested(requests, data):
+    """Where each of a client's requests starts and ends: by the layout, or as FIX where there is none."""
+    return fixed(data, 0, len(data)) if requests is None else framed(requests["frame"], data)
+
+
+def asking(requests, data, start, end):
+    """One of a client's requests in a line, read the same way."""
+    return spoken(data, start, end) if requests is None else request(requests, data, start, end)
+
+
+def answering(described, data, start, end):
+    """What a responder wrote in one stretch of its output, each answer in a line, read the same way."""
+    if described is None:
+        return [spoken(data, *each) for each in fixed(data, start, end)]
+
+    return packets(described, data, start, end)
+
+
 # --- the book ----------------------------------------------------------------------------------------
 
 
@@ -483,8 +553,10 @@ def played(manifest, venue, programs, named):
 
     if gateway is not None:
         for program in programs:
-            if program["kind"] != "responder" or (described := layout(ROOT / program["path"], ANSWERS)) is None:
+            if program["kind"] != "responder":
                 continue
+
+            described = layout(ROOT / program["path"], ANSWERS)
 
             for run in program["runs"]:
                 if run["name"] == first_run["name"]:
@@ -505,15 +577,15 @@ def played(manifest, venue, programs, named):
 
     if responder is not None:
         ran, described = responder
-        requested = [at for at, _ in framed(layout(gateway.path, REQUESTS)["frame"], gateway.given)]
+        asked_at = [at for at, _ in requested(layout(gateway.path, REQUESTS), gateway.given)]
         base = len(ran.given) - len(market.written)
-        starts = requested + [base + at for at, _ in events]
+        starts = asked_at + [base + at for at, _ in events]
 
         if ran.given[:len(gateway.given)] != gateway.given or ran.given[base:] != market.written:
             raise Refused(f"{ran.path.name}: was not given what the gateway read and the market wrote")
 
         for start, (low, high) in zip(starts, ran.wrote_for(starts)):
-            replies[start] = packets(described, ran.written, low, high)
+            replies[start] = answering(described, ran.written, low, high)
 
         replies = {("request" if start < len(gateway.given) else "event",
                     start if start < len(gateway.given) else start - base): lines
@@ -557,12 +629,12 @@ def played(manifest, venue, programs, named):
 
     if gateway is not None:
         requests = layout(gateway.path, REQUESTS)
-        asked = framed(requests["frame"], gateway.given)
+        asked = requested(requests, gateway.given)
         admitted = gateway.wrote_for([at for at, _ in asked])
 
         for (at, end), (low, high) in zip(asked, admitted):
             step += 1
-            print(f"{step:>3}   client      {request(requests, gateway.given, at, end)}")
+            print(f"{step:>3}   client      {asking(requests, gateway.given, at, end)}")
 
             taken = False
 

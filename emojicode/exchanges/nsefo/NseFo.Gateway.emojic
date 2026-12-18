@@ -54,12 +54,14 @@
   0 ➡️ 🖍🆕 kind
   0 ➡️ 🖍🆕 open
   0 ➡️ 🖍🆕 next
+  0 ➡️ 🖍🆕 carried
+  0 ➡️ 🖍🆕 restated
 
   💭 each order admitted: the reference its client named it by, and the number it was given
   🆕🍨🐚🔢🍆❗️ ➡️ 🖍🆕 references
   🆕🍨🐚🔢🍆❗️ ➡️ 🖍🆕 numbers
   💭 the last number given, and the place of the next message sent to the engine
-  0 ➡️ admitted
+  0 ➡️ 🖍🆕 admitted
   1 ➡️ 🖍🆕 sent
   💭 where the connection rests, as Nse Nnf states it: 0 is NotSignedOn, 1 is SignedOn
   0 ➡️ 🖍🆕 state
@@ -92,6 +94,327 @@
     0 ➡️ 🖍 open
     ↪️ state 🙌 1 🍇
       1 ➡️ 🖍 open
+    🍉
+
+    💭 nnf_order_entry: orderentryrequestmessage becomes newordermessage
+    0 ➡️ 🖍 met
+    ↪️ reach ▶️🙌 144 🍇
+      1 ➡️ 🖍 met
+      position ➕ 0 ➡️ 🖍 began
+      💭 its value, a byte at a time, each masked because a byte here is signed
+      0 ➡️ 🖍 probe
+      began ➕ 0 ➡️ 🖍 cursor
+      🔢 🐽 frame cursor❗️❗️ ➡️ 🖍 raw
+      raw ⭕ 255 ➡️ 🖍 digit
+      probe ✖ 256 ➡️ 🖍 probe
+      probe ➕ digit ➡️ 🖍 probe
+      began ➕ 1 ➡️ 🖍 cursor
+      🔢 🐽 frame cursor❗️❗️ ➡️ 🖍 raw
+      raw ⭕ 255 ➡️ 🖍 digit
+      probe ✖ 256 ➡️ 🖍 probe
+      probe ➕ digit ➡️ 🖍 probe
+
+      0 ➡️ 🖍 hit
+      ↪️ probe 🙌 2000 🍇
+        1 ➡️ 🖍 hit
+      🍉
+      ↪️ hit 🙌 0 🍇
+        0 ➡️ 🖍 met
+      🍉
+    🍉
+    ↪️ open 🙌 0 🍇
+      0 ➡️ 🖍 met
+    🍉
+    ↪️ met 🙌 1 🍇
+      position ➕ 98 ➡️ 🖍 began
+      💭 its value, a byte at a time, each masked because a byte here is signed
+      0 ➡️ 🖍 reference
+      began ➕ 0 ➡️ 🖍 cursor
+      🔢 🐽 frame cursor❗️❗️ ➡️ 🖍 raw
+      raw ⭕ 255 ➡️ 🖍 digit
+      reference ✖ 256 ➡️ 🖍 reference
+      reference ➕ digit ➡️ 🖍 reference
+      began ➕ 1 ➡️ 🖍 cursor
+      🔢 🐽 frame cursor❗️❗️ ➡️ 🖍 raw
+      raw ⭕ 255 ➡️ 🖍 digit
+      reference ✖ 256 ➡️ 🖍 reference
+      reference ➕ digit ➡️ 🖍 reference
+      began ➕ 2 ➡️ 🖍 cursor
+      🔢 🐽 frame cursor❗️❗️ ➡️ 🖍 raw
+      raw ⭕ 255 ➡️ 🖍 digit
+      reference ✖ 256 ➡️ 🖍 reference
+      reference ➕ digit ➡️ 🖍 reference
+      began ➕ 3 ➡️ 🖍 cursor
+      🔢 🐽 frame cursor❗️❗️ ➡️ 🖍 raw
+      raw ⭕ 255 ➡️ 🖍 digit
+      reference ✖ 256 ➡️ 🖍 reference
+      reference ➕ digit ➡️ 🖍 reference
+      began ➕ 4 ➡️ 🖍 cursor
+      🔢 🐽 frame cursor❗️❗️ ➡️ 🖍 raw
+      raw ⭕ 255 ➡️ 🖍 digit
+      reference ✖ 256 ➡️ 🖍 reference
+      reference ➕ digit ➡️ 🖍 reference
+      began ➕ 5 ➡️ 🖍 cursor
+      🔢 🐽 frame cursor❗️❗️ ➡️ 🖍 raw
+      raw ⭕ 255 ➡️ 🖍 digit
+      reference ✖ 256 ➡️ 🖍 reference
+      reference ➕ digit ➡️ 🖍 reference
+      began ➕ 6 ➡️ 🖍 cursor
+      🔢 🐽 frame cursor❗️❗️ ➡️ 🖍 raw
+      raw ⭕ 255 ➡️ 🖍 digit
+      reference ✖ 256 ➡️ 🖍 reference
+      reference ➕ digit ➡️ 🖍 reference
+      began ➕ 7 ➡️ 🖍 cursor
+      🔢 🐽 frame cursor❗️❗️ ➡️ 🖍 raw
+      raw ⭕ 255 ➡️ 🖍 digit
+      reference ✖ 256 ➡️ 🖍 reference
+      reference ➕ digit ➡️ 🖍 reference
+
+      💭 a new order: the next number, and remembered under the reference it came with
+      admitted ➕ 1 ➡️ 🖍 admitted
+      admitted ➡️ 🖍 order
+      🐻 references reference❗️
+      🐻 numbers order❗️
+      ↪️ order ▶️ 0 🍇
+        wrote ➕ 📇 🔤🔤❗️ ➕ 🔪 table 43 1❗️ ➕ 🔪 table 0 1❗️ ➡️ 🖍 wrote
+        wrote ➕ 📇 🔤N🔤❗️ ➡️ 🖍 wrote
+        wrote ➕ 📇 🔤🔤❗️ ➕ 🔪 table 0 1❗️ ➕ 🔪 table 88 1❗️ ➕ 🔪 table 253 1❗️ ➕ 🔪 table 181 1❗️ ➕ 🔪 table 45 1❗️ ➕ 🔪 table 205 1❗️ ➕ 🔪 table 134 1❗️ ➕ 🔪 table 24 1❗️ ➡️ 🖍 wrote
+        sent ➡️ 🖍 taken
+        taken ➡️ 🖍 code
+        code ⭕ 255 ➡️ 🖍 code
+        wrote ➕ 🔪 table code 1❗️ ➡️ 🖍 wrote
+        taken 👉 8 ➡️ 🖍 code
+        code ⭕ 255 ➡️ 🖍 code
+        wrote ➕ 🔪 table code 1❗️ ➡️ 🖍 wrote
+        taken 👉 16 ➡️ 🖍 code
+        code ⭕ 255 ➡️ 🖍 code
+        wrote ➕ 🔪 table code 1❗️ ➡️ 🖍 wrote
+        taken 👉 24 ➡️ 🖍 code
+        code ⭕ 255 ➡️ 🖍 code
+        wrote ➕ 🔪 table code 1❗️ ➡️ 🖍 wrote
+        taken 👉 32 ➡️ 🖍 code
+        code ⭕ 255 ➡️ 🖍 code
+        wrote ➕ 🔪 table code 1❗️ ➡️ 🖍 wrote
+        taken 👉 40 ➡️ 🖍 code
+        code ⭕ 255 ➡️ 🖍 code
+        wrote ➕ 🔪 table code 1❗️ ➡️ 🖍 wrote
+        taken 👉 48 ➡️ 🖍 code
+        code ⭕ 255 ➡️ 🖍 code
+        wrote ➕ 🔪 table code 1❗️ ➡️ 🖍 wrote
+        taken 👉 56 ➡️ 🖍 code
+        code ⭕ 255 ➡️ 🖍 code
+        wrote ➕ 🔪 table code 1❗️ ➡️ 🖍 wrote
+        order ➡️ 🖍 taken
+        taken ➡️ 🖍 code
+        code ⭕ 255 ➡️ 🖍 code
+        wrote ➕ 🔪 table code 1❗️ ➡️ 🖍 wrote
+        taken 👉 8 ➡️ 🖍 code
+        code ⭕ 255 ➡️ 🖍 code
+        wrote ➕ 🔪 table code 1❗️ ➡️ 🖍 wrote
+        taken 👉 16 ➡️ 🖍 code
+        code ⭕ 255 ➡️ 🖍 code
+        wrote ➕ 🔪 table code 1❗️ ➡️ 🖍 wrote
+        taken 👉 24 ➡️ 🖍 code
+        code ⭕ 255 ➡️ 🖍 code
+        wrote ➕ 🔪 table code 1❗️ ➡️ 🖍 wrote
+        taken 👉 32 ➡️ 🖍 code
+        code ⭕ 255 ➡️ 🖍 code
+        wrote ➕ 🔪 table code 1❗️ ➡️ 🖍 wrote
+        taken 👉 40 ➡️ 🖍 code
+        code ⭕ 255 ➡️ 🖍 code
+        wrote ➕ 🔪 table code 1❗️ ➡️ 🖍 wrote
+        taken 👉 48 ➡️ 🖍 code
+        code ⭕ 255 ➡️ 🖍 code
+        wrote ➕ 🔪 table code 1❗️ ➡️ 🖍 wrote
+        taken 👉 56 ➡️ 🖍 code
+        code ⭕ 255 ➡️ 🖍 code
+        wrote ➕ 🔪 table code 1❗️ ➡️ 🖍 wrote
+        💭 token, from tokenno
+        position ➕ 54 ➡️ 🖍 began
+        💭 its value, a byte at a time, each masked because a byte here is signed
+        0 ➡️ 🖍 carried
+        began ➕ 0 ➡️ 🖍 cursor
+        🔢 🐽 frame cursor❗️❗️ ➡️ 🖍 raw
+        raw ⭕ 255 ➡️ 🖍 digit
+        carried ✖ 256 ➡️ 🖍 carried
+        carried ➕ digit ➡️ 🖍 carried
+        began ➕ 1 ➡️ 🖍 cursor
+        🔢 🐽 frame cursor❗️❗️ ➡️ 🖍 raw
+        raw ⭕ 255 ➡️ 🖍 digit
+        carried ✖ 256 ➡️ 🖍 carried
+        carried ➕ digit ➡️ 🖍 carried
+        began ➕ 2 ➡️ 🖍 cursor
+        🔢 🐽 frame cursor❗️❗️ ➡️ 🖍 raw
+        raw ⭕ 255 ➡️ 🖍 digit
+        carried ✖ 256 ➡️ 🖍 carried
+        carried ➕ digit ➡️ 🖍 carried
+        began ➕ 3 ➡️ 🖍 cursor
+        🔢 🐽 frame cursor❗️❗️ ➡️ 🖍 raw
+        raw ⭕ 255 ➡️ 🖍 digit
+        carried ✖ 256 ➡️ 🖍 carried
+        carried ➕ digit ➡️ 🖍 carried
+
+        carried ➡️ 🖍 taken
+        taken ➡️ 🖍 code
+        code ⭕ 255 ➡️ 🖍 code
+        wrote ➕ 🔪 table code 1❗️ ➡️ 🖍 wrote
+        taken 👉 8 ➡️ 🖍 code
+        code ⭕ 255 ➡️ 🖍 code
+        wrote ➕ 🔪 table code 1❗️ ➡️ 🖍 wrote
+        taken 👉 16 ➡️ 🖍 code
+        code ⭕ 255 ➡️ 🖍 code
+        wrote ➕ 🔪 table code 1❗️ ➡️ 🖍 wrote
+        taken 👉 24 ➡️ 🖍 code
+        code ⭕ 255 ➡️ 🖍 code
+        wrote ➕ 🔪 table code 1❗️ ➡️ 🖍 wrote
+        💭 side, from buysellindicator
+        position ➕ 118 ➡️ 🖍 began
+        💭 its value, a byte at a time, each masked because a byte here is signed
+        0 ➡️ 🖍 carried
+        began ➕ 0 ➡️ 🖍 cursor
+        🔢 🐽 frame cursor❗️❗️ ➡️ 🖍 raw
+        raw ⭕ 255 ➡️ 🖍 digit
+        carried ✖ 256 ➡️ 🖍 carried
+        carried ➕ digit ➡️ 🖍 carried
+        began ➕ 1 ➡️ 🖍 cursor
+        🔢 🐽 frame cursor❗️❗️ ➡️ 🖍 raw
+        raw ⭕ 255 ➡️ 🖍 digit
+        carried ✖ 256 ➡️ 🖍 carried
+        carried ➕ digit ➡️ 🖍 carried
+
+        carried ➡️ 🖍 restated
+        ↪️ carried 🙌 1 🍇
+          66 ➡️ 🖍 restated
+        🍉
+        ↪️ carried 🙌 2 🍇
+          83 ➡️ 🖍 restated
+        🍉
+        restated ➡️ 🖍 taken
+        taken ➡️ 🖍 code
+        code ⭕ 255 ➡️ 🖍 code
+        wrote ➕ 🔪 table code 1❗️ ➡️ 🖍 wrote
+        💭 price, from price
+        position ➕ 140 ➡️ 🖍 began
+        💭 its value, a byte at a time, each masked because a byte here is signed
+        0 ➡️ 🖍 carried
+        began ➕ 0 ➡️ 🖍 cursor
+        🔢 🐽 frame cursor❗️❗️ ➡️ 🖍 raw
+        raw ⭕ 255 ➡️ 🖍 digit
+        carried ✖ 256 ➡️ 🖍 carried
+        carried ➕ digit ➡️ 🖍 carried
+        began ➕ 1 ➡️ 🖍 cursor
+        🔢 🐽 frame cursor❗️❗️ ➡️ 🖍 raw
+        raw ⭕ 255 ➡️ 🖍 digit
+        carried ✖ 256 ➡️ 🖍 carried
+        carried ➕ digit ➡️ 🖍 carried
+        began ➕ 2 ➡️ 🖍 cursor
+        🔢 🐽 frame cursor❗️❗️ ➡️ 🖍 raw
+        raw ⭕ 255 ➡️ 🖍 digit
+        carried ✖ 256 ➡️ 🖍 carried
+        carried ➕ digit ➡️ 🖍 carried
+        began ➕ 3 ➡️ 🖍 cursor
+        🔢 🐽 frame cursor❗️❗️ ➡️ 🖍 raw
+        raw ⭕ 255 ➡️ 🖍 digit
+        carried ✖ 256 ➡️ 🖍 carried
+        carried ➕ digit ➡️ 🖍 carried
+
+        carried ➡️ 🖍 restated
+        ↪️ carried 🙌 0 🍇
+          0 ➡️ 🖍 restated
+        🍉
+        restated ➡️ 🖍 taken
+        taken ➡️ 🖍 code
+        code ⭕ 255 ➡️ 🖍 code
+        wrote ➕ 🔪 table code 1❗️ ➡️ 🖍 wrote
+        taken 👉 8 ➡️ 🖍 code
+        code ⭕ 255 ➡️ 🖍 code
+        wrote ➕ 🔪 table code 1❗️ ➡️ 🖍 wrote
+        taken 👉 16 ➡️ 🖍 code
+        code ⭕ 255 ➡️ 🖍 code
+        wrote ➕ 🔪 table code 1❗️ ➡️ 🖍 wrote
+        taken 👉 24 ➡️ 🖍 code
+        code ⭕ 255 ➡️ 🖍 code
+        wrote ➕ 🔪 table code 1❗️ ➡️ 🖍 wrote
+        taken 👉 32 ➡️ 🖍 code
+        code ⭕ 255 ➡️ 🖍 code
+        wrote ➕ 🔪 table code 1❗️ ➡️ 🖍 wrote
+        taken 👉 40 ➡️ 🖍 code
+        code ⭕ 255 ➡️ 🖍 code
+        wrote ➕ 🔪 table code 1❗️ ➡️ 🖍 wrote
+        taken 👉 48 ➡️ 🖍 code
+        code ⭕ 255 ➡️ 🖍 code
+        wrote ➕ 🔪 table code 1❗️ ➡️ 🖍 wrote
+        taken 👉 56 ➡️ 🖍 code
+        code ⭕ 255 ➡️ 🖍 code
+        wrote ➕ 🔪 table code 1❗️ ➡️ 🖍 wrote
+        💭 quantity, from volume
+        position ➕ 132 ➡️ 🖍 began
+        💭 its value, a byte at a time, each masked because a byte here is signed
+        0 ➡️ 🖍 carried
+        began ➕ 0 ➡️ 🖍 cursor
+        🔢 🐽 frame cursor❗️❗️ ➡️ 🖍 raw
+        raw ⭕ 255 ➡️ 🖍 digit
+        carried ✖ 256 ➡️ 🖍 carried
+        carried ➕ digit ➡️ 🖍 carried
+        began ➕ 1 ➡️ 🖍 cursor
+        🔢 🐽 frame cursor❗️❗️ ➡️ 🖍 raw
+        raw ⭕ 255 ➡️ 🖍 digit
+        carried ✖ 256 ➡️ 🖍 carried
+        carried ➕ digit ➡️ 🖍 carried
+        began ➕ 2 ➡️ 🖍 cursor
+        🔢 🐽 frame cursor❗️❗️ ➡️ 🖍 raw
+        raw ⭕ 255 ➡️ 🖍 digit
+        carried ✖ 256 ➡️ 🖍 carried
+        carried ➕ digit ➡️ 🖍 carried
+        began ➕ 3 ➡️ 🖍 cursor
+        🔢 🐽 frame cursor❗️❗️ ➡️ 🖍 raw
+        raw ⭕ 255 ➡️ 🖍 digit
+        carried ✖ 256 ➡️ 🖍 carried
+        carried ➕ digit ➡️ 🖍 carried
+
+        carried ➡️ 🖍 taken
+        taken ➡️ 🖍 code
+        code ⭕ 255 ➡️ 🖍 code
+        wrote ➕ 🔪 table code 1❗️ ➡️ 🖍 wrote
+        taken 👉 8 ➡️ 🖍 code
+        code ⭕ 255 ➡️ 🖍 code
+        wrote ➕ 🔪 table code 1❗️ ➡️ 🖍 wrote
+        taken 👉 16 ➡️ 🖍 code
+        code ⭕ 255 ➡️ 🖍 code
+        wrote ➕ 🔪 table code 1❗️ ➡️ 🖍 wrote
+        taken 👉 24 ➡️ 🖍 code
+        code ⭕ 255 ➡️ 🖍 code
+        wrote ➕ 🔪 table code 1❗️ ➡️ 🖍 wrote
+        💭 timeinforce, from the bit ioc of storderflags
+        position ➕ 164 ➡️ 🖍 began
+        💭 its value, a byte at a time, each masked because a byte here is signed
+        0 ➡️ 🖍 carried
+        began ➕ 0 ➡️ 🖍 cursor
+        🔢 🐽 frame cursor❗️❗️ ➡️ 🖍 raw
+        raw ⭕ 255 ➡️ 🖍 digit
+        carried ✖ 256 ➡️ 🖍 carried
+        carried ➕ digit ➡️ 🖍 carried
+        began ➕ 1 ➡️ 🖍 cursor
+        🔢 🐽 frame cursor❗️❗️ ➡️ 🖍 raw
+        raw ⭕ 255 ➡️ 🖍 digit
+        carried ✖ 256 ➡️ 🖍 carried
+        carried ➕ digit ➡️ 🖍 carried
+
+        carried 👉 9 ➡️ 🖍 carried
+        carried ⭕ 1 ➡️ 🖍 carried
+        carried ➡️ 🖍 restated
+        ↪️ carried 🙌 0 🍇
+          0 ➡️ 🖍 restated
+        🍉
+        ↪️ carried 🙌 1 🍇
+          1 ➡️ 🖍 restated
+        🍉
+        restated ➡️ 🖍 taken
+        taken ➡️ 🖍 code
+        code ⭕ 255 ➡️ 🖍 code
+        wrote ➕ 🔪 table code 1❗️ ➡️ 🖍 wrote
+        sent ➕ 1 ➡️ 🖍 sent
+      🍉
     🍉
 
     💭 nnf_order_cancel: ordercancellationrequestmessage becomes cancelordermessage

@@ -342,90 +342,66 @@
     },
     {
       "language": "brainfuck",
-      "kind": "gateway",
-      "venue": "NseFo",
-      "path": "brainfuck/exchanges/nsefo/NseFo.Gateway.bf",
-      "reads": "NseIndia.NseFo.OrderEntry.Nnf.v9.50",
-      "writes": "NseIndia.NseFo.BasicMatchingEngine.Ipc.v2026.Basic",
-      "runs": []
-    },
-    {
-      "language": "brainfuck",
-      "kind": "market",
-      "venue": "NseFo",
-      "path": "brainfuck/exchanges/nsefo/NseFo.Market.bf",
-      "reads": "NseIndia.NseFo.BasicMatchingEngine.Ipc.v2026.Basic",
-      "writes": "NseIndia.NseFo.BasicMatchingEngine.Ipc.v2026.Basic",
+      "kind": "responder",
+      "venue": "IexEquities",
+      "path": "brainfuck/exchanges/iexequities/IexEquities.Responder.bf",
+      "reads": "Iex.IexEquities.OrderEntry.Fix.v3.12",
+      "writes": "Iex.IexEquities.OrderEntry.Fix.v3.12",
       "runs": [
         {
           "name": "crossing",
-          "frame": "brainfuck/exchanges/nsefo/runs/market/crossing.frame",
-          "wrote": "brainfuck/exchanges/nsefo/runs/market/crossing.wrote"
+          "frame": "brainfuck/exchanges/iexequities/runs/responder/crossing.frame",
+          "wrote": "brainfuck/exchanges/iexequities/runs/responder/crossing.wrote"
         },
         {
           "name": "cancelling",
-          "frame": "brainfuck/exchanges/nsefo/runs/market/cancelling.frame",
-          "wrote": "brainfuck/exchanges/nsefo/runs/market/cancelling.wrote"
-        },
-        {
-          "name": "sharing",
-          "frame": "brainfuck/exchanges/nsefo/runs/market/sharing.frame",
-          "wrote": "brainfuck/exchanges/nsefo/runs/market/sharing.wrote"
-        },
-        {
-          "name": "eliminating",
-          "frame": "brainfuck/exchanges/nsefo/runs/market/eliminating.frame",
-          "wrote": "brainfuck/exchanges/nsefo/runs/market/eliminating.wrote"
+          "frame": "brainfuck/exchanges/iexequities/runs/responder/cancelling.frame",
+          "wrote": "brainfuck/exchanges/iexequities/runs/responder/cancelling.wrote"
         },
         {
           "name": "day",
-          "frame": "brainfuck/exchanges/nsefo/runs/market/day.frame",
-          "wrote": "brainfuck/exchanges/nsefo/runs/market/day.wrote"
+          "frame": "brainfuck/exchanges/iexequities/runs/responder/day.frame",
+          "wrote": "brainfuck/exchanges/iexequities/runs/responder/day.wrote"
         },
         {
-          "name": "replacing",
-          "frame": "brainfuck/exchanges/nsefo/runs/market/replacing.frame",
-          "wrote": "brainfuck/exchanges/nsefo/runs/market/replacing.wrote"
+          "name": "immediate",
+          "frame": "brainfuck/exchanges/iexequities/runs/responder/immediate.frame",
+          "wrote": "brainfuck/exchanges/iexequities/runs/responder/immediate.wrote"
         }
       ]
     },
     {
       "language": "brainfuck",
-      "kind": "feed",
+      "kind": "gateway",
       "venue": "NseFo",
-      "path": "brainfuck/exchanges/nsefo/NseFo.Mtbt.Feed.bf",
-      "reads": "NseIndia.NseFo.BasicMatchingEngine.Ipc.v2026.Basic",
-      "writes": "NseIndia.NseFo.Mtbt.Tbt.v7.1",
+      "path": "brainfuck/exchanges/nsefo/NseFo.Gateway.bf",
+      "reads": "NseIndia.NseFo.OrderEntry.Nnf.v9.50",
+      "writes": "NseIndia.NseFo.BasicMatchingEngine.Ipc.v2026.Basic",
       "runs": [
         {
           "name": "crossing",
-          "frame": "brainfuck/exchanges/nsefo/runs/mtbt.feed/crossing.frame",
-          "wrote": "brainfuck/exchanges/nsefo/runs/mtbt.feed/crossing.wrote"
+          "frame": "brainfuck/exchanges/nsefo/runs/gateway/crossing.frame",
+          "wrote": "brainfuck/exchanges/nsefo/runs/gateway/crossing.wrote"
         },
         {
           "name": "cancelling",
-          "frame": "brainfuck/exchanges/nsefo/runs/mtbt.feed/cancelling.frame",
-          "wrote": "brainfuck/exchanges/nsefo/runs/mtbt.feed/cancelling.wrote"
+          "frame": "brainfuck/exchanges/nsefo/runs/gateway/cancelling.frame",
+          "wrote": "brainfuck/exchanges/nsefo/runs/gateway/cancelling.wrote"
         },
         {
-          "name": "sharing",
-          "frame": "brainfuck/exchanges/nsefo/runs/mtbt.feed/sharing.frame",
-          "wrote": "brainfuck/exchanges/nsefo/runs/mtbt.feed/sharing.wrote"
-        },
-        {
-          "name": "eliminating",
-          "frame": "brainfuck/exchanges/nsefo/runs/mtbt.feed/eliminating.frame",
-          "wrote": "brainfuck/exchanges/nsefo/runs/mtbt.feed/eliminating.wrote"
+          "name": "unadmitted",
+          "frame": "brainfuck/exchanges/nsefo/runs/gateway/unadmitted.frame",
+          "wrote": "brainfuck/exchanges/nsefo/runs/gateway/unadmitted.wrote"
         },
         {
           "name": "day",
-          "frame": "brainfuck/exchanges/nsefo/runs/mtbt.feed/day.frame",
-          "wrote": "brainfuck/exchanges/nsefo/runs/mtbt.feed/day.wrote"
+          "frame": "brainfuck/exchanges/nsefo/runs/gateway/day.frame",
+          "wrote": "brainfuck/exchanges/nsefo/runs/gateway/day.wrote"
         },
         {
-          "name": "replacing",
-          "frame": "brainfuck/exchanges/nsefo/runs/mtbt.feed/replacing.frame",
-          "wrote": "brainfuck/exchanges/nsefo/runs/mtbt.feed/replacing.wrote"
+          "name": "immediate",
+          "frame": "brainfuck/exchanges/nsefo/runs/gateway/immediate.frame",
+          "wrote": "brainfuck/exchanges/nsefo/runs/gateway/immediate.wrote"
         }
       ]
     },
@@ -1417,7 +1393,128 @@
       "kind": "decoder",
       "path": "brainfuck/protocols/nseindia/nsefo/orderentry/NseFo.OrderEntry.Nnf.v9.50.Client.bf",
       "reads": "NseIndia.NseFo.OrderEntry.Nnf.v9.50",
-      "runs": []
+      "runs": [
+        {
+          "name": "Sample.spreadorderentrymessage",
+          "frame": "brainfuck/protocols/nseindia/nsefo/orderentry/frames/orderentry.nnf.v9.50.client/Sample.spreadorderentrymessage.frame",
+          "wrote": "brainfuck/protocols/nseindia/nsefo/orderentry/frames/orderentry.nnf.v9.50.client/Sample.spreadorderentrymessage.wrote"
+        },
+        {
+          "name": "Sample.orderentryrequestmessage",
+          "frame": "brainfuck/protocols/nseindia/nsefo/orderentry/frames/orderentry.nnf.v9.50.client/Sample.orderentryrequestmessage.frame",
+          "wrote": "brainfuck/protocols/nseindia/nsefo/orderentry/frames/orderentry.nnf.v9.50.client/Sample.orderentryrequestmessage.wrote"
+        },
+        {
+          "name": "Sample.ordermodificationrequestmessage",
+          "frame": "brainfuck/protocols/nseindia/nsefo/orderentry/frames/orderentry.nnf.v9.50.client/Sample.ordermodificationrequestmessage.frame",
+          "wrote": "brainfuck/protocols/nseindia/nsefo/orderentry/frames/orderentry.nnf.v9.50.client/Sample.ordermodificationrequestmessage.wrote"
+        },
+        {
+          "name": "Sample.ordercancellationrequestmessage",
+          "frame": "brainfuck/protocols/nseindia/nsefo/orderentry/frames/orderentry.nnf.v9.50.client/Sample.ordercancellationrequestmessage.frame",
+          "wrote": "brainfuck/protocols/nseindia/nsefo/orderentry/frames/orderentry.nnf.v9.50.client/Sample.ordercancellationrequestmessage.wrote"
+        },
+        {
+          "name": "Sample.killswitchrequestmessage",
+          "frame": "brainfuck/protocols/nseindia/nsefo/orderentry/frames/orderentry.nnf.v9.50.client/Sample.killswitchrequestmessage.frame",
+          "wrote": "brainfuck/protocols/nseindia/nsefo/orderentry/frames/orderentry.nnf.v9.50.client/Sample.killswitchrequestmessage.wrote"
+        },
+        {
+          "name": "Sample.signonrequestinmessage",
+          "frame": "brainfuck/protocols/nseindia/nsefo/orderentry/frames/orderentry.nnf.v9.50.client/Sample.signonrequestinmessage.frame",
+          "wrote": "brainfuck/protocols/nseindia/nsefo/orderentry/frames/orderentry.nnf.v9.50.client/Sample.signonrequestinmessage.wrote"
+        },
+        {
+          "name": "Sample.tradeinquirymessage",
+          "frame": "brainfuck/protocols/nseindia/nsefo/orderentry/frames/orderentry.nnf.v9.50.client/Sample.tradeinquirymessage.frame",
+          "wrote": "brainfuck/protocols/nseindia/nsefo/orderentry/frames/orderentry.nnf.v9.50.client/Sample.tradeinquirymessage.wrote"
+        },
+        {
+          "name": "Sample.userordervaluelimitupdatemessage",
+          "frame": "brainfuck/protocols/nseindia/nsefo/orderentry/frames/orderentry.nnf.v9.50.client/Sample.userordervaluelimitupdatemessage.frame",
+          "wrote": "brainfuck/protocols/nseindia/nsefo/orderentry/frames/orderentry.nnf.v9.50.client/Sample.userordervaluelimitupdatemessage.wrote"
+        },
+        {
+          "name": "Sample.useraddressunlockrequestmessage",
+          "frame": "brainfuck/protocols/nseindia/nsefo/orderentry/frames/orderentry.nnf.v9.50.client/Sample.useraddressunlockrequestmessage.frame",
+          "wrote": "brainfuck/protocols/nseindia/nsefo/orderentry/frames/orderentry.nnf.v9.50.client/Sample.useraddressunlockrequestmessage.wrote"
+        },
+        {
+          "name": "Sample.pricemodificationmessage",
+          "frame": "brainfuck/protocols/nseindia/nsefo/orderentry/frames/orderentry.nnf.v9.50.client/Sample.pricemodificationmessage.frame",
+          "wrote": "brainfuck/protocols/nseindia/nsefo/orderentry/frames/orderentry.nnf.v9.50.client/Sample.pricemodificationmessage.wrote"
+        },
+        {
+          "name": "Sample.updatelocaldatabaseinmessage",
+          "frame": "brainfuck/protocols/nseindia/nsefo/orderentry/frames/orderentry.nnf.v9.50.client/Sample.updatelocaldatabaseinmessage.frame",
+          "wrote": "brainfuck/protocols/nseindia/nsefo/orderentry/frames/orderentry.nnf.v9.50.client/Sample.updatelocaldatabaseinmessage.wrote"
+        },
+        {
+          "name": "Sample.normalorderlimitupdatemessage",
+          "frame": "brainfuck/protocols/nseindia/nsefo/orderentry/frames/orderentry.nnf.v9.50.client/Sample.normalorderlimitupdatemessage.frame",
+          "wrote": "brainfuck/protocols/nseindia/nsefo/orderentry/frames/orderentry.nnf.v9.50.client/Sample.normalorderlimitupdatemessage.wrote"
+        },
+        {
+          "name": "Sample.boxsignonrequestinmessage",
+          "frame": "brainfuck/protocols/nseindia/nsefo/orderentry/frames/orderentry.nnf.v9.50.client/Sample.boxsignonrequestinmessage.frame",
+          "wrote": "brainfuck/protocols/nseindia/nsefo/orderentry/frames/orderentry.nnf.v9.50.client/Sample.boxsignonrequestinmessage.wrote"
+        },
+        {
+          "name": "Sample.resetuserpasswordmessage",
+          "frame": "brainfuck/protocols/nseindia/nsefo/orderentry/frames/orderentry.nnf.v9.50.client/Sample.resetuserpasswordmessage.frame",
+          "wrote": "brainfuck/protocols/nseindia/nsefo/orderentry/frames/orderentry.nnf.v9.50.client/Sample.resetuserpasswordmessage.wrote"
+        },
+        {
+          "name": "Sample.collateraluserstatuschangerequestmessage",
+          "frame": "brainfuck/protocols/nseindia/nsefo/orderentry/frames/orderentry.nnf.v9.50.client/Sample.collateraluserstatuschangerequestmessage.frame",
+          "wrote": "brainfuck/protocols/nseindia/nsefo/orderentry/frames/orderentry.nnf.v9.50.client/Sample.collateraluserstatuschangerequestmessage.wrote"
+        },
+        {
+          "name": "Sample.usertrademodifycancelstatuschangerequestmessage",
+          "frame": "brainfuck/protocols/nseindia/nsefo/orderentry/frames/orderentry.nnf.v9.50.client/Sample.usertrademodifycancelstatuschangerequestmessage.frame",
+          "wrote": "brainfuck/protocols/nseindia/nsefo/orderentry/frames/orderentry.nnf.v9.50.client/Sample.usertrademodifycancelstatuschangerequestmessage.wrote"
+        },
+        {
+          "name": "Sample.gatewayrouterrequestmessage",
+          "frame": "brainfuck/protocols/nseindia/nsefo/orderentry/frames/orderentry.nnf.v9.50.client/Sample.gatewayrouterrequestmessage.frame",
+          "wrote": "brainfuck/protocols/nseindia/nsefo/orderentry/frames/orderentry.nnf.v9.50.client/Sample.gatewayrouterrequestmessage.wrote"
+        },
+        {
+          "name": "Sample.downloadrequestmessage",
+          "frame": "brainfuck/protocols/nseindia/nsefo/orderentry/frames/orderentry.nnf.v9.50.client/Sample.downloadrequestmessage.frame",
+          "wrote": "brainfuck/protocols/nseindia/nsefo/orderentry/frames/orderentry.nnf.v9.50.client/Sample.downloadrequestmessage.wrote"
+        },
+        {
+          "name": "Sample.systeminformationinmessage",
+          "frame": "brainfuck/protocols/nseindia/nsefo/orderentry/frames/orderentry.nnf.v9.50.client/Sample.systeminformationinmessage.frame",
+          "wrote": "brainfuck/protocols/nseindia/nsefo/orderentry/frames/orderentry.nnf.v9.50.client/Sample.systeminformationinmessage.wrote"
+        },
+        {
+          "name": "Sample.exchangeportfoliorequestmessage",
+          "frame": "brainfuck/protocols/nseindia/nsefo/orderentry/frames/orderentry.nnf.v9.50.client/Sample.exchangeportfoliorequestmessage.frame",
+          "wrote": "brainfuck/protocols/nseindia/nsefo/orderentry/frames/orderentry.nnf.v9.50.client/Sample.exchangeportfoliorequestmessage.wrote"
+        },
+        {
+          "name": "Sample.secureboxregistrationrequestinmessage",
+          "frame": "brainfuck/protocols/nseindia/nsefo/orderentry/frames/orderentry.nnf.v9.50.client/Sample.secureboxregistrationrequestinmessage.frame",
+          "wrote": "brainfuck/protocols/nseindia/nsefo/orderentry/frames/orderentry.nnf.v9.50.client/Sample.secureboxregistrationrequestinmessage.wrote"
+        },
+        {
+          "name": "Sample.boxsignoffmessage",
+          "frame": "brainfuck/protocols/nseindia/nsefo/orderentry/frames/orderentry.nnf.v9.50.client/Sample.boxsignoffmessage.frame",
+          "wrote": "brainfuck/protocols/nseindia/nsefo/orderentry/frames/orderentry.nnf.v9.50.client/Sample.boxsignoffmessage.wrote"
+        },
+        {
+          "name": "Sample.signoffrequestinmessage",
+          "frame": "brainfuck/protocols/nseindia/nsefo/orderentry/frames/orderentry.nnf.v9.50.client/Sample.signoffrequestinmessage.frame",
+          "wrote": "brainfuck/protocols/nseindia/nsefo/orderentry/frames/orderentry.nnf.v9.50.client/Sample.signoffrequestinmessage.wrote"
+        },
+        {
+          "name": "Sample.heartbeatmessage",
+          "frame": "brainfuck/protocols/nseindia/nsefo/orderentry/frames/orderentry.nnf.v9.50.client/Sample.heartbeatmessage.frame",
+          "wrote": "brainfuck/protocols/nseindia/nsefo/orderentry/frames/orderentry.nnf.v9.50.client/Sample.heartbeatmessage.wrote"
+        }
+      ]
     },
     {
       "language": "brainfuck",
@@ -1431,9 +1528,39 @@
           "wrote": "brainfuck/protocols/nseindia/nsefo/orderentry/frames/orderentry.nnf.v9.50.server/Sample.messagerecordmessage.wrote"
         },
         {
+          "name": "Sample.ordercancellationconfirmationmessage",
+          "frame": "brainfuck/protocols/nseindia/nsefo/orderentry/frames/orderentry.nnf.v9.50.server/Sample.ordercancellationconfirmationmessage.frame",
+          "wrote": "brainfuck/protocols/nseindia/nsefo/orderentry/frames/orderentry.nnf.v9.50.server/Sample.ordercancellationconfirmationmessage.wrote"
+        },
+        {
           "name": "Sample.updatelocaldatabasedatamessage",
           "frame": "brainfuck/protocols/nseindia/nsefo/orderentry/frames/orderentry.nnf.v9.50.server/Sample.updatelocaldatabasedatamessage.frame",
           "wrote": "brainfuck/protocols/nseindia/nsefo/orderentry/frames/orderentry.nnf.v9.50.server/Sample.updatelocaldatabasedatamessage.wrote"
+        },
+        {
+          "name": "Sample.spreadorderresponsemessage",
+          "frame": "brainfuck/protocols/nseindia/nsefo/orderentry/frames/orderentry.nnf.v9.50.server/Sample.spreadorderresponsemessage.frame",
+          "wrote": "brainfuck/protocols/nseindia/nsefo/orderentry/frames/orderentry.nnf.v9.50.server/Sample.spreadorderresponsemessage.wrote"
+        },
+        {
+          "name": "Sample.orderconfirmationmessage",
+          "frame": "brainfuck/protocols/nseindia/nsefo/orderentry/frames/orderentry.nnf.v9.50.server/Sample.orderconfirmationmessage.frame",
+          "wrote": "brainfuck/protocols/nseindia/nsefo/orderentry/frames/orderentry.nnf.v9.50.server/Sample.orderconfirmationmessage.wrote"
+        },
+        {
+          "name": "Sample.ordermodificationconfirmationmessage",
+          "frame": "brainfuck/protocols/nseindia/nsefo/orderentry/frames/orderentry.nnf.v9.50.server/Sample.ordermodificationconfirmationmessage.frame",
+          "wrote": "brainfuck/protocols/nseindia/nsefo/orderentry/frames/orderentry.nnf.v9.50.server/Sample.ordermodificationconfirmationmessage.wrote"
+        },
+        {
+          "name": "Sample.orderresponsemessage",
+          "frame": "brainfuck/protocols/nseindia/nsefo/orderentry/frames/orderentry.nnf.v9.50.server/Sample.orderresponsemessage.frame",
+          "wrote": "brainfuck/protocols/nseindia/nsefo/orderentry/frames/orderentry.nnf.v9.50.server/Sample.orderresponsemessage.wrote"
+        },
+        {
+          "name": "Sample.tradeconfirmationmessage",
+          "frame": "brainfuck/protocols/nseindia/nsefo/orderentry/frames/orderentry.nnf.v9.50.server/Sample.tradeconfirmationmessage.frame",
+          "wrote": "brainfuck/protocols/nseindia/nsefo/orderentry/frames/orderentry.nnf.v9.50.server/Sample.tradeconfirmationmessage.wrote"
         },
         {
           "name": "Sample.controlmessagetotradermessage",
@@ -1587,7 +1714,123 @@
       "kind": "decoder",
       "path": "brainfuck/protocols/nseindia/nsefo/orderentry/NseFo.OrderEntry.NnfDirect.v9.50.Basic.Client.bf",
       "reads": "NseIndia.NseFo.OrderEntry.NnfDirect.v9.50.Basic",
-      "runs": []
+      "runs": [
+        {
+          "name": "Sample.spreadorderentrymessage",
+          "frame": "brainfuck/protocols/nseindia/nsefo/orderentry/frames/orderentry.nnfdirect.v9.50.basic.client/Sample.spreadorderentrymessage.frame",
+          "wrote": "brainfuck/protocols/nseindia/nsefo/orderentry/frames/orderentry.nnfdirect.v9.50.basic.client/Sample.spreadorderentrymessage.wrote"
+        },
+        {
+          "name": "Sample.orderentryrequestmessage",
+          "frame": "brainfuck/protocols/nseindia/nsefo/orderentry/frames/orderentry.nnfdirect.v9.50.basic.client/Sample.orderentryrequestmessage.frame",
+          "wrote": "brainfuck/protocols/nseindia/nsefo/orderentry/frames/orderentry.nnfdirect.v9.50.basic.client/Sample.orderentryrequestmessage.wrote"
+        },
+        {
+          "name": "Sample.ordermodificationrequestmessage",
+          "frame": "brainfuck/protocols/nseindia/nsefo/orderentry/frames/orderentry.nnfdirect.v9.50.basic.client/Sample.ordermodificationrequestmessage.frame",
+          "wrote": "brainfuck/protocols/nseindia/nsefo/orderentry/frames/orderentry.nnfdirect.v9.50.basic.client/Sample.ordermodificationrequestmessage.wrote"
+        },
+        {
+          "name": "Sample.ordercancellationrequestmessage",
+          "frame": "brainfuck/protocols/nseindia/nsefo/orderentry/frames/orderentry.nnfdirect.v9.50.basic.client/Sample.ordercancellationrequestmessage.frame",
+          "wrote": "brainfuck/protocols/nseindia/nsefo/orderentry/frames/orderentry.nnfdirect.v9.50.basic.client/Sample.ordercancellationrequestmessage.wrote"
+        },
+        {
+          "name": "Sample.killswitchrequestmessage",
+          "frame": "brainfuck/protocols/nseindia/nsefo/orderentry/frames/orderentry.nnfdirect.v9.50.basic.client/Sample.killswitchrequestmessage.frame",
+          "wrote": "brainfuck/protocols/nseindia/nsefo/orderentry/frames/orderentry.nnfdirect.v9.50.basic.client/Sample.killswitchrequestmessage.wrote"
+        },
+        {
+          "name": "Sample.signonrequestinmessage",
+          "frame": "brainfuck/protocols/nseindia/nsefo/orderentry/frames/orderentry.nnfdirect.v9.50.basic.client/Sample.signonrequestinmessage.frame",
+          "wrote": "brainfuck/protocols/nseindia/nsefo/orderentry/frames/orderentry.nnfdirect.v9.50.basic.client/Sample.signonrequestinmessage.wrote"
+        },
+        {
+          "name": "Sample.tradeinquirymessage",
+          "frame": "brainfuck/protocols/nseindia/nsefo/orderentry/frames/orderentry.nnfdirect.v9.50.basic.client/Sample.tradeinquirymessage.frame",
+          "wrote": "brainfuck/protocols/nseindia/nsefo/orderentry/frames/orderentry.nnfdirect.v9.50.basic.client/Sample.tradeinquirymessage.wrote"
+        },
+        {
+          "name": "Sample.userordervaluelimitupdatemessage",
+          "frame": "brainfuck/protocols/nseindia/nsefo/orderentry/frames/orderentry.nnfdirect.v9.50.basic.client/Sample.userordervaluelimitupdatemessage.frame",
+          "wrote": "brainfuck/protocols/nseindia/nsefo/orderentry/frames/orderentry.nnfdirect.v9.50.basic.client/Sample.userordervaluelimitupdatemessage.wrote"
+        },
+        {
+          "name": "Sample.useraddressunlockrequestmessage",
+          "frame": "brainfuck/protocols/nseindia/nsefo/orderentry/frames/orderentry.nnfdirect.v9.50.basic.client/Sample.useraddressunlockrequestmessage.frame",
+          "wrote": "brainfuck/protocols/nseindia/nsefo/orderentry/frames/orderentry.nnfdirect.v9.50.basic.client/Sample.useraddressunlockrequestmessage.wrote"
+        },
+        {
+          "name": "Sample.pricemodificationmessage",
+          "frame": "brainfuck/protocols/nseindia/nsefo/orderentry/frames/orderentry.nnfdirect.v9.50.basic.client/Sample.pricemodificationmessage.frame",
+          "wrote": "brainfuck/protocols/nseindia/nsefo/orderentry/frames/orderentry.nnfdirect.v9.50.basic.client/Sample.pricemodificationmessage.wrote"
+        },
+        {
+          "name": "Sample.updatelocaldatabaseinmessage",
+          "frame": "brainfuck/protocols/nseindia/nsefo/orderentry/frames/orderentry.nnfdirect.v9.50.basic.client/Sample.updatelocaldatabaseinmessage.frame",
+          "wrote": "brainfuck/protocols/nseindia/nsefo/orderentry/frames/orderentry.nnfdirect.v9.50.basic.client/Sample.updatelocaldatabaseinmessage.wrote"
+        },
+        {
+          "name": "Sample.boxsignonrequestinmessage",
+          "frame": "brainfuck/protocols/nseindia/nsefo/orderentry/frames/orderentry.nnfdirect.v9.50.basic.client/Sample.boxsignonrequestinmessage.frame",
+          "wrote": "brainfuck/protocols/nseindia/nsefo/orderentry/frames/orderentry.nnfdirect.v9.50.basic.client/Sample.boxsignonrequestinmessage.wrote"
+        },
+        {
+          "name": "Sample.resetuserpasswordmessage",
+          "frame": "brainfuck/protocols/nseindia/nsefo/orderentry/frames/orderentry.nnfdirect.v9.50.basic.client/Sample.resetuserpasswordmessage.frame",
+          "wrote": "brainfuck/protocols/nseindia/nsefo/orderentry/frames/orderentry.nnfdirect.v9.50.basic.client/Sample.resetuserpasswordmessage.wrote"
+        },
+        {
+          "name": "Sample.collateraluserstatuschangerequestmessage",
+          "frame": "brainfuck/protocols/nseindia/nsefo/orderentry/frames/orderentry.nnfdirect.v9.50.basic.client/Sample.collateraluserstatuschangerequestmessage.frame",
+          "wrote": "brainfuck/protocols/nseindia/nsefo/orderentry/frames/orderentry.nnfdirect.v9.50.basic.client/Sample.collateraluserstatuschangerequestmessage.wrote"
+        },
+        {
+          "name": "Sample.usertrademodifycancelstatuschangerequestmessage",
+          "frame": "brainfuck/protocols/nseindia/nsefo/orderentry/frames/orderentry.nnfdirect.v9.50.basic.client/Sample.usertrademodifycancelstatuschangerequestmessage.frame",
+          "wrote": "brainfuck/protocols/nseindia/nsefo/orderentry/frames/orderentry.nnfdirect.v9.50.basic.client/Sample.usertrademodifycancelstatuschangerequestmessage.wrote"
+        },
+        {
+          "name": "Sample.gatewayrouterrequestmessage",
+          "frame": "brainfuck/protocols/nseindia/nsefo/orderentry/frames/orderentry.nnfdirect.v9.50.basic.client/Sample.gatewayrouterrequestmessage.frame",
+          "wrote": "brainfuck/protocols/nseindia/nsefo/orderentry/frames/orderentry.nnfdirect.v9.50.basic.client/Sample.gatewayrouterrequestmessage.wrote"
+        },
+        {
+          "name": "Sample.downloadrequestmessage",
+          "frame": "brainfuck/protocols/nseindia/nsefo/orderentry/frames/orderentry.nnfdirect.v9.50.basic.client/Sample.downloadrequestmessage.frame",
+          "wrote": "brainfuck/protocols/nseindia/nsefo/orderentry/frames/orderentry.nnfdirect.v9.50.basic.client/Sample.downloadrequestmessage.wrote"
+        },
+        {
+          "name": "Sample.systeminformationinmessage",
+          "frame": "brainfuck/protocols/nseindia/nsefo/orderentry/frames/orderentry.nnfdirect.v9.50.basic.client/Sample.systeminformationinmessage.frame",
+          "wrote": "brainfuck/protocols/nseindia/nsefo/orderentry/frames/orderentry.nnfdirect.v9.50.basic.client/Sample.systeminformationinmessage.wrote"
+        },
+        {
+          "name": "Sample.exchangeportfoliorequestmessage",
+          "frame": "brainfuck/protocols/nseindia/nsefo/orderentry/frames/orderentry.nnfdirect.v9.50.basic.client/Sample.exchangeportfoliorequestmessage.frame",
+          "wrote": "brainfuck/protocols/nseindia/nsefo/orderentry/frames/orderentry.nnfdirect.v9.50.basic.client/Sample.exchangeportfoliorequestmessage.wrote"
+        },
+        {
+          "name": "Sample.secureboxregistrationrequestinmessage",
+          "frame": "brainfuck/protocols/nseindia/nsefo/orderentry/frames/orderentry.nnfdirect.v9.50.basic.client/Sample.secureboxregistrationrequestinmessage.frame",
+          "wrote": "brainfuck/protocols/nseindia/nsefo/orderentry/frames/orderentry.nnfdirect.v9.50.basic.client/Sample.secureboxregistrationrequestinmessage.wrote"
+        },
+        {
+          "name": "Sample.boxsignoffmessage",
+          "frame": "brainfuck/protocols/nseindia/nsefo/orderentry/frames/orderentry.nnfdirect.v9.50.basic.client/Sample.boxsignoffmessage.frame",
+          "wrote": "brainfuck/protocols/nseindia/nsefo/orderentry/frames/orderentry.nnfdirect.v9.50.basic.client/Sample.boxsignoffmessage.wrote"
+        },
+        {
+          "name": "Sample.signoffrequestinmessage",
+          "frame": "brainfuck/protocols/nseindia/nsefo/orderentry/frames/orderentry.nnfdirect.v9.50.basic.client/Sample.signoffrequestinmessage.frame",
+          "wrote": "brainfuck/protocols/nseindia/nsefo/orderentry/frames/orderentry.nnfdirect.v9.50.basic.client/Sample.signoffrequestinmessage.wrote"
+        },
+        {
+          "name": "Sample.heartbeatmessage",
+          "frame": "brainfuck/protocols/nseindia/nsefo/orderentry/frames/orderentry.nnfdirect.v9.50.basic.client/Sample.heartbeatmessage.frame",
+          "wrote": "brainfuck/protocols/nseindia/nsefo/orderentry/frames/orderentry.nnfdirect.v9.50.basic.client/Sample.heartbeatmessage.wrote"
+        }
+      ]
     },
     {
       "language": "brainfuck",
@@ -1601,9 +1844,39 @@
           "wrote": "brainfuck/protocols/nseindia/nsefo/orderentry/frames/orderentry.nnfdirect.v9.50.basic.server/Sample.messagerecordmessage.wrote"
         },
         {
+          "name": "Sample.ordercancellationconfirmationmessage",
+          "frame": "brainfuck/protocols/nseindia/nsefo/orderentry/frames/orderentry.nnfdirect.v9.50.basic.server/Sample.ordercancellationconfirmationmessage.frame",
+          "wrote": "brainfuck/protocols/nseindia/nsefo/orderentry/frames/orderentry.nnfdirect.v9.50.basic.server/Sample.ordercancellationconfirmationmessage.wrote"
+        },
+        {
           "name": "Sample.updatelocaldatabasedatamessage",
           "frame": "brainfuck/protocols/nseindia/nsefo/orderentry/frames/orderentry.nnfdirect.v9.50.basic.server/Sample.updatelocaldatabasedatamessage.frame",
           "wrote": "brainfuck/protocols/nseindia/nsefo/orderentry/frames/orderentry.nnfdirect.v9.50.basic.server/Sample.updatelocaldatabasedatamessage.wrote"
+        },
+        {
+          "name": "Sample.spreadorderresponsemessage",
+          "frame": "brainfuck/protocols/nseindia/nsefo/orderentry/frames/orderentry.nnfdirect.v9.50.basic.server/Sample.spreadorderresponsemessage.frame",
+          "wrote": "brainfuck/protocols/nseindia/nsefo/orderentry/frames/orderentry.nnfdirect.v9.50.basic.server/Sample.spreadorderresponsemessage.wrote"
+        },
+        {
+          "name": "Sample.orderconfirmationmessage",
+          "frame": "brainfuck/protocols/nseindia/nsefo/orderentry/frames/orderentry.nnfdirect.v9.50.basic.server/Sample.orderconfirmationmessage.frame",
+          "wrote": "brainfuck/protocols/nseindia/nsefo/orderentry/frames/orderentry.nnfdirect.v9.50.basic.server/Sample.orderconfirmationmessage.wrote"
+        },
+        {
+          "name": "Sample.ordermodificationconfirmationmessage",
+          "frame": "brainfuck/protocols/nseindia/nsefo/orderentry/frames/orderentry.nnfdirect.v9.50.basic.server/Sample.ordermodificationconfirmationmessage.frame",
+          "wrote": "brainfuck/protocols/nseindia/nsefo/orderentry/frames/orderentry.nnfdirect.v9.50.basic.server/Sample.ordermodificationconfirmationmessage.wrote"
+        },
+        {
+          "name": "Sample.orderresponsemessage",
+          "frame": "brainfuck/protocols/nseindia/nsefo/orderentry/frames/orderentry.nnfdirect.v9.50.basic.server/Sample.orderresponsemessage.frame",
+          "wrote": "brainfuck/protocols/nseindia/nsefo/orderentry/frames/orderentry.nnfdirect.v9.50.basic.server/Sample.orderresponsemessage.wrote"
+        },
+        {
+          "name": "Sample.tradeconfirmationmessage",
+          "frame": "brainfuck/protocols/nseindia/nsefo/orderentry/frames/orderentry.nnfdirect.v9.50.basic.server/Sample.tradeconfirmationmessage.frame",
+          "wrote": "brainfuck/protocols/nseindia/nsefo/orderentry/frames/orderentry.nnfdirect.v9.50.basic.server/Sample.tradeconfirmationmessage.wrote"
         },
         {
           "name": "Sample.controlmessagetotradermessage",
@@ -2069,12 +2342,78 @@
     },
     {
       "language": "emojicode",
+      "kind": "responder",
+      "venue": "IexEquities",
+      "path": "emojicode/exchanges/iexequities/IexEquities.Responder.emojic",
+      "reads": "Iex.IexEquities.OrderEntry.Fix.v3.12",
+      "writes": "Iex.IexEquities.OrderEntry.Fix.v3.12",
+      "runs": [
+        {
+          "name": "crossing",
+          "frame": "emojicode/exchanges/iexequities/runs/responder/crossing.frame",
+          "wrote": "emojicode/exchanges/iexequities/runs/responder/crossing.wrote"
+        },
+        {
+          "name": "cancelling",
+          "frame": "emojicode/exchanges/iexequities/runs/responder/cancelling.frame",
+          "wrote": "emojicode/exchanges/iexequities/runs/responder/cancelling.wrote"
+        },
+        {
+          "name": "day",
+          "frame": "emojicode/exchanges/iexequities/runs/responder/day.frame",
+          "wrote": "emojicode/exchanges/iexequities/runs/responder/day.wrote"
+        },
+        {
+          "name": "immediate",
+          "frame": "emojicode/exchanges/iexequities/runs/responder/immediate.frame",
+          "wrote": "emojicode/exchanges/iexequities/runs/responder/immediate.wrote"
+        }
+      ]
+    },
+    {
+      "language": "emojicode",
       "kind": "gateway",
       "venue": "NseFo",
       "path": "emojicode/exchanges/nsefo/NseFo.Gateway.emojic",
       "reads": "NseIndia.NseFo.OrderEntry.Nnf.v9.50",
       "writes": "NseIndia.NseFo.BasicMatchingEngine.Ipc.v2026.Basic",
-      "runs": []
+      "runs": [
+        {
+          "name": "crossing",
+          "frame": "emojicode/exchanges/nsefo/runs/gateway/crossing.frame",
+          "wrote": "emojicode/exchanges/nsefo/runs/gateway/crossing.wrote"
+        },
+        {
+          "name": "unadmitted",
+          "frame": "emojicode/exchanges/nsefo/runs/gateway/unadmitted.frame",
+          "wrote": "emojicode/exchanges/nsefo/runs/gateway/unadmitted.wrote"
+        },
+        {
+          "name": "sweeping",
+          "frame": "emojicode/exchanges/nsefo/runs/gateway/sweeping.frame",
+          "wrote": "emojicode/exchanges/nsefo/runs/gateway/sweeping.wrote"
+        },
+        {
+          "name": "selling",
+          "frame": "emojicode/exchanges/nsefo/runs/gateway/selling.frame",
+          "wrote": "emojicode/exchanges/nsefo/runs/gateway/selling.wrote"
+        },
+        {
+          "name": "cancelling",
+          "frame": "emojicode/exchanges/nsefo/runs/gateway/cancelling.frame",
+          "wrote": "emojicode/exchanges/nsefo/runs/gateway/cancelling.wrote"
+        },
+        {
+          "name": "day",
+          "frame": "emojicode/exchanges/nsefo/runs/gateway/day.frame",
+          "wrote": "emojicode/exchanges/nsefo/runs/gateway/day.wrote"
+        },
+        {
+          "name": "immediate",
+          "frame": "emojicode/exchanges/nsefo/runs/gateway/immediate.frame",
+          "wrote": "emojicode/exchanges/nsefo/runs/gateway/immediate.wrote"
+        }
+      ]
     },
     {
       "language": "emojicode",
@@ -2118,6 +2457,36 @@
           "name": "eliminating",
           "frame": "emojicode/exchanges/nsefo/runs/market/eliminating.frame",
           "wrote": "emojicode/exchanges/nsefo/runs/market/eliminating.wrote"
+        },
+        {
+          "name": "entered-crossing",
+          "frame": "emojicode/exchanges/nsefo/runs/market/entered-crossing.frame",
+          "wrote": "emojicode/exchanges/nsefo/runs/market/entered-crossing.wrote"
+        },
+        {
+          "name": "entered-sweeping",
+          "frame": "emojicode/exchanges/nsefo/runs/market/entered-sweeping.frame",
+          "wrote": "emojicode/exchanges/nsefo/runs/market/entered-sweeping.wrote"
+        },
+        {
+          "name": "entered-selling",
+          "frame": "emojicode/exchanges/nsefo/runs/market/entered-selling.frame",
+          "wrote": "emojicode/exchanges/nsefo/runs/market/entered-selling.wrote"
+        },
+        {
+          "name": "entered-cancelling",
+          "frame": "emojicode/exchanges/nsefo/runs/market/entered-cancelling.frame",
+          "wrote": "emojicode/exchanges/nsefo/runs/market/entered-cancelling.wrote"
+        },
+        {
+          "name": "entered-day",
+          "frame": "emojicode/exchanges/nsefo/runs/market/entered-day.frame",
+          "wrote": "emojicode/exchanges/nsefo/runs/market/entered-day.wrote"
+        },
+        {
+          "name": "entered-immediate",
+          "frame": "emojicode/exchanges/nsefo/runs/market/entered-immediate.frame",
+          "wrote": "emojicode/exchanges/nsefo/runs/market/entered-immediate.wrote"
         }
       ]
     },
@@ -2163,6 +2532,36 @@
           "name": "eliminating",
           "frame": "emojicode/exchanges/nsefo/runs/mtbt.feed/eliminating.frame",
           "wrote": "emojicode/exchanges/nsefo/runs/mtbt.feed/eliminating.wrote"
+        },
+        {
+          "name": "entered-crossing",
+          "frame": "emojicode/exchanges/nsefo/runs/mtbt.feed/entered-crossing.frame",
+          "wrote": "emojicode/exchanges/nsefo/runs/mtbt.feed/entered-crossing.wrote"
+        },
+        {
+          "name": "entered-sweeping",
+          "frame": "emojicode/exchanges/nsefo/runs/mtbt.feed/entered-sweeping.frame",
+          "wrote": "emojicode/exchanges/nsefo/runs/mtbt.feed/entered-sweeping.wrote"
+        },
+        {
+          "name": "entered-selling",
+          "frame": "emojicode/exchanges/nsefo/runs/mtbt.feed/entered-selling.frame",
+          "wrote": "emojicode/exchanges/nsefo/runs/mtbt.feed/entered-selling.wrote"
+        },
+        {
+          "name": "entered-cancelling",
+          "frame": "emojicode/exchanges/nsefo/runs/mtbt.feed/entered-cancelling.frame",
+          "wrote": "emojicode/exchanges/nsefo/runs/mtbt.feed/entered-cancelling.wrote"
+        },
+        {
+          "name": "entered-day",
+          "frame": "emojicode/exchanges/nsefo/runs/mtbt.feed/entered-day.frame",
+          "wrote": "emojicode/exchanges/nsefo/runs/mtbt.feed/entered-day.wrote"
+        },
+        {
+          "name": "entered-immediate",
+          "frame": "emojicode/exchanges/nsefo/runs/mtbt.feed/entered-immediate.frame",
+          "wrote": "emojicode/exchanges/nsefo/runs/mtbt.feed/entered-immediate.wrote"
         }
       ]
     },
@@ -2213,6 +2612,46 @@
           "name": "SignedOn.SessionHeartbeat",
           "frame": "emojicode/exchanges/nsefo/runs/nnfdirect/SignedOn.SessionHeartbeat.frame",
           "wrote": "emojicode/exchanges/nsefo/runs/nnfdirect/SignedOn.SessionHeartbeat.wrote"
+        }
+      ]
+    },
+    {
+      "language": "emojicode",
+      "kind": "responder",
+      "venue": "NseFo",
+      "path": "emojicode/exchanges/nsefo/NseFo.Responder.emojic",
+      "reads": "NseIndia.NseFo.OrderEntry.Nnf.v9.50",
+      "writes": "NseIndia.NseFo.OrderEntry.Nnf.v9.50",
+      "runs": [
+        {
+          "name": "crossing",
+          "frame": "emojicode/exchanges/nsefo/runs/responder/crossing.frame",
+          "wrote": "emojicode/exchanges/nsefo/runs/responder/crossing.wrote"
+        },
+        {
+          "name": "sweeping",
+          "frame": "emojicode/exchanges/nsefo/runs/responder/sweeping.frame",
+          "wrote": "emojicode/exchanges/nsefo/runs/responder/sweeping.wrote"
+        },
+        {
+          "name": "selling",
+          "frame": "emojicode/exchanges/nsefo/runs/responder/selling.frame",
+          "wrote": "emojicode/exchanges/nsefo/runs/responder/selling.wrote"
+        },
+        {
+          "name": "cancelling",
+          "frame": "emojicode/exchanges/nsefo/runs/responder/cancelling.frame",
+          "wrote": "emojicode/exchanges/nsefo/runs/responder/cancelling.wrote"
+        },
+        {
+          "name": "day",
+          "frame": "emojicode/exchanges/nsefo/runs/responder/day.frame",
+          "wrote": "emojicode/exchanges/nsefo/runs/responder/day.wrote"
+        },
+        {
+          "name": "immediate",
+          "frame": "emojicode/exchanges/nsefo/runs/responder/immediate.frame",
+          "wrote": "emojicode/exchanges/nsefo/runs/responder/immediate.wrote"
         }
       ]
     },
@@ -3244,7 +3683,128 @@
       "kind": "decoder",
       "path": "emojicode/protocols/nseindia/nsefo/orderentry/NseFo.OrderEntry.Nnf.v9.50.Client.emojic",
       "reads": "NseIndia.NseFo.OrderEntry.Nnf.v9.50",
-      "runs": []
+      "runs": [
+        {
+          "name": "Sample.spreadorderentrymessage",
+          "frame": "emojicode/protocols/nseindia/nsefo/orderentry/frames/orderentry.nnf.v9.50.client/Sample.spreadorderentrymessage.frame",
+          "wrote": "emojicode/protocols/nseindia/nsefo/orderentry/frames/orderentry.nnf.v9.50.client/Sample.spreadorderentrymessage.wrote"
+        },
+        {
+          "name": "Sample.orderentryrequestmessage",
+          "frame": "emojicode/protocols/nseindia/nsefo/orderentry/frames/orderentry.nnf.v9.50.client/Sample.orderentryrequestmessage.frame",
+          "wrote": "emojicode/protocols/nseindia/nsefo/orderentry/frames/orderentry.nnf.v9.50.client/Sample.orderentryrequestmessage.wrote"
+        },
+        {
+          "name": "Sample.ordermodificationrequestmessage",
+          "frame": "emojicode/protocols/nseindia/nsefo/orderentry/frames/orderentry.nnf.v9.50.client/Sample.ordermodificationrequestmessage.frame",
+          "wrote": "emojicode/protocols/nseindia/nsefo/orderentry/frames/orderentry.nnf.v9.50.client/Sample.ordermodificationrequestmessage.wrote"
+        },
+        {
+          "name": "Sample.ordercancellationrequestmessage",
+          "frame": "emojicode/protocols/nseindia/nsefo/orderentry/frames/orderentry.nnf.v9.50.client/Sample.ordercancellationrequestmessage.frame",
+          "wrote": "emojicode/protocols/nseindia/nsefo/orderentry/frames/orderentry.nnf.v9.50.client/Sample.ordercancellationrequestmessage.wrote"
+        },
+        {
+          "name": "Sample.killswitchrequestmessage",
+          "frame": "emojicode/protocols/nseindia/nsefo/orderentry/frames/orderentry.nnf.v9.50.client/Sample.killswitchrequestmessage.frame",
+          "wrote": "emojicode/protocols/nseindia/nsefo/orderentry/frames/orderentry.nnf.v9.50.client/Sample.killswitchrequestmessage.wrote"
+        },
+        {
+          "name": "Sample.signonrequestinmessage",
+          "frame": "emojicode/protocols/nseindia/nsefo/orderentry/frames/orderentry.nnf.v9.50.client/Sample.signonrequestinmessage.frame",
+          "wrote": "emojicode/protocols/nseindia/nsefo/orderentry/frames/orderentry.nnf.v9.50.client/Sample.signonrequestinmessage.wrote"
+        },
+        {
+          "name": "Sample.tradeinquirymessage",
+          "frame": "emojicode/protocols/nseindia/nsefo/orderentry/frames/orderentry.nnf.v9.50.client/Sample.tradeinquirymessage.frame",
+          "wrote": "emojicode/protocols/nseindia/nsefo/orderentry/frames/orderentry.nnf.v9.50.client/Sample.tradeinquirymessage.wrote"
+        },
+        {
+          "name": "Sample.userordervaluelimitupdatemessage",
+          "frame": "emojicode/protocols/nseindia/nsefo/orderentry/frames/orderentry.nnf.v9.50.client/Sample.userordervaluelimitupdatemessage.frame",
+          "wrote": "emojicode/protocols/nseindia/nsefo/orderentry/frames/orderentry.nnf.v9.50.client/Sample.userordervaluelimitupdatemessage.wrote"
+        },
+        {
+          "name": "Sample.useraddressunlockrequestmessage",
+          "frame": "emojicode/protocols/nseindia/nsefo/orderentry/frames/orderentry.nnf.v9.50.client/Sample.useraddressunlockrequestmessage.frame",
+          "wrote": "emojicode/protocols/nseindia/nsefo/orderentry/frames/orderentry.nnf.v9.50.client/Sample.useraddressunlockrequestmessage.wrote"
+        },
+        {
+          "name": "Sample.pricemodificationmessage",
+          "frame": "emojicode/protocols/nseindia/nsefo/orderentry/frames/orderentry.nnf.v9.50.client/Sample.pricemodificationmessage.frame",
+          "wrote": "emojicode/protocols/nseindia/nsefo/orderentry/frames/orderentry.nnf.v9.50.client/Sample.pricemodificationmessage.wrote"
+        },
+        {
+          "name": "Sample.updatelocaldatabaseinmessage",
+          "frame": "emojicode/protocols/nseindia/nsefo/orderentry/frames/orderentry.nnf.v9.50.client/Sample.updatelocaldatabaseinmessage.frame",
+          "wrote": "emojicode/protocols/nseindia/nsefo/orderentry/frames/orderentry.nnf.v9.50.client/Sample.updatelocaldatabaseinmessage.wrote"
+        },
+        {
+          "name": "Sample.normalorderlimitupdatemessage",
+          "frame": "emojicode/protocols/nseindia/nsefo/orderentry/frames/orderentry.nnf.v9.50.client/Sample.normalorderlimitupdatemessage.frame",
+          "wrote": "emojicode/protocols/nseindia/nsefo/orderentry/frames/orderentry.nnf.v9.50.client/Sample.normalorderlimitupdatemessage.wrote"
+        },
+        {
+          "name": "Sample.boxsignonrequestinmessage",
+          "frame": "emojicode/protocols/nseindia/nsefo/orderentry/frames/orderentry.nnf.v9.50.client/Sample.boxsignonrequestinmessage.frame",
+          "wrote": "emojicode/protocols/nseindia/nsefo/orderentry/frames/orderentry.nnf.v9.50.client/Sample.boxsignonrequestinmessage.wrote"
+        },
+        {
+          "name": "Sample.resetuserpasswordmessage",
+          "frame": "emojicode/protocols/nseindia/nsefo/orderentry/frames/orderentry.nnf.v9.50.client/Sample.resetuserpasswordmessage.frame",
+          "wrote": "emojicode/protocols/nseindia/nsefo/orderentry/frames/orderentry.nnf.v9.50.client/Sample.resetuserpasswordmessage.wrote"
+        },
+        {
+          "name": "Sample.collateraluserstatuschangerequestmessage",
+          "frame": "emojicode/protocols/nseindia/nsefo/orderentry/frames/orderentry.nnf.v9.50.client/Sample.collateraluserstatuschangerequestmessage.frame",
+          "wrote": "emojicode/protocols/nseindia/nsefo/orderentry/frames/orderentry.nnf.v9.50.client/Sample.collateraluserstatuschangerequestmessage.wrote"
+        },
+        {
+          "name": "Sample.usertrademodifycancelstatuschangerequestmessage",
+          "frame": "emojicode/protocols/nseindia/nsefo/orderentry/frames/orderentry.nnf.v9.50.client/Sample.usertrademodifycancelstatuschangerequestmessage.frame",
+          "wrote": "emojicode/protocols/nseindia/nsefo/orderentry/frames/orderentry.nnf.v9.50.client/Sample.usertrademodifycancelstatuschangerequestmessage.wrote"
+        },
+        {
+          "name": "Sample.gatewayrouterrequestmessage",
+          "frame": "emojicode/protocols/nseindia/nsefo/orderentry/frames/orderentry.nnf.v9.50.client/Sample.gatewayrouterrequestmessage.frame",
+          "wrote": "emojicode/protocols/nseindia/nsefo/orderentry/frames/orderentry.nnf.v9.50.client/Sample.gatewayrouterrequestmessage.wrote"
+        },
+        {
+          "name": "Sample.downloadrequestmessage",
+          "frame": "emojicode/protocols/nseindia/nsefo/orderentry/frames/orderentry.nnf.v9.50.client/Sample.downloadrequestmessage.frame",
+          "wrote": "emojicode/protocols/nseindia/nsefo/orderentry/frames/orderentry.nnf.v9.50.client/Sample.downloadrequestmessage.wrote"
+        },
+        {
+          "name": "Sample.systeminformationinmessage",
+          "frame": "emojicode/protocols/nseindia/nsefo/orderentry/frames/orderentry.nnf.v9.50.client/Sample.systeminformationinmessage.frame",
+          "wrote": "emojicode/protocols/nseindia/nsefo/orderentry/frames/orderentry.nnf.v9.50.client/Sample.systeminformationinmessage.wrote"
+        },
+        {
+          "name": "Sample.exchangeportfoliorequestmessage",
+          "frame": "emojicode/protocols/nseindia/nsefo/orderentry/frames/orderentry.nnf.v9.50.client/Sample.exchangeportfoliorequestmessage.frame",
+          "wrote": "emojicode/protocols/nseindia/nsefo/orderentry/frames/orderentry.nnf.v9.50.client/Sample.exchangeportfoliorequestmessage.wrote"
+        },
+        {
+          "name": "Sample.secureboxregistrationrequestinmessage",
+          "frame": "emojicode/protocols/nseindia/nsefo/orderentry/frames/orderentry.nnf.v9.50.client/Sample.secureboxregistrationrequestinmessage.frame",
+          "wrote": "emojicode/protocols/nseindia/nsefo/orderentry/frames/orderentry.nnf.v9.50.client/Sample.secureboxregistrationrequestinmessage.wrote"
+        },
+        {
+          "name": "Sample.boxsignoffmessage",
+          "frame": "emojicode/protocols/nseindia/nsefo/orderentry/frames/orderentry.nnf.v9.50.client/Sample.boxsignoffmessage.frame",
+          "wrote": "emojicode/protocols/nseindia/nsefo/orderentry/frames/orderentry.nnf.v9.50.client/Sample.boxsignoffmessage.wrote"
+        },
+        {
+          "name": "Sample.signoffrequestinmessage",
+          "frame": "emojicode/protocols/nseindia/nsefo/orderentry/frames/orderentry.nnf.v9.50.client/Sample.signoffrequestinmessage.frame",
+          "wrote": "emojicode/protocols/nseindia/nsefo/orderentry/frames/orderentry.nnf.v9.50.client/Sample.signoffrequestinmessage.wrote"
+        },
+        {
+          "name": "Sample.heartbeatmessage",
+          "frame": "emojicode/protocols/nseindia/nsefo/orderentry/frames/orderentry.nnf.v9.50.client/Sample.heartbeatmessage.frame",
+          "wrote": "emojicode/protocols/nseindia/nsefo/orderentry/frames/orderentry.nnf.v9.50.client/Sample.heartbeatmessage.wrote"
+        }
+      ]
     },
     {
       "language": "emojicode",
@@ -3253,9 +3813,39 @@
       "reads": "NseIndia.NseFo.OrderEntry.Nnf.v9.50",
       "runs": [
         {
+          "name": "Sample.ordercancellationconfirmationmessage",
+          "frame": "emojicode/protocols/nseindia/nsefo/orderentry/frames/orderentry.nnf.v9.50.server/Sample.ordercancellationconfirmationmessage.frame",
+          "wrote": "emojicode/protocols/nseindia/nsefo/orderentry/frames/orderentry.nnf.v9.50.server/Sample.ordercancellationconfirmationmessage.wrote"
+        },
+        {
           "name": "Sample.updatelocaldatabasedatamessage",
           "frame": "emojicode/protocols/nseindia/nsefo/orderentry/frames/orderentry.nnf.v9.50.server/Sample.updatelocaldatabasedatamessage.frame",
           "wrote": "emojicode/protocols/nseindia/nsefo/orderentry/frames/orderentry.nnf.v9.50.server/Sample.updatelocaldatabasedatamessage.wrote"
+        },
+        {
+          "name": "Sample.spreadorderresponsemessage",
+          "frame": "emojicode/protocols/nseindia/nsefo/orderentry/frames/orderentry.nnf.v9.50.server/Sample.spreadorderresponsemessage.frame",
+          "wrote": "emojicode/protocols/nseindia/nsefo/orderentry/frames/orderentry.nnf.v9.50.server/Sample.spreadorderresponsemessage.wrote"
+        },
+        {
+          "name": "Sample.orderconfirmationmessage",
+          "frame": "emojicode/protocols/nseindia/nsefo/orderentry/frames/orderentry.nnf.v9.50.server/Sample.orderconfirmationmessage.frame",
+          "wrote": "emojicode/protocols/nseindia/nsefo/orderentry/frames/orderentry.nnf.v9.50.server/Sample.orderconfirmationmessage.wrote"
+        },
+        {
+          "name": "Sample.ordermodificationconfirmationmessage",
+          "frame": "emojicode/protocols/nseindia/nsefo/orderentry/frames/orderentry.nnf.v9.50.server/Sample.ordermodificationconfirmationmessage.frame",
+          "wrote": "emojicode/protocols/nseindia/nsefo/orderentry/frames/orderentry.nnf.v9.50.server/Sample.ordermodificationconfirmationmessage.wrote"
+        },
+        {
+          "name": "Sample.orderresponsemessage",
+          "frame": "emojicode/protocols/nseindia/nsefo/orderentry/frames/orderentry.nnf.v9.50.server/Sample.orderresponsemessage.frame",
+          "wrote": "emojicode/protocols/nseindia/nsefo/orderentry/frames/orderentry.nnf.v9.50.server/Sample.orderresponsemessage.wrote"
+        },
+        {
+          "name": "Sample.tradeconfirmationmessage",
+          "frame": "emojicode/protocols/nseindia/nsefo/orderentry/frames/orderentry.nnf.v9.50.server/Sample.tradeconfirmationmessage.frame",
+          "wrote": "emojicode/protocols/nseindia/nsefo/orderentry/frames/orderentry.nnf.v9.50.server/Sample.tradeconfirmationmessage.wrote"
         },
         {
           "name": "Sample.controlmessagetotradermessage",
@@ -3404,7 +3994,123 @@
       "kind": "decoder",
       "path": "emojicode/protocols/nseindia/nsefo/orderentry/NseFo.OrderEntry.NnfDirect.v9.50.Basic.Client.emojic",
       "reads": "NseIndia.NseFo.OrderEntry.NnfDirect.v9.50.Basic",
-      "runs": []
+      "runs": [
+        {
+          "name": "Sample.spreadorderentrymessage",
+          "frame": "emojicode/protocols/nseindia/nsefo/orderentry/frames/orderentry.nnfdirect.v9.50.basic.client/Sample.spreadorderentrymessage.frame",
+          "wrote": "emojicode/protocols/nseindia/nsefo/orderentry/frames/orderentry.nnfdirect.v9.50.basic.client/Sample.spreadorderentrymessage.wrote"
+        },
+        {
+          "name": "Sample.orderentryrequestmessage",
+          "frame": "emojicode/protocols/nseindia/nsefo/orderentry/frames/orderentry.nnfdirect.v9.50.basic.client/Sample.orderentryrequestmessage.frame",
+          "wrote": "emojicode/protocols/nseindia/nsefo/orderentry/frames/orderentry.nnfdirect.v9.50.basic.client/Sample.orderentryrequestmessage.wrote"
+        },
+        {
+          "name": "Sample.ordermodificationrequestmessage",
+          "frame": "emojicode/protocols/nseindia/nsefo/orderentry/frames/orderentry.nnfdirect.v9.50.basic.client/Sample.ordermodificationrequestmessage.frame",
+          "wrote": "emojicode/protocols/nseindia/nsefo/orderentry/frames/orderentry.nnfdirect.v9.50.basic.client/Sample.ordermodificationrequestmessage.wrote"
+        },
+        {
+          "name": "Sample.ordercancellationrequestmessage",
+          "frame": "emojicode/protocols/nseindia/nsefo/orderentry/frames/orderentry.nnfdirect.v9.50.basic.client/Sample.ordercancellationrequestmessage.frame",
+          "wrote": "emojicode/protocols/nseindia/nsefo/orderentry/frames/orderentry.nnfdirect.v9.50.basic.client/Sample.ordercancellationrequestmessage.wrote"
+        },
+        {
+          "name": "Sample.killswitchrequestmessage",
+          "frame": "emojicode/protocols/nseindia/nsefo/orderentry/frames/orderentry.nnfdirect.v9.50.basic.client/Sample.killswitchrequestmessage.frame",
+          "wrote": "emojicode/protocols/nseindia/nsefo/orderentry/frames/orderentry.nnfdirect.v9.50.basic.client/Sample.killswitchrequestmessage.wrote"
+        },
+        {
+          "name": "Sample.signonrequestinmessage",
+          "frame": "emojicode/protocols/nseindia/nsefo/orderentry/frames/orderentry.nnfdirect.v9.50.basic.client/Sample.signonrequestinmessage.frame",
+          "wrote": "emojicode/protocols/nseindia/nsefo/orderentry/frames/orderentry.nnfdirect.v9.50.basic.client/Sample.signonrequestinmessage.wrote"
+        },
+        {
+          "name": "Sample.tradeinquirymessage",
+          "frame": "emojicode/protocols/nseindia/nsefo/orderentry/frames/orderentry.nnfdirect.v9.50.basic.client/Sample.tradeinquirymessage.frame",
+          "wrote": "emojicode/protocols/nseindia/nsefo/orderentry/frames/orderentry.nnfdirect.v9.50.basic.client/Sample.tradeinquirymessage.wrote"
+        },
+        {
+          "name": "Sample.userordervaluelimitupdatemessage",
+          "frame": "emojicode/protocols/nseindia/nsefo/orderentry/frames/orderentry.nnfdirect.v9.50.basic.client/Sample.userordervaluelimitupdatemessage.frame",
+          "wrote": "emojicode/protocols/nseindia/nsefo/orderentry/frames/orderentry.nnfdirect.v9.50.basic.client/Sample.userordervaluelimitupdatemessage.wrote"
+        },
+        {
+          "name": "Sample.useraddressunlockrequestmessage",
+          "frame": "emojicode/protocols/nseindia/nsefo/orderentry/frames/orderentry.nnfdirect.v9.50.basic.client/Sample.useraddressunlockrequestmessage.frame",
+          "wrote": "emojicode/protocols/nseindia/nsefo/orderentry/frames/orderentry.nnfdirect.v9.50.basic.client/Sample.useraddressunlockrequestmessage.wrote"
+        },
+        {
+          "name": "Sample.pricemodificationmessage",
+          "frame": "emojicode/protocols/nseindia/nsefo/orderentry/frames/orderentry.nnfdirect.v9.50.basic.client/Sample.pricemodificationmessage.frame",
+          "wrote": "emojicode/protocols/nseindia/nsefo/orderentry/frames/orderentry.nnfdirect.v9.50.basic.client/Sample.pricemodificationmessage.wrote"
+        },
+        {
+          "name": "Sample.updatelocaldatabaseinmessage",
+          "frame": "emojicode/protocols/nseindia/nsefo/orderentry/frames/orderentry.nnfdirect.v9.50.basic.client/Sample.updatelocaldatabaseinmessage.frame",
+          "wrote": "emojicode/protocols/nseindia/nsefo/orderentry/frames/orderentry.nnfdirect.v9.50.basic.client/Sample.updatelocaldatabaseinmessage.wrote"
+        },
+        {
+          "name": "Sample.boxsignonrequestinmessage",
+          "frame": "emojicode/protocols/nseindia/nsefo/orderentry/frames/orderentry.nnfdirect.v9.50.basic.client/Sample.boxsignonrequestinmessage.frame",
+          "wrote": "emojicode/protocols/nseindia/nsefo/orderentry/frames/orderentry.nnfdirect.v9.50.basic.client/Sample.boxsignonrequestinmessage.wrote"
+        },
+        {
+          "name": "Sample.resetuserpasswordmessage",
+          "frame": "emojicode/protocols/nseindia/nsefo/orderentry/frames/orderentry.nnfdirect.v9.50.basic.client/Sample.resetuserpasswordmessage.frame",
+          "wrote": "emojicode/protocols/nseindia/nsefo/orderentry/frames/orderentry.nnfdirect.v9.50.basic.client/Sample.resetuserpasswordmessage.wrote"
+        },
+        {
+          "name": "Sample.collateraluserstatuschangerequestmessage",
+          "frame": "emojicode/protocols/nseindia/nsefo/orderentry/frames/orderentry.nnfdirect.v9.50.basic.client/Sample.collateraluserstatuschangerequestmessage.frame",
+          "wrote": "emojicode/protocols/nseindia/nsefo/orderentry/frames/orderentry.nnfdirect.v9.50.basic.client/Sample.collateraluserstatuschangerequestmessage.wrote"
+        },
+        {
+          "name": "Sample.usertrademodifycancelstatuschangerequestmessage",
+          "frame": "emojicode/protocols/nseindia/nsefo/orderentry/frames/orderentry.nnfdirect.v9.50.basic.client/Sample.usertrademodifycancelstatuschangerequestmessage.frame",
+          "wrote": "emojicode/protocols/nseindia/nsefo/orderentry/frames/orderentry.nnfdirect.v9.50.basic.client/Sample.usertrademodifycancelstatuschangerequestmessage.wrote"
+        },
+        {
+          "name": "Sample.gatewayrouterrequestmessage",
+          "frame": "emojicode/protocols/nseindia/nsefo/orderentry/frames/orderentry.nnfdirect.v9.50.basic.client/Sample.gatewayrouterrequestmessage.frame",
+          "wrote": "emojicode/protocols/nseindia/nsefo/orderentry/frames/orderentry.nnfdirect.v9.50.basic.client/Sample.gatewayrouterrequestmessage.wrote"
+        },
+        {
+          "name": "Sample.downloadrequestmessage",
+          "frame": "emojicode/protocols/nseindia/nsefo/orderentry/frames/orderentry.nnfdirect.v9.50.basic.client/Sample.downloadrequestmessage.frame",
+          "wrote": "emojicode/protocols/nseindia/nsefo/orderentry/frames/orderentry.nnfdirect.v9.50.basic.client/Sample.downloadrequestmessage.wrote"
+        },
+        {
+          "name": "Sample.systeminformationinmessage",
+          "frame": "emojicode/protocols/nseindia/nsefo/orderentry/frames/orderentry.nnfdirect.v9.50.basic.client/Sample.systeminformationinmessage.frame",
+          "wrote": "emojicode/protocols/nseindia/nsefo/orderentry/frames/orderentry.nnfdirect.v9.50.basic.client/Sample.systeminformationinmessage.wrote"
+        },
+        {
+          "name": "Sample.exchangeportfoliorequestmessage",
+          "frame": "emojicode/protocols/nseindia/nsefo/orderentry/frames/orderentry.nnfdirect.v9.50.basic.client/Sample.exchangeportfoliorequestmessage.frame",
+          "wrote": "emojicode/protocols/nseindia/nsefo/orderentry/frames/orderentry.nnfdirect.v9.50.basic.client/Sample.exchangeportfoliorequestmessage.wrote"
+        },
+        {
+          "name": "Sample.secureboxregistrationrequestinmessage",
+          "frame": "emojicode/protocols/nseindia/nsefo/orderentry/frames/orderentry.nnfdirect.v9.50.basic.client/Sample.secureboxregistrationrequestinmessage.frame",
+          "wrote": "emojicode/protocols/nseindia/nsefo/orderentry/frames/orderentry.nnfdirect.v9.50.basic.client/Sample.secureboxregistrationrequestinmessage.wrote"
+        },
+        {
+          "name": "Sample.boxsignoffmessage",
+          "frame": "emojicode/protocols/nseindia/nsefo/orderentry/frames/orderentry.nnfdirect.v9.50.basic.client/Sample.boxsignoffmessage.frame",
+          "wrote": "emojicode/protocols/nseindia/nsefo/orderentry/frames/orderentry.nnfdirect.v9.50.basic.client/Sample.boxsignoffmessage.wrote"
+        },
+        {
+          "name": "Sample.signoffrequestinmessage",
+          "frame": "emojicode/protocols/nseindia/nsefo/orderentry/frames/orderentry.nnfdirect.v9.50.basic.client/Sample.signoffrequestinmessage.frame",
+          "wrote": "emojicode/protocols/nseindia/nsefo/orderentry/frames/orderentry.nnfdirect.v9.50.basic.client/Sample.signoffrequestinmessage.wrote"
+        },
+        {
+          "name": "Sample.heartbeatmessage",
+          "frame": "emojicode/protocols/nseindia/nsefo/orderentry/frames/orderentry.nnfdirect.v9.50.basic.client/Sample.heartbeatmessage.frame",
+          "wrote": "emojicode/protocols/nseindia/nsefo/orderentry/frames/orderentry.nnfdirect.v9.50.basic.client/Sample.heartbeatmessage.wrote"
+        }
+      ]
     },
     {
       "language": "emojicode",
@@ -3413,9 +4119,39 @@
       "reads": "NseIndia.NseFo.OrderEntry.NnfDirect.v9.50.Basic",
       "runs": [
         {
+          "name": "Sample.ordercancellationconfirmationmessage",
+          "frame": "emojicode/protocols/nseindia/nsefo/orderentry/frames/orderentry.nnfdirect.v9.50.basic.server/Sample.ordercancellationconfirmationmessage.frame",
+          "wrote": "emojicode/protocols/nseindia/nsefo/orderentry/frames/orderentry.nnfdirect.v9.50.basic.server/Sample.ordercancellationconfirmationmessage.wrote"
+        },
+        {
           "name": "Sample.updatelocaldatabasedatamessage",
           "frame": "emojicode/protocols/nseindia/nsefo/orderentry/frames/orderentry.nnfdirect.v9.50.basic.server/Sample.updatelocaldatabasedatamessage.frame",
           "wrote": "emojicode/protocols/nseindia/nsefo/orderentry/frames/orderentry.nnfdirect.v9.50.basic.server/Sample.updatelocaldatabasedatamessage.wrote"
+        },
+        {
+          "name": "Sample.spreadorderresponsemessage",
+          "frame": "emojicode/protocols/nseindia/nsefo/orderentry/frames/orderentry.nnfdirect.v9.50.basic.server/Sample.spreadorderresponsemessage.frame",
+          "wrote": "emojicode/protocols/nseindia/nsefo/orderentry/frames/orderentry.nnfdirect.v9.50.basic.server/Sample.spreadorderresponsemessage.wrote"
+        },
+        {
+          "name": "Sample.orderconfirmationmessage",
+          "frame": "emojicode/protocols/nseindia/nsefo/orderentry/frames/orderentry.nnfdirect.v9.50.basic.server/Sample.orderconfirmationmessage.frame",
+          "wrote": "emojicode/protocols/nseindia/nsefo/orderentry/frames/orderentry.nnfdirect.v9.50.basic.server/Sample.orderconfirmationmessage.wrote"
+        },
+        {
+          "name": "Sample.ordermodificationconfirmationmessage",
+          "frame": "emojicode/protocols/nseindia/nsefo/orderentry/frames/orderentry.nnfdirect.v9.50.basic.server/Sample.ordermodificationconfirmationmessage.frame",
+          "wrote": "emojicode/protocols/nseindia/nsefo/orderentry/frames/orderentry.nnfdirect.v9.50.basic.server/Sample.ordermodificationconfirmationmessage.wrote"
+        },
+        {
+          "name": "Sample.orderresponsemessage",
+          "frame": "emojicode/protocols/nseindia/nsefo/orderentry/frames/orderentry.nnfdirect.v9.50.basic.server/Sample.orderresponsemessage.frame",
+          "wrote": "emojicode/protocols/nseindia/nsefo/orderentry/frames/orderentry.nnfdirect.v9.50.basic.server/Sample.orderresponsemessage.wrote"
+        },
+        {
+          "name": "Sample.tradeconfirmationmessage",
+          "frame": "emojicode/protocols/nseindia/nsefo/orderentry/frames/orderentry.nnfdirect.v9.50.basic.server/Sample.tradeconfirmationmessage.frame",
+          "wrote": "emojicode/protocols/nseindia/nsefo/orderentry/frames/orderentry.nnfdirect.v9.50.basic.server/Sample.tradeconfirmationmessage.wrote"
         },
         {
           "name": "Sample.controlmessagetotradermessage",
@@ -3661,48 +4397,6 @@
     },
     {
       "language": "brainfuck",
-      "venue": "NseFo",
-      "run": "cancelling",
-      "wrote": "brainfuck/exchanges/nsefo/runs/market/cancelling.wrote",
-      "frame": "brainfuck/exchanges/nsefo/runs/mtbt.feed/cancelling.frame"
-    },
-    {
-      "language": "brainfuck",
-      "venue": "NseFo",
-      "run": "crossing",
-      "wrote": "brainfuck/exchanges/nsefo/runs/market/crossing.wrote",
-      "frame": "brainfuck/exchanges/nsefo/runs/mtbt.feed/crossing.frame"
-    },
-    {
-      "language": "brainfuck",
-      "venue": "NseFo",
-      "run": "day",
-      "wrote": "brainfuck/exchanges/nsefo/runs/market/day.wrote",
-      "frame": "brainfuck/exchanges/nsefo/runs/mtbt.feed/day.frame"
-    },
-    {
-      "language": "brainfuck",
-      "venue": "NseFo",
-      "run": "eliminating",
-      "wrote": "brainfuck/exchanges/nsefo/runs/market/eliminating.wrote",
-      "frame": "brainfuck/exchanges/nsefo/runs/mtbt.feed/eliminating.frame"
-    },
-    {
-      "language": "brainfuck",
-      "venue": "NseFo",
-      "run": "replacing",
-      "wrote": "brainfuck/exchanges/nsefo/runs/market/replacing.wrote",
-      "frame": "brainfuck/exchanges/nsefo/runs/mtbt.feed/replacing.frame"
-    },
-    {
-      "language": "brainfuck",
-      "venue": "NseFo",
-      "run": "sharing",
-      "wrote": "brainfuck/exchanges/nsefo/runs/market/sharing.wrote",
-      "frame": "brainfuck/exchanges/nsefo/runs/mtbt.feed/sharing.frame"
-    },
-    {
-      "language": "brainfuck",
       "venue": "NsmEquities",
       "run": "cancelling",
       "wrote": "brainfuck/exchanges/nsmequities/runs/gateway/cancelling.wrote",
@@ -3922,6 +4616,48 @@
       "language": "emojicode",
       "venue": "NseFo",
       "run": "cancelling",
+      "wrote": "emojicode/exchanges/nsefo/runs/gateway/cancelling.wrote",
+      "frame": "emojicode/exchanges/nsefo/runs/market/entered-cancelling.frame"
+    },
+    {
+      "language": "emojicode",
+      "venue": "NseFo",
+      "run": "crossing",
+      "wrote": "emojicode/exchanges/nsefo/runs/gateway/crossing.wrote",
+      "frame": "emojicode/exchanges/nsefo/runs/market/entered-crossing.frame"
+    },
+    {
+      "language": "emojicode",
+      "venue": "NseFo",
+      "run": "day",
+      "wrote": "emojicode/exchanges/nsefo/runs/gateway/day.wrote",
+      "frame": "emojicode/exchanges/nsefo/runs/market/entered-day.frame"
+    },
+    {
+      "language": "emojicode",
+      "venue": "NseFo",
+      "run": "immediate",
+      "wrote": "emojicode/exchanges/nsefo/runs/gateway/immediate.wrote",
+      "frame": "emojicode/exchanges/nsefo/runs/market/entered-immediate.frame"
+    },
+    {
+      "language": "emojicode",
+      "venue": "NseFo",
+      "run": "selling",
+      "wrote": "emojicode/exchanges/nsefo/runs/gateway/selling.wrote",
+      "frame": "emojicode/exchanges/nsefo/runs/market/entered-selling.frame"
+    },
+    {
+      "language": "emojicode",
+      "venue": "NseFo",
+      "run": "sweeping",
+      "wrote": "emojicode/exchanges/nsefo/runs/gateway/sweeping.wrote",
+      "frame": "emojicode/exchanges/nsefo/runs/market/entered-sweeping.frame"
+    },
+    {
+      "language": "emojicode",
+      "venue": "NseFo",
+      "run": "cancelling",
       "wrote": "emojicode/exchanges/nsefo/runs/market/cancelling.wrote",
       "frame": "emojicode/exchanges/nsefo/runs/mtbt.feed/cancelling.frame"
     },
@@ -3945,6 +4681,48 @@
       "run": "eliminating",
       "wrote": "emojicode/exchanges/nsefo/runs/market/eliminating.wrote",
       "frame": "emojicode/exchanges/nsefo/runs/mtbt.feed/eliminating.frame"
+    },
+    {
+      "language": "emojicode",
+      "venue": "NseFo",
+      "run": "entered-cancelling",
+      "wrote": "emojicode/exchanges/nsefo/runs/market/entered-cancelling.wrote",
+      "frame": "emojicode/exchanges/nsefo/runs/mtbt.feed/entered-cancelling.frame"
+    },
+    {
+      "language": "emojicode",
+      "venue": "NseFo",
+      "run": "entered-crossing",
+      "wrote": "emojicode/exchanges/nsefo/runs/market/entered-crossing.wrote",
+      "frame": "emojicode/exchanges/nsefo/runs/mtbt.feed/entered-crossing.frame"
+    },
+    {
+      "language": "emojicode",
+      "venue": "NseFo",
+      "run": "entered-day",
+      "wrote": "emojicode/exchanges/nsefo/runs/market/entered-day.wrote",
+      "frame": "emojicode/exchanges/nsefo/runs/mtbt.feed/entered-day.frame"
+    },
+    {
+      "language": "emojicode",
+      "venue": "NseFo",
+      "run": "entered-immediate",
+      "wrote": "emojicode/exchanges/nsefo/runs/market/entered-immediate.wrote",
+      "frame": "emojicode/exchanges/nsefo/runs/mtbt.feed/entered-immediate.frame"
+    },
+    {
+      "language": "emojicode",
+      "venue": "NseFo",
+      "run": "entered-selling",
+      "wrote": "emojicode/exchanges/nsefo/runs/market/entered-selling.wrote",
+      "frame": "emojicode/exchanges/nsefo/runs/mtbt.feed/entered-selling.frame"
+    },
+    {
+      "language": "emojicode",
+      "venue": "NseFo",
+      "run": "entered-sweeping",
+      "wrote": "emojicode/exchanges/nsefo/runs/market/entered-sweeping.wrote",
+      "frame": "emojicode/exchanges/nsefo/runs/mtbt.feed/entered-sweeping.frame"
     },
     {
       "language": "emojicode",
@@ -4118,6 +4896,50 @@
   "gathers": [
     {
       "language": "brainfuck",
+      "venue": "IexEquities",
+      "run": "cancelling",
+      "parts": [
+        "brainfuck/exchanges/iexequities/runs/gateway/cancelling.frame",
+        "brainfuck/exchanges/iexequities/runs/market/entered-cancelling.wrote"
+      ],
+      "between": "00",
+      "frame": "brainfuck/exchanges/iexequities/runs/responder/cancelling.frame"
+    },
+    {
+      "language": "brainfuck",
+      "venue": "IexEquities",
+      "run": "crossing",
+      "parts": [
+        "brainfuck/exchanges/iexequities/runs/gateway/crossing.frame",
+        "brainfuck/exchanges/iexequities/runs/market/entered-crossing.wrote"
+      ],
+      "between": "00",
+      "frame": "brainfuck/exchanges/iexequities/runs/responder/crossing.frame"
+    },
+    {
+      "language": "brainfuck",
+      "venue": "IexEquities",
+      "run": "day",
+      "parts": [
+        "brainfuck/exchanges/iexequities/runs/gateway/day.frame",
+        "brainfuck/exchanges/iexequities/runs/market/entered-day.wrote"
+      ],
+      "between": "00",
+      "frame": "brainfuck/exchanges/iexequities/runs/responder/day.frame"
+    },
+    {
+      "language": "brainfuck",
+      "venue": "IexEquities",
+      "run": "immediate",
+      "parts": [
+        "brainfuck/exchanges/iexequities/runs/gateway/immediate.frame",
+        "brainfuck/exchanges/iexequities/runs/market/entered-immediate.wrote"
+      ],
+      "between": "00",
+      "frame": "brainfuck/exchanges/iexequities/runs/responder/immediate.frame"
+    },
+    {
+      "language": "brainfuck",
       "venue": "NsmEquities",
       "run": "cancelling",
       "parts": [
@@ -4170,6 +4992,116 @@
       ],
       "between": "0000",
       "frame": "brainfuck/exchanges/nsmequities/runs/responder/rejecting.frame"
+    },
+    {
+      "language": "emojicode",
+      "venue": "IexEquities",
+      "run": "cancelling",
+      "parts": [
+        "emojicode/exchanges/iexequities/runs/gateway/cancelling.frame",
+        "emojicode/exchanges/iexequities/runs/market/entered-cancelling.wrote"
+      ],
+      "between": "00",
+      "frame": "emojicode/exchanges/iexequities/runs/responder/cancelling.frame"
+    },
+    {
+      "language": "emojicode",
+      "venue": "IexEquities",
+      "run": "crossing",
+      "parts": [
+        "emojicode/exchanges/iexequities/runs/gateway/crossing.frame",
+        "emojicode/exchanges/iexequities/runs/market/entered-crossing.wrote"
+      ],
+      "between": "00",
+      "frame": "emojicode/exchanges/iexequities/runs/responder/crossing.frame"
+    },
+    {
+      "language": "emojicode",
+      "venue": "IexEquities",
+      "run": "day",
+      "parts": [
+        "emojicode/exchanges/iexequities/runs/gateway/day.frame",
+        "emojicode/exchanges/iexequities/runs/market/entered-day.wrote"
+      ],
+      "between": "00",
+      "frame": "emojicode/exchanges/iexequities/runs/responder/day.frame"
+    },
+    {
+      "language": "emojicode",
+      "venue": "IexEquities",
+      "run": "immediate",
+      "parts": [
+        "emojicode/exchanges/iexequities/runs/gateway/immediate.frame",
+        "emojicode/exchanges/iexequities/runs/market/entered-immediate.wrote"
+      ],
+      "between": "00",
+      "frame": "emojicode/exchanges/iexequities/runs/responder/immediate.frame"
+    },
+    {
+      "language": "emojicode",
+      "venue": "NseFo",
+      "run": "cancelling",
+      "parts": [
+        "emojicode/exchanges/nsefo/runs/gateway/cancelling.frame",
+        "emojicode/exchanges/nsefo/runs/market/entered-cancelling.wrote"
+      ],
+      "between": "00000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "frame": "emojicode/exchanges/nsefo/runs/responder/cancelling.frame"
+    },
+    {
+      "language": "emojicode",
+      "venue": "NseFo",
+      "run": "crossing",
+      "parts": [
+        "emojicode/exchanges/nsefo/runs/gateway/crossing.frame",
+        "emojicode/exchanges/nsefo/runs/market/entered-crossing.wrote"
+      ],
+      "between": "00000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "frame": "emojicode/exchanges/nsefo/runs/responder/crossing.frame"
+    },
+    {
+      "language": "emojicode",
+      "venue": "NseFo",
+      "run": "day",
+      "parts": [
+        "emojicode/exchanges/nsefo/runs/gateway/day.frame",
+        "emojicode/exchanges/nsefo/runs/market/entered-day.wrote"
+      ],
+      "between": "00000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "frame": "emojicode/exchanges/nsefo/runs/responder/day.frame"
+    },
+    {
+      "language": "emojicode",
+      "venue": "NseFo",
+      "run": "immediate",
+      "parts": [
+        "emojicode/exchanges/nsefo/runs/gateway/immediate.frame",
+        "emojicode/exchanges/nsefo/runs/market/entered-immediate.wrote"
+      ],
+      "between": "00000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "frame": "emojicode/exchanges/nsefo/runs/responder/immediate.frame"
+    },
+    {
+      "language": "emojicode",
+      "venue": "NseFo",
+      "run": "selling",
+      "parts": [
+        "emojicode/exchanges/nsefo/runs/gateway/selling.frame",
+        "emojicode/exchanges/nsefo/runs/market/entered-selling.wrote"
+      ],
+      "between": "00000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "frame": "emojicode/exchanges/nsefo/runs/responder/selling.frame"
+    },
+    {
+      "language": "emojicode",
+      "venue": "NseFo",
+      "run": "sweeping",
+      "parts": [
+        "emojicode/exchanges/nsefo/runs/gateway/sweeping.frame",
+        "emojicode/exchanges/nsefo/runs/market/entered-sweeping.wrote"
+      ],
+      "between": "00000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "frame": "emojicode/exchanges/nsefo/runs/responder/sweeping.frame"
     },
     {
       "language": "emojicode",

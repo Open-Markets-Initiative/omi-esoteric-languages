@@ -21,6 +21,7 @@ A venue is declared as components that talk through one internal protocol, and e
 | --- | --- | --- | --- |
 | `IexEquities.Gateway.emojic` | `Iex.IexEquities.OrderEntry.Fix.v3.12` | `Iex.IexEquities.BasicMatchingEngine.Ipc.v2026` | a client's requests become the venue's own orders, under the session chart |
 | `IexEquities.Market.emojic` | `Iex.IexEquities.BasicMatchingEngine.Ipc.v2026` | `Iex.IexEquities.BasicMatchingEngine.Ipc.v2026` | the venue's own orders become its own events, by the trading chart |
+| `IexEquities.Responder.emojic` | `Iex.IexEquities.OrderEntry.Fix.v3.12` then `Iex.IexEquities.BasicMatchingEngine.Ipc.v2026` | `Iex.IexEquities.OrderEntry.Fix.v3.12` | the client's requests and the venue's own events become the client's answers, by the transforms |
 | `IexEquities.DeepPlus.Feed.emojic` | `Iex.IexEquities.BasicMatchingEngine.Ipc.v2026` | `Iex.IexEquities.DeepPlus.IexTp.v1.05` | the venue's own events become market data, by the transforms |
 
 From the root of the repository, one published run through all of it. The compiler wants its packages in the directory it is run from, and a published frame is hexadecimal, so it is turned back into bytes first and what comes out of the last program is held to the run published beside it:
@@ -95,9 +96,66 @@ Each run below is published as a `.frame` of the orders put to it and a `.wrote`
 | `IexEquities.Market.entered-day` | 7 | 4 | 0 |
 | `IexEquities.Market.entered-immediate` | 3 | 1 | 0 |
 
+## Responder
+
+`IexEquities.Responder.emojic` writes what a client is told of its orders, in `Iex.IexEquities.OrderEntry.Fix.v3.12`: each event of the engine's that the venue's transforms declare a report for, as that FIX execution report, framed, numbered and summed as the venue's session sends a message. A report is written from two things at once - the engine's event, and what the client entered of the order it is about - and a program reads one file, so its input is the two joined: the client's messages exactly as the gateway read them, a byte of nought, which no FIX message holds, and then the venue's own events exactly as the market wrote them. Nothing is written for the messages themselves. They are read to remember where each order was entered, numbered as the gateway numbers them, which is how an event naming an order by its number finds what the client called it and whatever else of what it entered the report carries back.
+
+What was settled when the program was written rather than asked while it ran:
+
+- TransactTime is when a report is sent where the engine's event does not say, and is the venue's open, as when every message says it was sent is
+- it reads the client's FIX messages first and the engine's events after them, in one input: a byte of nought, which no FIX message holds, is where the messages end, and everything after it is the engine's
+- nothing is written for the messages themselves: every report is written after the last of them, in the order the engine said what it reports
+- the first report goes out under MsgSeqNum 2, the session beside this having answered the client's logon under 1, and each after it under the next; a client drawing more from its session than that one answer would be told a number higher, which a program apart from the session cannot know
+- every report says it was sent at the venue's open on the day its runs are said to happen, since a program reading one stream and writing one has no clock
+- every price the engine trades at is taken to be no less than nought, and what it executes of an order to be no more than the order was entered for
+- an average price is kept to four places past the price's own and the rest let go, as the venue's gateway states it
+- a cancel's own reference is the one the first cancel naming the order was sent under, and the order's own where the engine took it away unasked
+- a field carried back from the client is kept to 20 characters, 21 of a time and one of a code, and a longer one is reported as far as that
+- what the executions of an order come to is held in one 64-bit number, their prices as whole numbers of the smallest the engine states, and more than one holds is past what this reports truly
+
+What the venue declares of its answers that this program does not write, and why:
+
+- fix_invalid_clordid: the gateway beside this hands every order on, and turns none away as it arrives
+- fix_invalid_quantity: the gateway beside this hands every order on, and turns none away as it arrives
+- fix_invalid_side: the gateway beside this hands every order on, and turns none away as it arrives
+- fix_invalid_symbol: the gateway beside this hands every order on, and turns none away as it arrives
+- fix_invalid_price: the gateway beside this hands every order on, and turns none away as it arrives
+- fix_replaced: it is of one order replacing another, and the gateway beside this takes no replace
+- fix_cancel_unknown: it answers a request naming an order that is not open, which the gateway beside this hands on or passes over without saying so
+- fix_cancel_too_late: it answers a request naming an order that is not open, which the gateway beside this hands on or passes over without saying so
+- fix_replace_unknown: it answers a request naming an order that is not open, which the gateway beside this hands on or passes over without saying so
+- fix_replace_too_late: it answers a request naming an order that is not open, which the gateway beside this hands on or passes over without saying so
+- fix_replace_unmatched: it answers OrderCancelReplaceRequest, and only what was entered of an order is kept
+- fix_unhandled_message: it answers a message no request maps, which the gateway beside this reads past
+
+Each run is the gateway's run of the same name and what the market should write for it, joined, and the answers this should write. Each was cut into its messages, and each of those held to the length and the checksum it states, before it was published:
+
+| Run | Bytes of requests | Bytes of events | Answers | Bytes written |
+| --- | ---: | ---: | ---: | ---: |
+| `crossing` | 591 | 264 | 5 | 1,009 |
+| `cancelling` | 579 | 161 | 3 | 570 |
+| `day` | 1,320 | 668 | 16 | 3,427 |
+| `immediate` | 596 | 256 | 6 | 1,206 |
+
+From the root of the repository, the same join made by hand - the client's requests, the byte of nought, and what the gateway and the market make of those requests - and what the responder writes for it held to the run published beside it:
+
+```
+cd emojicode/exchanges/iexequities
+ln -s /path/to/Emojicode-1.0-beta.2-Linux-x86_64/packages packages
+emojicodec IexEquities.Gateway.emojic
+emojicodec IexEquities.Market.emojic
+emojicodec IexEquities.Responder.emojic
+xxd -r -p < runs/gateway/crossing.frame > requests.bin
+./IexEquities.Gateway requests.bin orders.bin
+./IexEquities.Market orders.bin events.bin
+( cat requests.bin; printf '\0'; cat events.bin ) > joined.bin
+./IexEquities.Responder joined.bin answers.bin
+xxd -r -p < runs/responder/crossing.wrote > want.bin
+cmp want.bin answers.bin
+```
 ## Feeds
 
-`IexEquities.DeepPlus.Feed.emojic` reads the venue's own events and writes each one the venue's transforms name as a packet of `Iex.IexEquities.DeepPlus.IexTp.v1.05`, one message to a packet. It writes 6 of the 14 events the venue declares for this feed.
+`IexEquities.DeepPlus.Feed.emojic` reads the venue's own events and writes each one the venue's transforms name as a packet of `Iex.IexEquities.DeepPlus.IexTp.v1.05`, one message to a packet. It writes 9 of the 14 events the venue declares for this feed.
 
 What was settled when the program was written rather than asked while it ran:
 
@@ -111,9 +169,6 @@ Events the venue declares for it that the program does not write, and why:
 - deepplus_operational_halt_spin: it publishes a message for each Instrument, which a start of day does and an event read off a stream does not
 - deepplus_trading_status: it publishes a message for each Instrument, which a start of day does and an event read off a stream does not
 - deepplus_retail_liquidity_spin: it publishes a message for each Instrument, which a start of day does and an event read off a stream does not
-- deepplus_replaced_traded: fields.reserved_1 is set to ' ', which is not something packet.messages.message.messagedata.orderdeletemessage.reserved1 can be written as
-- deepplus_order_delete: fields.reserved_1 is set to ' ', which is not something packet.messages.message.messagedata.orderdeletemessage.reserved1 can be written as
-- deepplus_replaced_delete: fields.reserved_1 is set to ' ', which is not something packet.messages.message.messagedata.orderdeletemessage.reserved1 can be written as
 
 Each run is what the market should write for the run of the same name, and the packets this should write for it:
 
@@ -122,13 +177,13 @@ Each run is what the market should write for the run of the same name, and the p
 | `IexEquities.DeepPlus.Feed.crossing` | 4 |
 | `IexEquities.DeepPlus.Feed.sweeping` | 5 |
 | `IexEquities.DeepPlus.Feed.selling` | 2 |
-| `IexEquities.DeepPlus.Feed.cancelling` | 2 |
-| `IexEquities.DeepPlus.Feed.day` | 9 |
-| `IexEquities.DeepPlus.Feed.replacing` | 8 |
+| `IexEquities.DeepPlus.Feed.cancelling` | 3 |
+| `IexEquities.DeepPlus.Feed.day` | 10 |
+| `IexEquities.DeepPlus.Feed.replacing` | 10 |
 | `IexEquities.DeepPlus.Feed.eliminating` | 3 |
 | `IexEquities.DeepPlus.Feed.entered-crossing` | 4 |
-| `IexEquities.DeepPlus.Feed.entered-cancelling` | 2 |
-| `IexEquities.DeepPlus.Feed.entered-day` | 9 |
+| `IexEquities.DeepPlus.Feed.entered-cancelling` | 3 |
+| `IexEquities.DeepPlus.Feed.entered-day` | 10 |
 | `IexEquities.DeepPlus.Feed.entered-immediate` | 3 |
 
 ## Session
@@ -200,6 +255,7 @@ One run per way the chart states of answering a message, named for the state it 
 | `IexEquities.Fix.emojic` | the venue's handshake | 28 |
 | `IexEquities.Gateway.emojic` | the venue's order entry, under its session chart | 5 |
 | `IexEquities.Market.emojic` | the venue's book and the matching over it | 11 |
+| `IexEquities.Responder.emojic` | the venue's answers to a client | 4 |
 | `IexEquities.DeepPlus.Feed.emojic` | the venue's DeepPlus feed | 11 |
 
 Under `runs/`, in a folder named for each program, is a `.frame` per run, holding the bytes it was given as hexadecimal, and a `.wrote` holding what it wrote for them. Those are what `replay.py` compiles each program against. They are written as hexadecimal because a frame holds any byte a protocol can carry and so does a program's output, so neither is text.
@@ -211,7 +267,8 @@ Under `runs/`, in a folder named for each program, is a `.frame` per run, holdin
 | `IexEquities.Fix.emojic` | 9,299 | 44 | ➕ 1,611 ❗️ 1,581 🔪 1,175 ➡️ 1,070 🖍 1,063 |
 | `IexEquities.Gateway.emojic` | 2,990 | 46 | ➡️ 577 🖍 570 ❗️ 247 ➕ 233 🍇 195 |
 | `IexEquities.Market.emojic` | 9,718 | 45 | ➡️ 2,630 🖍 2,615 ❗️ 897 ➕ 841 ⭕ 718 |
-| `IexEquities.DeepPlus.Feed.emojic` | 7,377 | 42 | ➡️ 1,888 🖍 1,882 ➕ 830 ❗️ 796 ⭕ 438 |
+| `IexEquities.Responder.emojic` | 23,620 | 46 | ➡️ 3,987 🖍 3,974 ❗️ 3,214 ➕ 3,008 🔤 1,716 |
+| `IexEquities.DeepPlus.Feed.emojic` | 10,695 | 42 | ➡️ 2,734 🖍 2,728 ➕ 1,219 ❗️ 1,165 ⭕ 639 |
 
 ## Running
 

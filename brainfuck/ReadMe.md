@@ -40,7 +40,7 @@ bf brainfuck/dialect.bf < /dev/null
 ```
 That program takes no input and prints one line per claim, saying of each whether this interpreter kept it. All four should say `ok`. One that says `no`, or a line that stops partway through, names what your interpreter does differently — and the claims are listed in the order the programs here lean on them, which was measured rather than guessed.
 
-The one byte wrap is the one that matters most: of 369 frames published here, only 9 still read the same under cells of 32 bits. The spent read matters to the markets alone and matters absolutely — a market reads to the end of its input and stops on a length of nothing, so under either of the other two conventions every market run never stops at all. The tape's length matters least: leaving aside the dialect's own program, which walks to the last cell to ask whether it is there, the highest cell anything here touches is 6,077, so classic Brainfuck's 30,000 would do 4 times over, and the room is asked for because a book over a real price band would want it rather than because anything here does.
+The one byte wrap is the one that matters most: of 373 frames published here, only 9 still read the same under cells of 32 bits. The spent read matters to the markets alone and matters absolutely — a market reads to the end of its input and stops on a length of nothing, so under either of the other two conventions every market run never stops at all. The tape's length matters least: leaving aside the dialect's own program, which walks to the last cell to ask whether it is there, the highest cell anything here touches is 12,375, so classic Brainfuck's 30,000 would do 2 times over, and the room is asked for because a book over a real price band would want it rather than because anything here does.
 
 ## Layout
 
@@ -93,19 +93,19 @@ What it does **not** cost is the size of the number. The amount added costs the 
 
 ## What the programs are made of
 
-Every instruction of the 30 programs here, counted off the files as they are published, by kind of program. A note in a program is not an instruction and is not counted.
+Every instruction of the 29 programs here, counted off the files as they are published, by kind of program. A note in a program is not an instruction and is not counted.
 
 | Instruction | decoder | dialect | session | gateway | market | responder | feed | All | Share |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| `+` | 762,516 | 3,373 | 167,242 | 61,316 | 1,678,842 | 199,980 | 235,478 | 3,108,747 | 1.7% |
-| `-` | 450,608 | 2,941 | 165,165 | 66,864 | 485,842 | 53,400 | 75,498 | 1,300,318 | 0.7% |
-| `<` | 25,893,379 | 65,622 | 2,369,818 | 1,843,746 | 55,547,635 | 3,232,386 | 1,153,473 | 90,106,059 | 48.2% |
-| `>` | 25,894,112 | 65,628 | 2,369,873 | 1,843,862 | 55,550,342 | 3,232,479 | 1,154,321 | 90,110,617 | 48.2% |
-| `[` | 114,554 | 67 | 170,472 | 71,907 | 558,606 | 60,106 | 71,607 | 1,047,319 | 0.6% |
-| `]` | 114,554 | 67 | 170,472 | 71,907 | 558,606 | 60,106 | 71,607 | 1,047,319 | 0.6% |
-| `.` | 68,811 | 164 | 2,820 | 241 | 1,477 | 338 | 1,074 | 74,925 | 0.0% |
-| `,` | 21,214 | 1 | 327 | 375 | 445 | 170 | 600 | 23,132 | 0.0% |
-| All | 53,319,748 | 137,863 | 5,416,189 | 3,960,218 | 114,381,795 | 6,838,965 | 2,763,658 | 186,818,436 | 100.0% |
+| `+` | 784,787 | 3,373 | 167,242 | 71,095 | 1,119,338 | 350,403 | 192,450 | 2,688,688 | 1.7% |
+| `-` | 459,082 | 2,941 | 165,165 | 84,441 | 323,957 | 192,678 | 39,581 | 1,267,845 | 0.8% |
+| `<` | 26,247,491 | 65,622 | 2,369,818 | 2,224,258 | 36,798,319 | 6,156,276 | 649,687 | 74,511,471 | 48.1% |
+| `>` | 26,248,890 | 65,628 | 2,369,873 | 2,224,374 | 36,800,126 | 6,156,485 | 650,105 | 74,515,481 | 48.1% |
+| `[` | 118,396 | 67 | 170,472 | 90,942 | 372,000 | 171,457 | 45,109 | 968,443 | 0.6% |
+| `]` | 118,396 | 67 | 170,472 | 90,942 | 372,000 | 171,457 | 45,109 | 968,443 | 0.6% |
+| `.` | 69,739 | 164 | 2,820 | 297 | 956 | 1,145 | 1,005 | 76,126 | 0.0% |
+| `,` | 21,311 | 1 | 327 | 822 | 292 | 597 | 406 | 23,756 | 0.0% |
+| All | 54,068,092 | 137,863 | 5,416,189 | 4,787,171 | 75,786,988 | 13,200,498 | 1,623,452 | 155,020,253 | 100.0% |
 
 ## Development
 
@@ -113,25 +113,25 @@ Updates are greatly appreciated; however, this entire repository is source gener
 
 | Kind | Programs | Runs |
 | --- | ---: | ---: |
-| decoder | 15 | 182 |
+| decoder | 15 | 241 |
 | dialect | 1 | 1 |
 | session | 4 | 40 |
-| gateway | 3 | 11 |
-| market | 3 | 27 |
-| responder | 1 | 5 |
-| feed | 3 | 27 |
-| All | 30 | 293 |
+| gateway | 3 | 16 |
+| market | 2 | 21 |
+| responder | 2 | 9 |
+| feed | 2 | 21 |
+| All | 29 | 349 |
 
 
 - Protocol decoders: 15
-- Instructions in the decoders: 53,319,748
-- Reading every field the model states: 11 of 15
-- Published with a frame they are held to: 13 of 15
-- Frames, of which recorded from the wire: 182, 26
+- Instructions in the decoders: 54,068,092
+- Reading every field the model states: 15 of 15
+- Published with a frame they are held to: 15 of 15
+- Frames, of which recorded from the wire: 241, 26
 - Sessions, of which proven on a run: 4, 4
 - Runs, and the packets they were answered with: 40, 61
-- Markets, of which proven on a run: 3, 3
-- Orders put to them, the trades those made and the orders refused: 116, 45, 6
+- Markets, of which proven on a run: 2, 2
+- Orders put to them, the trades those made and the orders refused: 89, 34, 4
 
 ## Testing
 
